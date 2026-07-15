@@ -1,0 +1,1081 @@
+[None]
+    None=None
+    Font=normal
+
+[General]
+    Cancel=कैंसिल करें
+    Close=बंद करें
+
+    On=चालू
+    Off=बंद
+
+    Open_Settings_Button=सेटिंग्स
+    Open_Cheats_Button=चीट्स
+    Help=सहायता
+
+    Build_Rocket=रॉकेट बनाएं
+    Resume_Game=फिर से गेम शुरू करें
+    Return_To_Main_Menu=मुख्य मेनू
+    Exit_To_Main_Menu=मुख्य मेनू से बाहर निकलें
+
+[Main Menu]
+    Play=खेलें
+
+    Video_Tutorials_OpenButton=वीडियो ट्यूटोरियल
+    Video_Orbit=ऑर्बिट ट्यूटोरियल
+    Video_Moon=मून ट्यूटोरियल
+    Video_Dock=डॉकिंग ट्यूटोरियल
+
+    Development_Preview=विकास पूर्वावलोकन
+    Development_Preview_Explanation=विकास पूर्वावलोकन उन भावी अपडेट्स को दिखाता है जिन पर हम काम कर रहे हैं
+
+    Mod_Loader_OpenButton=मॉड लोडर
+    Download_Mods=मॉड डाउनलोड करें
+    Open_Mods_Folder=मॉड फोल्डर खोलें
+
+    Community_OpenButton=समुदाय
+    Community_Youtube=Youtube
+    Community_Discord=Discord
+    Community_Reddit=Reddit
+    Community_Forums=फ़ोरम
+
+    Credits_OpenButton=आभार
+
+    Credits_Text=<Size=70> Štefo Mai Morojna </size>
+    Credits_Text=डिजाइनर - प्रोग्रामर - कलाकार
+    Credits_Text=
+    Credits_Text=<Size=70> Jordi van der Molen </size>
+    Credits_Text=प्रोग्रामर
+    Credits_Text=
+    Credits_Text=<Size=70> Chris Christo </size>
+    Credits_Text=प्रोग्रामर
+    Credits_Text=
+    Credits_Text=<Size=70> Josh </size>
+    Credits_Text=प्रोग्रामर
+    Credits_Text=
+    Credits_Text=<Size=70> Aidan Ginise </size>
+    Credits_Text=प्रोग्रामर
+    Credits_Text=
+    Credits_Text=<Size=70> Andrey Onischenko </size>
+    Credits_Text=प्रोग्रामर
+    Credits_Text=
+    Credits_Text=<Size=70> Aris Semertzidis </size>
+    Credits_Text=प्रोग्रामर
+    Credits_Text=
+    Credits_Text=<Size=70> Davi Vasc </size>
+    Credits_Text=संगीतकार
+    Credits_Text=
+    Credits_Text=<Size=70> Ashton Mills </size>
+    Credits_Text=संगीतकार
+
+    First_Time_Playing_Question=पहली बार खेल रहे हैं
+    First_Time_Playing_Question=स्पेसफ्लाइट सिमुलेटर?
+
+    First_Time_Playing_Yes=पहली बार
+    First_Time_Playing_No=पहले खेला है
+
+    Update_Available=नया अपडेट उपलब्ध है!
+    Update_Available=
+    Update_Available=वर्तमान संस्करण: %old%
+    Update_Available=नवीनतम संस्करण: %new%
+
+    Update_Confirm=अपडेट
+
+    Rate_Title=क्या आप गेम को रेट या रिव्यु करना चाहेंगे?
+    Rate_Title=
+    Rate_Title=हम अपने गेम की क्वॉलिटी के बारे में ख़ास ध्यान रखते हैं, आपका फ़ीडबैक हमें इसे बेहतर बनाने में मदद करता है
+    Rate_Title=
+    Rate_Title=चाहे रिव्यु हज़ारों क्यों न हो, हम ज़्यादा से ज़्यादा मात्रा में उन्हें पढ़ते हैं!
+
+    Rate_Confirm=रेट
+
+    Exit_Button=बाहर निकलें
+    Close_Game=गेम बंद करें?
+    Follow_Development=विकास का अनुसरण करें
+
+[Worlds Menu]
+    Create_New_World_Button=वर्ल्ड बनाएं
+    World_Delete=वर्ल्ड डिलीट करें
+
+# Create menu
+    Create_World_Title=वर्ल्ड का नाम
+    Default_World_Name=मेरा वर्ल्ड
+    Select_Solar_System=वर्ल्ड का सोलर सिस्टम चुनें
+
+    Select_Solar_System__NotFound=सोलर सिस्टम मिल नहीं रहा है:
+    Select_Solar_System__NotFound=%system%
+    Select_Solar_System__NotFound=
+    Select_Solar_System__NotFound=नया सोलर सिस्टम सिस्टम चुनें
+
+    Default_Solar_System=सोलर सिस्टम (डिफ़ॉल्ट)
+    Custom_Solar_System=%name% (कस्टम)
+
+# World info
+    World_Mode_Name=मोड: %value%
+    Mode_Sandbox=सैंडबॉक्स
+    Mode_Challenge=चुनौती
+    Mode_Career=करियर
+
+    Allow_Cheats_Name=चीट्स की अनुमति दें: %value%
+    Allow_Cheats_Label=चीट्स की अनुमति दें
+
+    Allow_Quicksaves_Name=क्विकसेव की अनुमति दें: %value%
+    Allow_Quicksaves_Label=क्विकसेव की अनुमति दें
+
+    World_Difficulty_Name=कठिनाई: %value%
+    Difficulty_Easy=आसान
+    Difficulty_Normal=सामान्य
+    Difficulty_Hard=कठिन
+    Difficulty_Medium=मध्यम
+    Difficulty_Extreme=अत्यंत कठिन
+    Difficulty_Realistic=यथार्थवादी
+
+    World_SolarSystem_Name=सौर मंडल: %value%
+
+    Last_Played=आख़िरी बार खेला: %value% पहले
+    Just_Played=आख़िरी बार खेला: एक सेकंड पहले
+    Time_Played=खेलने का समय: %value%
+
+[World Create Menu]
+    World_Create_Title=विश्व बनाएँ
+    World_Name_Label=विश्व नाम:
+    Solar_System_Label=सौर मंडल:
+    Mode_Label=मोड:
+    Difficulty_Label=कठिनाई:
+
+[Teleport Menu]
+    Teleport_Cheat=टेलीपोर्ट
+    Teleport_Action=टेलीपोर्ट
+    Planet_Select=आकाशीय पिंड:
+    Surface_Teleport_Type=सतह
+    Orbit_Teleport_Type=कक्षा
+    Teleport_Longitude=देशांतर:
+    Teleport_Height=ऊंचाई (%unit%):
+    Teleport_Orbit_Prograde=गति की दिशा
+    Teleport_Orbit_Retrograde=गति के विपरीत
+
+[Saving]
+# Blueprint stuff
+    Blueprints_Menu_Title=ब्लूप्रिंट
+    Unnamed_Blueprint=बेनाम ब्लूप्रिंट
+    Save_Blueprint=ब्लूप्रिंट सेव करें
+    Load_Blueprint=ब्लूप्रिंट लोड करें
+    Cannot_Save_Empty_Build=खाली ब्लूप्रिंट सेव नहीं किया जा सकता
+
+# Quicksave stuff
+    Quicksaves_Menu_Title=क्विकसेव्स
+    Unnamed_Quicksave=बेनाम क्विकसेव
+    Create_Quicksave=क्विकसेव बनाएं
+    Load_Quicksave=क्विकसेव लोड करें
+
+# Save and load menus
+    Save=सेव करें
+    Load=लोड करें
+    Import=आयात करें
+    Delete=डिलीट करें
+    Rename=नया नाम रखें
+    Create=बनाएँ
+    Delete_File_With_Type=%filename% %filetype% हटाएँ
+
+# In progress
+    Saving_In_Progress=सेव किया जा रहा है...
+    Loading_In_Progress=लोड किया जा रहा है...
+    Importing_In_Progress=आयात हो रहा है...
+
+# filetype (injected)
+    Blueprint{0}=ब्लूप्रिंट
+    Blueprint{1}=ब्लूप्रिंट
+    Blueprint{2}=ब्लूप्रिंट
+    Quicksave{0}=क्विकसेव
+    Quicksave{1}=क्विकसेव
+    Quicksave{2}=क्विकसेव्स
+
+# Ask overwrite menu
+    File_Already_Exists=इस नाम वाला %filetype{1}% पहले से मौजूद है
+    Overwrite_File=%filetype{1}% के ऊपर लिखें
+    New_File=नया %filetype{1}%
+
+# Load failure
+    Load_Failed=%filepath% से %filetype{1}% लोड नहीं किया जा सकता है
+
+[Purchasing]
+    Open_Shop_Menu=विस्तार
+    Open_Shop_Menu_2=दुकान खोलें
+    Expansions_List_Title=विस्तार और पैक्स
+    Bundles_List_Title=बंडल
+    Parts_Expansion=पार्ट्स बढ़ाएं
+    Expand_View_Button=दृश्य विस्तृत करें
+    Redstone_Atlas_Pack=रेडस्टोन एटलस पैक
+    Skins_Expansion=स्किन्स बढ़ाएं
+    Gas_Giants_Expansion=गैस दानव विस्तार
+    Ice_Giants_Expansion=बर्फीले दानव विस्तार
+    Cheats_Expansion=चीट्स
+    Infinite_Area_Expansion=अनंत निर्माण क्षेत्र
+    Builder_Bundle=बिल्डर बंडल
+    Sandbox_Bundle=सैंडबॉक्स बंडल
+    Full_Bundle=पूर्ण बंडल
+    Upgrade_To_Full_Bundle=पूर्ण बंडल में अपग्रेड करें
+    Most_Popular_Purchase=सबसे लोकप्रिय!
+    No_Connection=[कोई कनेक्शन नहीं]
+
+    Mac_Full_Version=पूर्ण संस्करण
+    View_Part_Expansion=विस्तार देखें
+
+    Not_All_Parts_Are_Owned_Full_Version=सभी पुर्जे आपके नहीं हैं
+    Not_All_Parts_Are_Owned_Full_Version=मालिकाना न होने वाले पुर्जे अक्षम कर दिए गए हैं
+    Not_All_Parts_Are_Owned_Full_Version=
+    Not_All_Parts_Are_Owned_Full_Version=पुर्जों का विस्तार देखें?
+
+    More_Parts=और पार्ट्स...
+    More_Skins=और स्किन्स...
+    Cannot_Use_Cheats_In_Career=चीट्स का उपयोग केवल सैंडबॉक्स मोड की दुनिया में ही किया जा सकता है
+    Get_Infinite_Build_Area_Button=असीमित निर्माण क्षेत्र प्राप्त करें
+    Get_Cheats_Expansion_Button=चीट्स विस्तार प्राप्त करें
+
+    Buy_Product=%product% %price% खरीदें
+
+    Timed_Sale_Text=%product_name% -%sale_percent%
+    Timed_Sale_Text=%time_left%
+
+    Time_Upgrade_Text=%product_name% पर अपग्रेड करें -%sale_percent%
+    Time_Upgrade_Text=%time_left%
+
+    Purchase_Thanks_Msg=खरीदे गए: %product%
+    Purchase_Thanks_Msg=
+    Purchase_Thanks_Msg=आपकी ख़रीद के लिए धन्यवाद
+    Purchase_Thanks_Msg=अब जाइये और सितारों की खोज करिये!
+
+    Owned=%product% (खरीदा गया)
+    Restore_Open=पहले जैसा करना
+
+# Parts Expansion
+    PartsExpansion_Tanks=फ्यूल टैंक्स की बड़ी वैराइटी
+    PartsExpansion_Engines=भारी लिफ्ट इंजन!
+    PartsExpansion_Parts=सभी रूप और आकार के पार्ट्स
+
+    PartsExpansion_Build=लाने के लिए बड़ी बिल्ड स्पेस
+    PartsExpansion_Build=आपकी रचनाओं में जान!
+
+# Skins Expansion
+    SkinsExpansion_Tanks=कई तरह की स्किन्स में अपने पार्ट्स को पेंट करें!
+    SkinsExpansion_Interstages=इंटरस्टेज से लेकर सब कुछ कलर करें
+    SkinsExpansion_Nosecones=नोसकॉन तक
+    SkinsExpansion_Fairings=और फेरिंग्स भी
+
+# Planets Expansion
+    PlanetsExpansion_Jupiter=ज्यूपिटर और उसके चार चंद्रमाओं की ख़ोज करें!
+    PlanetsExpansion_Saturn=शनि, उसके शानदार वलय और उसके विविध चंद्रमाओं पर जाएँ!
+    PlanetsExpansion_SaturnMoons=टाइटन के मीथेन महासागरों में उतरें और एन्सेलाडस के गीज़रों का गवाह बनें!
+
+    PlanetsExpansion_Uranus=बर्फीले दानव यूरेनस और उसके ऊबड़-खाबड़ चंद्रमाओं की खोज करें।
+    PlanetsExpansion_Uranus=मिरांडा की ऊंची चट्टानों और एरियल के बर्फीले मैदानों का अन्वेषण करें!
+
+    PlanetsExpansion_Neptune=नेपच्यून, दूरस्थ बर्फीले दानव की यात्रा करें और पकड़े गए चंद्रमा ट्राइटन पर जाएँ!
+
+    PlanetsExpansion_Pluto=प्लूटो और उसके बाइनरी चंद्रमा, शेरॉन पर जाएँ।
+    PlanetsExpansion_Pluto=इन दूरस्थ बर्फीली दुनिया के बर्फीले परिदृश्य और पहाड़ों पर उतरें!
+
+# Full bundle
+    FullBundle_Description=सभी विस्तार रियायती मूल्य पर प्राप्त करें!
+
+    GoogleSignIn=साइन-इन करें
+    GoogleSignOut=साइन-आउट करें
+    SignInForPurchaseRecovery=खरीदें पुनः प्राप्त करने के लिए साइन-इन करें
+    CurrentGoogleAcc=खाता: %email%
+    RecoveredPurchases=पुनर्प्राप्त खरीदारी:
+    PurchaseAddId=आईडी जोड़ें
+    PurchaseAlreadyRegistered=यह खरीद आईडी पहले ही पंजीकृत हो चुकी है।
+    OrderNotFound=खरीद नहीं मिली, सुनिश्चित करें कि आईडी सही है।
+
+    OrderNotProcessed=इस खरीद को ठीक से संसाधित नहीं किया गया है।
+    OrderNotProcessed=इसे वापस कर दिया गया होगा।
+
+    PurchaseNotConsumed=यह खरीद सामान्य रूप से कार्य कर रही होनी चाहिए और इस पर दावा नहीं किया जा सकता।
+    PurchaseNotConsumed=नियमित पुनर्स्थापना विकल्प का उपयोग करने का प्रयास करें।
+
+    RestoredSuccessfully=यह खरीद सामान्य रूप से कार्य कर रही होनी चाहिए और इस पर दावा नहीं किया जा सकता।
+    RestoredSuccessfully=नियमित पुनर्स्थापना विकल्प का उपयोग करने का प्रयास करें।
+
+[Sharing]
+    Share_Button=खाका साझा करें
+    Upload_Blueprint_PC=खाका अपलोड करें
+    Download_Blueprint_PC=खाका डाउनलोड करें
+    Share_Button_PC=साझा करें
+    Download_Confirm=डाउनलोड करें
+    URL_Field_TextBox=खाका URL
+    Empty_Upload=खाली खाका अपलोड नहीं किया जा सकता
+    Uploading_Message=अपलोड किया जा रहा है...
+    Upload_Fail=खाका अपलोड करने में विफल रहा
+    Copied_URL_To_Clipboard=खाका URL क्लिपबोर्ड पर कॉपी किया गया
+    Sharing_Enter_Prompt=उस दुनिया का चयन करें जिसमें आप खाका लोड करना चाहते हैं
+    Must_Create_World_Download_BP=खाका डाउनलोड करने के लिए आपको एक दुनिया बनानी होगी
+    Confirm_Download_Button=खाका डाउनलोड करें
+    Downloading_Message=डाउनलोड किया जा रहा है...
+    Download_Fail=खाका डाउनलोड करने में विफल रहा
+    URL_Invalid=अमान्य खाका URL
+    Sharing_Connect_Fail=शेयरिंग सर्वर से कनेक्ट नहीं हो सका
+
+[Settings Mobile]
+    Music_Name=संगीत
+    Sound_Name=ध्वनि
+    Screen_Rotation_Name=स्क्रीन रोटेशन
+    FPS_Name=एफपीएस
+    Language_Name=भाषा
+    Menu_Scale=इंटरफ़ेस स्केल
+    Menu_Opacity=इंटरफ़ेस अपारदर्शिता
+    Shakes_Name=कैमरा शेक
+    Orbit_Line_Count=कक्षा रेखा गणना
+    Anti_Aliasing=एंटी-एलियासिंग
+    Set_Save_Location=सेव स्थान सेट करें
+    Change_Save_Location=सेव स्थान बदलें
+    Open_Save_Location=सेव स्थान खोलें
+
+    Current_Save_Location=वर्तमान सेव स्थान:
+    Current_Save_Location=%path%
+
+[Cheats]
+    Infinite_Build_Area_Name=अनंत निर्माण क्षेत्र
+    Part_Clipping_Name=पार्ट क्लिपिंग
+    Infinite_Fuel_Name=असीमित ईंधन
+    No_Atmospheric_Drag_Name=कोई वायुमंडलीय खिंचाव नहीं
+    No_Collision_Damage_Name=कोई टक्कर क्षति नहीं
+    No_Gravity_Name=कोई गुरुत्वाकर्षण नहीं
+    No_Heat_Damage_Name=कोई ऊष्मा क्षति नहीं
+    No_Burn_Marks_Name=कोई जलने के निशान नहीं
+    Refill_Fuel_Tanks=ईंधन टैंक फिर से भरें
+    Refilled_Tanks=सभी ईंधन टैंक भर दिए गए
+    Unlock_Cheats_Button=चीट्स अनलॉक करें
+
+    Unlock_Cheats_Warning=चीट्स सक्षम करने से आपकी चुनौती दुनिया एक सैंडबॉक्स दुनिया में बदल जाएगी।
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=यह बदलाव अपरिवर्तनीय है।
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=क्या आप आगे बढ़ना चाहते हैं?
+
+[Tutorials]
+
+    Tut_Drag_And_Drop=पुर्जों को ड्रैग और ड्रॉप करें
+    Tut_Drag_And_Drop=अपना रॉकेट बनाने के लिए
+
+    Tut_Part_Info=देखने के लिए क्लिक करें
+    Tut_Part_Info=पुर्जे की जानकारी
+
+    Tut_Use_Part=इंजन पर क्लिक कर इसे चालू करें!
+    Tut_Use_Part=(उपयोग के लिए पुर्जों पर क्लिक करें)
+
+    Tut_Retry=रॉकेट में संशोधन करें
+    Tut_Retry=और पुनः प्रक्षेपण का प्रयास करें?
+
+    Tut_Ignition=इग्निशन!
+    Tut_Throttle=थ्रॉटल को 100% पर सेट करें
+    Tut_Double_Click=डबल क्लिक करके सभी जुड़े पुर्जे चुनें
+    Tut_Symmetry_Mode=सममिति मोड
+    Tut_Area_Select=दबाकर रखें, फिर क्षेत्र चुनने के लिए खींचें
+
+    Tut_Stages=चरण आपको एक साथ
+    Tut_Stages=कई पुर्जे सक्रिय करने देते हैं
+
+    Tut_Parachute=अपनी उड़ान के अंत में
+    Tut_Parachute=अपने चालक दल को सुरक्षित
+    Tut_Parachute=उतारने के लिए पैराशूट का उपयोग करें
+
+    Tut_Capsule=एक छोटा कैप्सूल जिसमें
+    Tut_Capsule=एक अंतरिक्ष यात्री है
+
+    Tut_Separator=जब चरणों का ईंधन खत्म हो तो उन्हें अलग करने के लिए चरण विभाजक का उपयोग करें
+    Tut_Fuel_Tanks=ईंधन टैंक
+    Tut_Rocket_Engines=रॉकेट इंजन
+    Tut_Example_Rockets=उदाहरण रॉकेट
+    Tut_Infinite_Area=अनंत क्षेत्र चीट्स में सक्षम किया जा सकता है
+
+    Tut_No_Fuel_Source=इंजन के पास कोई
+    Tut_No_Fuel_Source=ईंधन स्रोत नहीं है
+
+[Hub]
+    Funds_Text=फंड: %funds%
+    Go_To_Space_Center=अंतरिक्ष केंद्र
+    Exit_To_Space_Center=अंतरिक्ष केंद्र पर निकलें
+    Research_And_Development=अनुसंधान और विकास %complete%/%total%
+    Challenges_Info=चुनौतियाँ: %complete%/%total%
+    Challenges_Button=चुनौतियाँ: %complete%/%total%
+    Challenges_Title=चुनौतियाँ:
+
+    Challenges_Completed=<size=55>चुनौती पूरी हुई:</size>
+    Challenges_Completed=%challenge%
+
+    This_Is_Challenging_Game=यह एक चुनौतीपूर्ण खेल है जो
+    This_Is_Challenging_Game=धैर्य और दृढ़ता मांगता है
+
+    Rocket_Science_Is_Hard=रॉकेट विज्ञान कठिन है
+    Dont_Give_Up=हार मत मानिए, कोशिश करते रहें — आप सफल होंगे!
+    New_Part_Unlock_Available=नया पुर्जा अनलॉक उपलब्ध है
+    Insufficient_Funds=पर्याप्त धन नहीं है
+
+[Build]
+    Build_New_Rocket=नया रॉकेट बनाएं
+    New=नया
+    Expand_Last_Rocket=निर्माण जारी रखें
+
+    Not_All_Parts_Owned=सभी पुर्जे आपके नहीं हैं
+    Not_All_Parts_Owned=मालिकाना न होने वाले पुर्जे अक्षम कर दिए गए हैं
+    Not_All_Parts_Owned=
+    Not_All_Parts_Owned=पूर्ण संस्करण देखें?
+
+    Symmetry_On=सिमिट्री: ऑन
+    Symmetry_Off=सिमिट्री: ऑफ़
+
+    Interior_View_On=आंतरिक दृश्य: चालू
+    Interior_View_Off=आंतरिक दृश्य: बंद
+
+    Launch_Button=लॉन्च
+    Move_Rocket_Button=रॉकेट ले जाएं
+
+# Clear build area
+    Clear_Warning=समझ गए?
+    Clear_Confirm=समझ गए
+    Auto_Detach_Capsule=ऑटो डिटैच कैप्सूल
+
+# Launch warnings
+    Warnings_Title=चेतावनी:
+    Missing_Capsule=आपके रॉकेट में कैप्सूल नहीं है
+    Missing_Parachute=आपके रॉकेट में पैराशूट नहीं है
+    Missing_Heat_Shield=आपके रॉकेट में ताप ढाल नहीं है
+    Missing_Fuel_Popup=कोई ईंधन स्रोत नहीं
+
+    Too_Heavy=आपका रॉकेट उठाने के लिए काफी भारी है
+    Too_Heavy=
+    Too_Heavy=
+    Too_Heavy=वज़न कम करें या अधिक शक्तिशाली इंजन का उपयोग करें
+
+    Launch_Anyway_Button=फिर भी लॉन्च करें
+
+    Launch_Horizontally_Ask=क्षैतिज प्रक्षेपण?
+    Launch_Horizontally_Confirm=क्षैतिज प्रक्षेपण
+    Launch_Vertically_Confirm=ऊर्ध्वाधर प्रक्षेपण
+
+# Example rockets
+    Example_Rockets_OpenMenu=उदाहरण रॉकेट
+    Basic_Rocket=बेसिक रॉकेट
+    Stages=स्टेज
+    Ideal_Stages=आइडियल स्टेज
+    Lander=लैंडर
+
+[Map]
+    Toggle_Map_Button=मैप
+    Escape=निकलें
+    Encounter=सामना
+    Rendezvous=अड्डा
+    Transfer=ट्रांसफर विंडो
+
+[Game]
+    Throttle_On=ऑन
+    Throttle_Off=ऑफ़
+    Ignition=प्रज्वलन
+    RCS=RCS
+    Rocket_Has_No_RCS=आपके रॉकेट में RCS थ्रस्टर नहीं हैं
+
+# Game supports screen rotation, we split into 2 lines in vertical mode
+    Height_Terrain_Vertical=ऊंचाई (इलाके):
+    Height_Terrain_Vertical=
+    Height_Terrain_Vertical=%height%
+
+    Height_Vertical=ऊंचाई:
+    Height_Vertical=
+    Height_Vertical=%height%
+
+    Velocity_Vertical=तेज़ी:
+    Velocity_Vertical=
+    Velocity_Vertical=%speed%
+
+    Velocity_Relative_Vertical=वेग (सापेक्ष):
+    Velocity_Relative_Vertical=
+    Velocity_Relative_Vertical=%speed%
+
+    Distance_Relative_Vertical=दूरी (सापेक्ष):
+    Distance_Relative_Vertical=
+    Distance_Relative_Vertical=%distance%
+
+    Angle_Vertical=एंगल:
+    Angle_Vertical=
+    Angle_Vertical=%angle% / %targetAngle%
+
+    Height_Terrain_Horizontal=ऊंचाई (इलाके): %height%
+    Height_Horizontal=ऊंचाई: %height%
+    Velocity_Horizontal=तेज़ी: %speed%
+    Velocity_Relative_Horizontal=वेग (सापेक्ष): %speed%
+    Distance_Relative_Horizontal=दूरी (सापेक्ष): %distance%
+    Angle_Horizontal=एंगल: %angle% / %targetAngle%
+
+    Relative_Velocity_Arrow=सापेक्ष वेग
+    Relative_Velocity_Arrow=%velocity%
+
+    Side_Velocity_Arrow=पार्श्व वेग
+    Side_Velocity_Arrow=%velocity%
+
+    Forward_Velocity_Arrow=दूरी
+    Forward_Velocity_Arrow=%distance%
+    Forward_Velocity_Arrow=
+    Forward_Velocity_Arrow=वेग
+    Forward_Velocity_Arrow=%velocity%
+
+[Failure menu]
+    Failure_Cause=विफलता का कारण:
+    Failure_Crash_Into_Rocket=दूसरे रॉकेट से टकरा गया
+    Failure_Crash_Into_The_Ocean=समुद्र में गिर गया
+    Failure_Burn_Up=पुनः प्रवेश पर जल गया
+
+[Dynamic_Planet_Specific]
+    Failure_Crash_Into_Terrain=%planet{1}% सतह पर क्रैश हुआ
+    LandAndReturn_Title=%planet{0}% लैंडिंग
+    LandAndReturn=%planet{0}% की सतह पर उतरें, फिर सुरक्षित लौटें
+    Survived_Reentry=%planet{3}% वायुमंडल में फिर से प्रवेश किया, अधिकतम तापमान %temperature%
+
+    Reached_Low_Orbit=%planet{0}% की निचली कक्षा में पहुँचा
+    Reached_High_Orbit=%planet{0}% की ऊँची कक्षा में पहुँचा
+    Descend_Low_Orbit=%planet{0}% की निचली कक्षा में उतरा
+    Capture_Low_Orbit=%planet{0}% की निचली कक्षा में कैप्चर हुआ
+    Capture_High_Orbit=%planet{0}% की ऊँची कक्षा में कैप्चर हुआ
+
+    Entered_Lower_Atmosphere=%planet{3}% निचले वायुमंडल में प्रवेश किया
+    Entered_Upper_Atmosphere=%planet{3}% के ऊपरी वायुमंडल में प्रवेश किया
+    Left_Lower_Atmosphere=%planet{3}% के ऊपरी वायुमंडल में पहुंचा
+    Left_Upper_Atmosphere=%planet{3}% के वायुमंडल से बच निकला
+
+    Landed=%planet{1}% सतह पर उतरा
+
+    Landed_At_Landmark=%planet{1}% सतह पर उतरा
+    Landed_At_Landmark=<size=55>स्थान: %landmark%</size>
+
+    Landed_At_Landmark__Short=%planet{1}% सतह पर उतरा
+    Landed_At_Landmark__Short=- %landmark% -
+
+    Crashed_Into_Terrain=%planet{1}% सतह से टकराया
+
+    Entered_SOI=%planet{1}% प्रभाव क्षेत्र में प्रवेश किया
+    Escaped_SOI=%planet{1}% प्रभाव क्षेत्र से बच निकला
+
+    Docked_Suborbital=%planet{1}% उप-कक्षीय प्रक्षेपवक्र में डॉक किया गया
+    Docked_Orbit_Low=कम %planet{0}% कक्षा में डॉक्ड
+    Docked_Orbit_Transfer=%planet{1}% की स्थानांतरण कक्षा में डॉक्ड
+    Docked_Orbit_High=उच्च %planet{0}% कक्षा में डॉक्ड
+    Docked_Escape=%planet{1}% की पलायन प्रक्षेपवक्र पर डॉक्ड
+    Docked_Surface=%planet{1}% की सतह पर डॉक्ड
+
+    Recover_Home=सुरक्षित रूप से %planet{1}% की ओर लौटाया गया
+
+[End mission menu]
+    Recover_Rocket=पुनर्प्राप्त करें
+    Destroy_Rocket=नष्ट करें
+    Debris_Recover=मलबा पुनर्प्राप्त करें
+    Debris_Destroy=मलबा नष्ट करें
+    Debris_Recover_Title=मलबा पुनर्प्राप्त करें?
+    Debris_Destroy_Title=मलबा नष्ट करें?
+    View_Mission_Log=फ़्लाइट लॉग देखें
+
+# Restart menu
+    Restart_Mission_To_Launch_Warning=चेतावनी:
+    Restart_Mission_To_Launch_Warning=इससे पिछले प्रक्षेपण के बाद की सभी प्रगति रद्द हो जाएगी
+
+    Restart_Mission_To_Build_Warning=चेतावनी:
+    Restart_Mission_To_Build_Warning=इससे पिछले प्रक्षेपण के बाद की सभी प्रगति रद्द हो जाएगी
+
+    Restart_Mission_To_Launch=प्रक्षेपण पर वापस जाएँ
+    Restart_Mission_To_Build=बिल्ड पर वापस जाएँ
+    Revert_30_Secs=30 सेकंड वापस जाएँ
+    Revert_3_Min=3 मिनट वापस जाएँ
+
+# End mission menu
+    End_Challenges_Title=चुनौतियाँ:
+    End_Logs_Title=मिशन लॉग:
+    Continue_To_Log=जारी रखें
+    Back_To_Challenges=वापस
+
+# Clear space junk/debris
+    Clear_Debris_Warning=मलबा साफ करें?
+    Clear_Debris_Warning=
+    Clear_Debris_Warning=इससे सभी अनियंत्रित रॉकेट हटा दिए जाएँगे
+
+    Clear_Debris_Confirm=मलबा साफ करें
+
+# Select menu
+    Navigate_To=पर जाएं
+    End_Navigation=नेविगेशन समाप्त
+    Focus=केंद्रित करें
+    Unfocus=फोकस हटाएँ
+    Track=ट्रैक करें
+    Stop_Tracking=ट्रैकिंग बंद करें
+    Switch_To=पर स्विच करें
+
+[Rocket]
+    Default_Rocket_Name=रॉकेट
+    No_Control_Msg=कोई कंट्रोल नहीं
+
+[Timewarp]
+    Msg_Timewarp_Speed=समय की तेज़ी %speed%x
+
+    Cannot_Timewarp_Below_Basic=आप %height% से नीचे समय-त्वरण नहीं कर सकते
+    Cannot_Timewarp_Below=नीचे टाइम वार्प नहीं हो सकता %height%
+    Cannot_Timewarp_While_Moving_On_Surface=सतह पर चलते समय टाइम वार्प नहीं हो सकता
+    Cannot_Timewarp_While_Moving_Water=पानी में चलते समय आप %speed%x से अधिक तेजी से समय-त्वरण नहीं कर सकते
+    Cannot_Timewarp_While_Accelerating=तेज़ी के समय टाइम वार्प नहीं हो सकता
+    Cannot_Use_Part_While_Timewarping=टाइमवार्पिंग के समय %part{1}% इस्तेमाल नहीं किया जा सकता
+    Cannot_Turn_While_Timewarping=टाइमवार्पिंग करते समय मुड़ नहीं सकते
+
+    Timewarp_To_Button=यहां समय-त्वरण करें
+
+[Units]
+    Thrust_To_Weight_Ratio=ज़ोर / वज़न: %value%
+    Mass=मात्रा: %value%t
+    Density=घनत्व: %value%
+    Thrust=ज़ोर: %value%t
+    Burn_Time=बर्न टाइम: %value%s
+    Efficiency=योग्यता: %value% Isp
+    Mass_Unit=t
+    Meter_Unit=m
+    Km_Unit=km
+    Meter_Per_Second_Unit=m/s
+
+[Timestamps]
+    Second_Short=%value%s
+    Minute_Short=%value%m
+    Hour_Short=%value%h
+    Day_Short=%value%d
+
+[Resource Types]
+    Solid_Fuel{0}=सॉलिड फ्यूल
+    Solid_Fuel{1}=सॉलिड फ्यूल
+    Liquid_Fuel{0}=लिक्विड फ्यूल
+    Liquid_Fuel{1}=लिक्विड फ्यूल
+
+[Resource Uses]
+    Resource_Bars_Title=%resource_name{0}%:
+    Info_Resource_Amount=%resource{0}%: %amount%
+    Msg_No_Resource_Source=कोई %resource{1}% साधन नहीं
+    Msg_No_Resource_Left=%resource{1}% में से
+
+[Part Categories]
+    Basic_Parts=बेसिक
+    Six_Wide_Parts=6 की चौड़ाई
+    Eight_Wide_Parts=8 की चौड़ाई
+    Ten_Wide_Parts=10 की चौड़ाई
+    Twelve_Wide_Parts=12 की चौड़ाई
+    Engine_Parts=इंजन
+    Aerodynamics_Parts=एरोडाइनैमिक्स
+    Fairings_Parts=फेरिंग
+    Structural_Parts=बनावट
+    Other_Parts=अन्य
+    Redstone_Atlas=रेडस्टोन एटलस
+    Boosters=बूस्टर
+
+[Part Names]
+    Capsule_Name{0}=कैप्सूल
+    Capsule_Name{1}=कैप्सूल
+    Probe_Name{0}=छानबीन
+    Probe_Name{1}=छानबीन
+    Parachute_Name{0}=पैराशूट
+    Parachute_Name{1}=पैराशूट
+
+    Kolibri_Engine_Name{0}=कोलिब्री इंजन
+    Kolibri_Engine_Name{1}=कोलिब्री इंजन
+    Hawk_Engine_Name{0}=हॉक इंजन
+    Hawk_Engine_Name{1}=हॉक इंजन
+    Valiant_Engine_Name{0}=वैलिएंट इंजन
+    Valiant_Engine_Name{1}=वैलिएंट इंजन
+    Titan_Engine_Name{0}=टाइटन इंजन
+    Titan_Engine_Name{1}=टाइटन इंजन
+    Frontier_Engine_Name{0}=फ्रंटियर इंजन
+    Frontier_Engine_Name{1}=फ्रंटियर इंजन
+    Peregrine_Engine_Name=पेरेग्रिन इंजन
+    Ion_Engine_Name{0}=आयन इंजन
+    Ion_Engine_Name{1}=आयन इंजन
+    RCS_Thruster_Name{0}=RCS थ्रस्टर
+    RCS_Thruster_Name{1}=rcs थ्रस्टर
+
+    Solid_Rocket_Booster=ठोस रॉकेट बूस्टर
+
+    Fuel_Tank_Name{0}=फ्यूल टैंक
+    Fuel_Tank_Name{1}=फ्यूल टैंक
+    Separator_Name{0}=सेपरेटर
+    Separator_Name{1}=सेपरेटर
+    Side_Separator_Name{0}=साइड सेपरेटर
+    Side_Separator_Name{1}=साइड सेपरेटर
+    Structural_Part_Name{0}=बनावट का भाग
+    Structural_Part_Name{1}=बनावट का भाग
+    Landing_Leg_Name{0}=लैंडिंग लेग
+    Landing_Leg_Name{1}=लैंडिंग लेग
+    Aerodynamic_Nose_Cone_Name{0}=एरोडाइनैमिक नोज़ कोन
+    Aerodynamic_Nose_Cone_Name{1}=एरोडाइनैमिक नोज़ कोन
+    Aerodynamic_Fuselage_Name{0}=एरोडाइनैमिक फ्यूज़लेज
+    Aerodynamic_Fuselage_Name{1}=एरोडाइनैमिक फ्यूज़लेज
+    Fairing_Name{0}=फेरिंग
+    Fairing_Name{1}=फेरिंग
+    Rover_Wheel_Name{0}=रोवर व्हील
+    Rover_Wheel_Name{1}=रोवर व्हील
+    Docking_Port_Name{0}=डॉकिंग पोर्ट
+    Docking_Port_Name{1}=डॉकिंग पोर्ट
+    Solar_Panel_Name{0}=सोलर पैनल
+    Solar_Panel_Name{1}=सोलर पैनल
+    Battery_Name{0}=बैटरी
+    Battery_Name{1}=बैटरी
+    RTG_Name{0}=RTG
+    RTG_Name{1}=rtg
+    Heat_Shield_Name=ताप ढाल
+    Fuel_Pipe_Name=ईंधन पाइप
+    A_7_Engine_Name=A-7 इंजन
+    Side_Cover_Name=साइड कवर
+    Cover_name=कवर
+    Fuselage_Name=फ्यूजलेज
+    LR_89_5_Engine_Name=LR-89-5 इंजन
+    LR_105_5_Engine_Name=LR-105-5 इंजन
+    Adapter_Name=एडाप्टर
+    Engine_Base_Name=इंजन बेस
+    Retro_Pack_Name=रेट्रो पैक
+    LES_Name=प्रक्षेपण पलायन प्रणाली
+
+[Part Descriptions]
+    Capsule_Description=एक अस्ट्रॉनॉट को ले जाने वाला छोटा सा कैप्सूल
+    Probe_Description=एक तरफ़ा मिशन के लिए इस्तेमाल किए जाने वाला, एक मानव रहित प्रोब
+    Parachute_Description=लैंडिंग के लिए इस्तेमाल किये जाने वाला पैराशूट
+    Fuel_Tank_Description=लिक्विड फ्यूल और लिक्विड ऑक्सीजन ले जाने वाला फ्यूल टैंक
+    Separator_Description=खाली स्टेजेस को अलग करने के इस्तेमाल के लिए वर्टीकल सेपरेटर
+    Side_Separator_Description=साइड बूस्टर्स को अलग करने के इस्तेमाल के लिए हॉरिज़ॉन्टल सेपरेटर
+    Landing_Leg_Description=मून और ग्रहों की सतह पर लैंडिंग के लिए इस्तेमाल बढ़ाने घटाने वाला लेग
+    Structural_Part_Description=एक हल्का और मज़बूत बनाने का सामान (पार्ट)
+    Hawk_Engine_Description=एक ऊँचा ज़ोर - आमतौर पर एक रॉकेट की पहली स्टेज में इस्तेमाल किए जाने वाला, कम योग्यता वाला इंजन
+    Titan_Engine_Description=एक ज़्यादा ज़ोर - आमतौर पर एक रॉकेट की पहली स्टेज में इस्तेमाल किए जाने वाला, कम योग्यता वाला इंजन
+    Valiant_Engine_Description=बेहतरीन काम, कम ज़ोर. जब ज़ोर को प्राथमिकता नहीं दी जाती तब अंतरिक्ष में इस्तेमाल किया जाता है
+    Frontier_Engine_Description=बेहतरीन काम, कम ज़ोर. जब ज़ोर की उतनी ज़रुरत नहीं पड़ती तब अंतरिक्ष में इस्तेमाल किया जाता है
+    Kolibri_Engine_Description=लैंडर्स के लिए इस्तेमाल किए जाने वाला एक छोटा इंजन
+    Ion_Engine_Description=ज़बरदस्त काम करने वाला एक कम ज़ोर लगाने वाला इंजन
+    RCS_Thruster_Description=डॉकिंग के लिए इस्तेमाल किए जाने वाले छोटे डायरेक्शनल थ्रस्टर्स का एक सेट
+
+    Booster_Description=इसमें उच्च प्रणोद और कम दक्षता होती है
+    Booster_Description=एक बार प्रज्वलित होने के बाद इसे बंद या थ्रॉटल नहीं किया जा सकता
+
+    Aerodynamic_Nose_Cone_Description=साइड बूस्टर्स के एरोडाइनैमिक्स को बेहतर बनाने के लिए इस्तेमाल किए जाने वाला एरोडाइनैमिक नोज़ कोन
+    Aerodynamic_Fuselage_Description=इंजन को कवर करने के लिए इस्तेमाल किए जाने वाला एक एरोडाइनैमिक फ्यूज़लेज
+    Fairing_Description=पेलोड को एनकैप्सुलेट करने के इस्तेमाल के लिए एक एरोडाइनैमिक फेरिंग
+    Battery_Description=इलेक्ट्रिक पॉवर को स्टोर करने के इस्तेमाल के लिए एक बैटरी
+    Solar_Panel_Description=एक सोलर पैनल जो बढ़ाने पर पॉवर जेनरेट करता है
+    RTG_Description=रेडियोआइसोटोप थर्मोइलेक्ट्रिक जनरेटर या RTG
+    Rover_Wheel_Description=ग्रहों की सतह पर ड्राइव करने के इस्तेमाल के लिए रोवर व्हील
+    Docking_Port_Description=एक डॉकिंग पोर्ट जिसका इस्तेमाल दो वाहनों को एक साथ जोड़ने के लिए किया जा सकता है
+    Heat_Shield_Description=वायुमंडलीय पुनःप्रवेश से बचने के लिए उपयोग की जाने वाली एक ताप प्रतिरोधी ढाल
+    Fuel_Pipe_Description=ईंधन स्थानांतरित करने के लिए उपयोग की जाने वाली एक पाइप
+
+[Modules]
+    Torque_Module_Torque=टॉर्क: %value%kN
+    Separation_Force=अलग करने की शक्ति: %value%kN
+    Magnet_Force=चुंबकीय बल: %value%kN
+
+    Max_Heat_Tolerance=ताप सहिष्णुता: %temperature%
+
+    State_On{0}=ऑन
+    State_Off{0}=ऑफ़
+
+    Engine_Module_State=इंजन %state{0}%
+    Engine_On_Label=इंजन ऑन
+    Gimbal_On_Label=गिम्बल चालू
+
+    Booster_On=बूस्टर: चालू
+    Booster_Off=बूस्टर: बंद
+    Cannot_Ignite_Covered_Booster=कवर किए गए बूस्टर को प्रज्वलित नहीं किया जा सकता
+    Booster_Cannot_Be_Off=ठोस ईंधन बूस्टर एक बार प्रज्वलित होने के बाद बंद नहीं किए जा सकते
+
+    Msg_RCS_Module_State=RCS %state{0}%
+
+    Wheel_Module_State=रोवर व्हील %state{0}%
+    Wheel_On_Label=व्हील ऑन
+
+    Panel_Expanded=फैला हुआ
+    Landing_Leg_Expanded=लगाया गया
+
+    Detach_Edges_Label=किनारे अलग करें
+    Adapt_To_Tanks_Label=ईंधन टैंक के अनुकूल
+
+    Info_Parachute_Max_Height=लगाने की अधिकतम ऊँचाई: %height%
+    Msg_Cannot_Deploy_Parachute_In_Vacuum=खाली जगह पर पैराशूट नहीं लगाया जा सकता है
+    Msg_Cannot_Deploy_Parachute_Above=%height% के ऊपर पैराशूट नहीं लगाया जा सकता है
+    Msg_Cannot_Fully_Deploy_Above=%height% के ऊपर पैराशूट पूरी तरह से नहीं लगाया जा सकता है
+    Msg_Cannot_Deploy_Parachute_While_Faster=%velocity% से तेज़ जाते हुए पैराशूट नहीं लगाया जा सकता है
+    Msg_Cannot_Deploy_Parachute_While_Not_Moving=बिना हिले पैराशूट लगाया नहीं किया जा सकता है
+    Msg_Cannot_Deploy_Parachute_Under_Water=पानी के नीचे पैराशूट तैनात नहीं किया जा सकता
+    Msg_Parachute_Half_Deployed=पैराशूट आधा लगाया गया है
+    Msg_Parachute_Fully_Deployed=पैराशूट पूरी तरह से लगाया गया
+    Msg_Parachute_Cut=पैराशूट कट किया गया
+
+[Part Pick Categories]
+# Part Categories in Pick Part Menu
+    Part_Pick_Category_Aero=एयरो
+    Part_Pick_Category_Parachutes=पैराशूट
+    Part_Pick_Category_Engines=इंजन
+    Part_Pick_Category_Structural=संरचनात्मक
+    Part_Pick_Category_Utility=उपयोगिता
+    Part_Pick_Category_Control=नियंत्रण
+    Part_Pick_Category_Landing=अवतरण
+    Part_Pick_Category_Electricity=विद्युत
+
+    Part_Pick_Category_Fuel=ईंधन
+    Part_Pick_Category_Fuel=टैंक
+
+    Part_Pick_Category_Fairings=फेयरिंग
+    Part_Pick_Category_Wheels=पहिए
+    Part_Pick_Category_Docking=डॉकिंग
+
+    Part_Pick_Category_Heat_Protection=ताप
+    Part_Pick_Category_Heat_Protection=ढाल
+
+    Part_Pick_Category_Staging=चरण
+    Part_Pick_Category_Mounts=धारक
+
+[Planets]
+    Sun{0}=सन
+    Sun{1}=सन की
+    Sun{2}=सन
+    Sun{3}=सन के
+    Mercury{0}=मर्करी
+    Mercury{1}=मर्करी की
+    Mercury{3}=मर्करी के
+    Mercury{2}=मर्करी
+    Venus{0}=वीनस
+    Venus{1}=वीनस की
+    Venus{3}=वीनस के
+    Venus{2}=वीनस
+    Earth{0}=पृथ्वी
+    Earth{1}=पृथ्वी की
+    Earth{2}=पृथ्वी
+    Earth{3}=पृथ्वी के
+    Moon{0}=मून
+    Moon{1}=मून की
+    Moon{2}=मून
+    Moon{3}=मून के
+    Near_Earth_Asteroid{0}=पकड़ा गया क्षुद्रग्रह
+    Near_Earth_Asteroid{1}=पकड़े गए क्षुद्रग्रह की
+    Near_Earth_Asteroid{3}=पकड़े गए क्षुद्रग्रह के
+    Near_Earth_Asteroid{2}=पकड़ा गया क्षुद्रग्रह
+    Mars{0}=मार्स
+    Mars{1}=मार्स की
+    Mars{3}=मार्स के
+    Mars{2}=मार्स
+    Phobos{0}=फ़ोबोस
+    Phobos{1}=फ़ोबोस की
+    Phobos{3}=फ़ोबोस के
+    Phobos{2}=फ़ोबोस
+    Deimos{0}=डिमोस
+    Deimos{1}=डिमोस की
+    Deimos{3}=डिमोस के
+    Deimos{2}=डिमोस
+    Ceres{0}=सीरेस
+    Jupiter{0}=ज्यूपिटर
+    Jupiter{1}=ज्यूपिटर की
+    Jupiter{2}=ज्यूपिटर
+    Jupiter{3}=ज्यूपिटर
+    Jupiter{4}=ज्यूपिटर के
+    Europa{0}=यूरोपा
+    Europa{1}=यूरोपा की
+    Europa{3}=यूरोपा के
+    Europa{2}=यूरोपा
+    Ganymede{0}=गेनीमेड
+    Ganymede{1}=गेनीमेड की
+    Ganymede{3}=गेनीमेड के
+    Ganymede{2}=गेनीमेड
+    Io{0}=Io
+    Io{1}=Io की
+    Io{3}=Io के
+    Io{2}=Io
+    Callisto{0}=कैलिस्टो
+    Callisto{1}=कैलिस्टो की
+    Callisto{3}=कैलिस्टो के
+    Callisto{2}=कैलिस्टो
+    Thebe{0}=Thebe
+    Saturn{0}=शनि
+    Pan{0}=पैन
+    Enceladus{0}=एनसेलडस
+    Iapetus{0}=इयापेटस
+    Titan{0}=टाइटन
+    Rhea{0}=रिया
+    Tethys{0}=टेथिस
+    Dione{0}=डायोनी
+    Mimas{0}=मीमास
+    Uranus{0}=यूरेनस
+    Miranda{0}=मिरांडा
+    Ariel{0}=एरियल
+    Titania{0}=टाइटानिया
+    Umbriel{0}=अम्ब्रियल
+    Oberon{0}=ओबेरॉन
+    Puck{0}=Puck
+    Neptune{0}=नेपच्यून
+    Proteus{0}=प्रोटियस
+    Triton{0}=ट्राइटन
+    Naiad{0}=नाइएड
+    Pluto{0}=प्लूटो
+    Charon{0}=शेरॉन
+    Nix{0}=Nix
+
+[Landmarks]
+    Sea_of_Tranquility=शांति का सागर
+    Sea_of_Serenity=शांतता का सागर
+    Ocean_of_Storms=तूफानों का महासागर
+    Copernicus_Crater=कोपरनिकस क्रेटर
+    Tycho_Crater=टाइको क्रेटर
+
+    Olympus_Mons=ओलिंपस मॉन्स
+    Valles_Marineris=वैलस मेरिनरिस
+    Gale_Crater=गेल क्रेटर
+    Hellas_Planitia=हेलास प्लानिटिया
+    Arcadia_Planitia=आर्केडिया प्लानिटिया
+    Utopia_Planitia=यूटोपिया प्लानिटिया
+    Jezero_Crater=जेज़ेरो क्रेटर
+
+    Stickney_Crater=स्टिकनी क्रेटर
+
+    Voltaire_Crater=वॉल्टेयर क्रेटर
+    Swift_Crater=स्विफ्ट क्रेटर
+
+    Atalanta_Planitia=अटलांटा प्लेनिटिया
+    Lavinia_Planitia=लाविनिया प्लेनिटिया
+
+    Caloris_Planitia=कैलोरिस प्लेनिटिया
+    Borealis_Planitia=बोरियालिस प्लेनिटिया
+    Maxwell_Montes=मैक्सवेल मोंटेस
+
+    Laica_Crater=लाइका क्रेटर
+    Kachina_Chasmata=काचिना दरारें
+
+    Urvara_Crater=उरवारा क्रेटर
+    Kerwan_Crater=केरवैन क्रेटर
+
+    Bosphorus_Regio=बॉस्फोरस क्षेत्र
+    Colchis_Regio=कोलचिस क्षेत्र
+    Chalybes_Regio=चैलिबीस क्षेत्र
+
+    Conamara_Chaos=कोनामारा अराजकता
+
+    Galileo_Regio=गैलिलियो क्षेत्र
+
+    Equatorial_Ridge=भूमध्यरेखीय कटक
+
+    Verona_Rupes=वेरोना खड़ी ढलान
+    Arden_Corona=आर्डेन कोरोना
+    Elsinore_Corona=एलसिनोर कोरोना
+
+    Mommur_Chasma=मोम्मुर चास्मा
+
+    Wunda_Crater=वंडा क्रेटर
+    Vuver_Crater=वुआवर क्रेटर
+    Skynd_Crater=स्काइंड क्रेटर
+
+    Telemachus=टेलीमैचस
+    Ithaca_Chasma=इथाका चास्मा
+
+    Bogle_Crater=Bogle Crater
+    Lob_Crater=Lob Crater
+    Butz_Crater=Butz Crater
+
+    Palatine_Chasmata=पालेटिन खाइयाँ
+    Evander_Crater=एवेंडर क्रेटर
+
+    Tirawa_Crater=तिरावा क्रेटर
+
+    Tiger_Stripes=बाघ की धारियाँ
+
+    Senkyo_Ocean=सेनक्यो महासागर
+    Fensal_Ocean=फेंसल महासागर
+    Shangri_La_Ocean=शांगरी ला महासागर
+
+    Bona_Chasma=बोना दरार
+
+    Pharos_Crater=फारोस क्रेटर
+
+    Guttae=गुट्टे
+
+    Herschel_Crater=हर्शेल क्रेटर
+
+    Sputnik_Planitia=स्पुतनिक मैदान
+
+    Serenity_Chasma=सेरेनिटी दरार
+    Mordor_Macula=मोर्डोर धब्बा
+
+    Metztli_Crater=Metztli Crater
+
+    Zethus_Crater=Zethus Crater
+
+[Challenges]
+    Liftoff_Title=लिफ्टऑफ
+    Liftoff=लिफ्टऑफ करें और सुरक्षित रूप से उतरें
+
+    Reach10km_Title=10किमी तक पहुँचें
+    Reach10km=10किमी तक पहुँचें और सुरक्षित रूप से उतरें
+
+    ReachSpace_Title=अंतरिक्ष में पहुँचें
+    ReachSpace=%height% तक पहुँचें, फिर पुनः-प्रवेश से बचें और सुरक्षित रूप से उतरें
+
+    Land100kmDownrange_Title=100किमी डाउनरेंज उतरें
+    Land100kmDownrange=प्रक्षेपण स्थल से कम से कम 100किमी दूर उतरें
+
+    ReachLowEarthOrbit_Title=निम्न पृथ्वी कक्षा में पहुँचें
+    ReachLowEarthOrbit=निम्न पृथ्वी कक्षा में पहुँचें, फिर सुरक्षित रूप से उतरें
+
+    ReachHighEarthOrbit_Title=उच्च पृथ्वी कक्षा में पहुँचें
+    ReachHighEarthOrbit=उच्च पृथ्वी कक्षा में पहुँचें, फिर सुरक्षित रूप से उतरें
+
+    MoonOrbit_Title=चंद्रमा की कक्षा
+    MoonOrbit=निम्न चंद्रमा कक्षा में प्रवेश करें, फिर सुरक्षित रूप से लौटें
+
+    MoonTour_Title=चंद्रमा का भ्रमण
+    MoonTour=3 अलग-अलग स्थलों पर उतरें, फिर सुरक्षित रूप से लौटें
+
+    AsteroidImpact_Title=क्षुद्रग्रह टकराव
+    AsteroidImpact=पकड़े गए क्षुद्रग्रह की सतह से 200+ मी/से की गति से टकराएँ
+
+    MarsGrandTour_Title=मंगल का भव्य भ्रमण
+    MarsGrandTour=मंगल, फोबोस और डेमोस पर एक ही उड़ान में लैंड करें, फिर सुरक्षित लौटें
+
+    VenusLanding_Title=शुक्र अवतरण
+    VenusLanding=घने वायुमंडल से उतरें और शुक्र की सतह पर लैंड करें
+
+    VenusReturn_Title=शुक्र वापसी
+    VenusReturn=शुक्र की सतह पर लैंड करें, फिर घने वायुमंडल से ऊपर उठें और सुरक्षित लौटें
+
+    MercuryLanding_Title=बुध अवतरण
+    MercuryLanding=बुध की सतह पर लैंड करें
+
+    MercuryReturn_Title=बुध वापसी
+    MercuryReturn=बुध की सतह पर लैंड करें, फिर सुरक्षित लौटें
+
+[Achievements]
+    Reached_Karman_Line=कर्मन रेखा पार की, वायुमंडल छोड़ते हुए अंतरिक्ष में पहुँचे
+    Reached_Height=%height% ऊँचाई पर पहुँचे
+
+[Mod Loader]
+    Mods_Button=मॉड्स
+    Mods_Still_Loading=मॉड लोडिंग अभी समाप्त नहीं हुई है। कृपया प्रतीक्षा करें।
+    ModType_Label=मॉड प्रकार: %type%
+    Version_Label=संस्करण: %version%
+    CodeMod_Name=कोड मॉड
+    PartAssetPack_Name=पुर्जे एसेट पैक
+    TexturePack_Name=टेक्सचर एसेट पैक
+    SolarSystemPack_Name=सौर मंडल पैक
+    CodeModNotAllowedOnMobile=समर्थित नहीं: मोबाइल पर कस्टम कोड निष्पादन प्रतिबंधों के कारण, कस्टम कोड वाले मॉड्स समर्थित नहीं हैं।
+    Author_Label=लेखक: %name%
+    Changes_Warning=क्या आप अभी गेम को पुनः लॉन्च करना चाहेंगे, ताकि मॉड परिवर्तन प्रभावी हों?
+    Relaunch=पुनः लॉन्च करें
+
+    Set_ModsFolder_Question=मॉड फ़ोल्डर का चयन करने से गेम सेव डेटा भी उस फ़ोल्डर में चला जाएगा।
+    Set_ModsFolder_Question=आपका डेटा स्वचालित रूप से फ़ोल्डर में कॉपी हो जाएगा।
+
+    Lost_Access_Mods=स्टोरेज फ़ोल्डर तक पहुँच समाप्त हो गई है।
+    Lost_Access_Mods=सेव तक पहुँचने के लिए उसी फ़ोल्डर का पुनः उपयोग करें।
+    Lost_Access_Mods=पुराना फ़ोल्डर यहाँ था: %path%
+
+    Set_ModsFolder_Continue=जारी रखें
+
+    Set_ModsFolder_Confirm_Copy=क्या आप अपने सभी सेव यहाँ से कॉपी करना चाहते हैं:
+    Set_ModsFolder_Confirm_Copy=%oldPath%
+    Set_ModsFolder_Confirm_Copy=यहाँ तक:
+    Set_ModsFolder_Confirm_Copy=%newPath%
+    Set_ModsFolder_Confirm_Copy=यह नई जगह पर सेव डेटा को अधिलेखित कर देगा और विनाशकारी हो सकता है!
+
+[Notifications]
+    Notify_For_New_Releases=क्या आप नए अपडेट जारी होने पर सूचित होना चाहेंगे?
+    Notify_Me=मुझे सूचित करें!

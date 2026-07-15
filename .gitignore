@@ -1,0 +1,54 @@
+# This .gitignore is configured specifically for Unity projects.
+
+# --- Unity Temporary & Build Files ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+/[Vv]alidationSuite/
+
+# --- User-Specific Settings & Layouts ---
+/[Uu]ser[Ss]ettings/
+
+# --- Asset Store Packages ---
+# If you want to track assets inside the project, keep this ignored. 
+# It prevents committing massive asset store downloads.
+/[Aa]ssets/AssetStoreTools*
+
+# --- IDE & Editor Files ---
+# Visual Studio
+.vs/
+ExportedProject.sln
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Rider
+.idea/
+*.sln.iml
+*.userprefs
+
+# VS Code
+.vscode/
+
+# --- OS-Specific Files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

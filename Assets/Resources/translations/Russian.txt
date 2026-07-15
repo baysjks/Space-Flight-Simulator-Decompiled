@@ -1,0 +1,1120 @@
+[None]
+    None=None
+    Font=normal
+
+[General]
+    Cancel=Отмена
+    Close=Закрыть
+
+    On=Вкл
+    Off=Выкл
+
+    Open_Settings_Button=Настройки
+    Open_Cheats_Button=Читы
+    Help=Помощь
+
+    Build_Rocket=Собрать ракету
+    Resume_Game=Продолжить игру
+    Return_To_Main_Menu=Главное меню
+    Exit_To_Main_Menu=Главное меню
+
+[Main Menu]
+    Play=Играть
+
+    Video_Tutorials_OpenButton=Обучающие видео
+    Video_Orbit=Выход на орбиту
+    Video_Moon=Посадка на Луну
+    Video_Dock=Стыковка
+
+    Development_Preview=В разработке
+    Development_Preview_Explanation=Здесь отображаются обновления, над которыми мы работаем
+
+    Mod_Loader_OpenButton=Загрузчик модов
+    Download_Mods=Скачать Моды
+    Open_Mods_Folder=Открыть папку модов
+
+    Community_OpenButton=Сообщество
+    Community_Youtube=YouTube
+    Community_Discord=Discord
+    Community_Reddit=Reddit
+    Community_Forums=Forums
+
+    Credits_OpenButton=Авторы
+
+    Credits_Text=<Size=70> Štefo Mai Morojna </size>
+    Credits_Text=Дизайнер — программист — художник
+    Credits_Text=
+    Credits_Text=<Size=70> Jordi van der Molen </size>
+    Credits_Text=Программист
+    Credits_Text=
+    Credits_Text=<Size=70> Chris Christo </size>
+    Credits_Text=Программист
+    Credits_Text=
+    Credits_Text=<Size=70> Josh </size>
+    Credits_Text=Программист
+    Credits_Text=
+    Credits_Text=<Size=70> Aidan Ginise </size>
+    Credits_Text=Программист
+    Credits_Text=
+    Credits_Text=<Size=70> Andrey Onischenko </size>
+    Credits_Text=Программист
+    Credits_Text=
+    Credits_Text=<Size=70> Aris Semertzidis </size>
+    Credits_Text=Программист
+    Credits_Text=
+    Credits_Text=<Size=70> Davi Vasc </size>
+    Credits_Text=Композитор
+    Credits_Text=
+    Credits_Text=<Size=70> Ashton Mills </size>
+    Credits_Text=Композитор
+    Credits_Text=
+    Credits_Text=
+    Credits_Text=<color=70>Михаил Фролов, Иван Фомин</color>
+    Credits_Text=Русская локализация
+
+    First_Time_Playing_Question=Впервые играете в
+    First_Time_Playing_Question=Spaceflight Simulator?
+
+    First_Time_Playing_Yes=Играю в первый раз
+    First_Time_Playing_No=Уже играл(а) раньше
+
+    Update_Available=Доступно обновление!
+    Update_Available=
+    Update_Available=Текущая версия: %old%
+    Update_Available=Актуальная версия: %new%
+
+    Update_Confirm=Обновить
+
+    Rate_Title=Желаете ли вы оставить отзыв об игре?
+    Rate_Title=
+    Rate_Title=Мы уделяем много времени качеству игры, ваши отзывы помогают нам развивать её
+    Rate_Title=
+    Rate_Title=Даже среди тысяч отзывов мы прочтём значительную часть!
+
+    Rate_Confirm=Оставить отзыв
+
+    Exit_Button=Выйти
+    Close_Game=Закрыть игру?
+    Follow_Development=Следить за разработкой
+
+[Worlds Menu]
+    Create_New_World_Button=Создать мир
+    World_Delete=Удалить мир?
+
+# Create menu
+    Create_World_Title=Название мира
+    Default_World_Name=Новый мир
+    Select_Solar_System=Выберите систему планет для мира
+
+    Select_Solar_System__NotFound=Не удалось найти систему:
+    Select_Solar_System__NotFound=%system%
+    Select_Solar_System__NotFound=
+    Select_Solar_System__NotFound=Выберите новую систему планет
+
+    Default_Solar_System=Солнечная система (по умолчанию)
+    Custom_Solar_System=%name% (мод)
+
+# World info
+    World_Mode_Name=Режим: %value%
+    Mode_Sandbox=Песочница
+    Mode_Challenge=Испытание
+    Mode_Career=Карьера
+
+    Allow_Cheats_Name=Читы: %value%ючены
+    Allow_Cheats_Label=Разрешить читы
+
+    Allow_Quicksaves_Name=Сохранения: %value%ючены
+    Allow_Quicksaves_Label=Разрешить сохранения
+
+    World_Difficulty_Name=Сложность: %value%
+    Difficulty_Easy=Лёгкий
+    Difficulty_Normal=Обычная
+    Difficulty_Hard=Тяжёлая
+    Difficulty_Medium=Средний
+    Difficulty_Extreme=Экстремальный
+    Difficulty_Realistic=Реалистичная
+
+    World_SolarSystem_Name=Солнечная система: %value%
+
+    Last_Played=Последняя игра: %value% назад
+    Just_Played=Последняя игра: только что
+    Time_Played=Время игры: %value%
+
+[World Create Menu]
+    World_Create_Title=Создать мир
+    World_Name_Label=Название мира:
+    Solar_System_Label=Система планет:
+    Mode_Label=Режим:
+    Difficulty_Label=Сложность:
+
+[Teleport Menu]
+    Teleport_Cheat=Телепорт
+    Teleport_Action=Телепорт
+    Planet_Select=Небесное тело:
+    Surface_Teleport_Type=Поверхность
+    Orbit_Teleport_Type=Орбита
+    Teleport_Longitude=Долгота:
+    Teleport_Height=Высота (%unit%):
+    Teleport_Orbit_Prograde=Прямая
+    Teleport_Orbit_Retrograde=Обратная
+
+[Saving]
+# Blueprint stuff
+    Blueprints_Menu_Title=Чертежи
+    Unnamed_Blueprint=Чертёж
+    Save_Blueprint=Сохранить чертёж
+    Load_Blueprint=Загрузить чертёж
+    Cannot_Save_Empty_Build=Нельзя сохранять пустой чертёж
+
+# Quicksave stuff
+    Quicksaves_Menu_Title=Сохранения
+    Unnamed_Quicksave=Сохранённая игра
+    Create_Quicksave=Сохранить игру
+    Load_Quicksave=Загрузить игру
+
+# Save and load menus
+    Save=Сохранить
+    Load=Загрузить
+    Import=Импорт
+    Delete=Удалить
+    Rename=Переименовать
+    Create=Создать
+    Delete_File_With_Type=Удалить %filetype{1}% %filename%
+
+# In progress
+    Saving_In_Progress=Сохранение...
+    Loading_In_Progress=Загрузка...
+    Importing_In_Progress=Импорт...
+
+# filetype (injected)
+    Blueprint{0}=Чертёж
+    Blueprint{1}=чертёж
+    Blueprint{2}=Новый чертёж
+    Quicksave{0}=Сохранение
+    Quicksave{1}=сохранение
+    Quicksave{2}=Новое сохранение
+
+# Ask overwrite menu
+    File_Already_Exists=%filetype{0}% с таким названием уже существует
+    Overwrite_File=Заменить %filetype{1}%
+    New_File=%filetype{2}%
+
+# Load failure
+    Load_Failed=Не удалось загрузить %filetype{1}% из %filepath%
+
+[Purchasing]
+    Open_Shop_Menu=Дополнения
+    Open_Shop_Menu_2=Магазин
+    Expansions_List_Title=Расширения и наборы
+    Bundles_List_Title=Комплекты
+    Parts_Expansion=Дополнение деталей
+    Expand_View_Button=Развернуть
+    Redstone_Atlas_Pack=Набор Redstone и Atlas
+    Skins_Expansion=Дополнение текстур
+    Gas_Giants_Expansion=Расширение «Газовые гиганты»
+    Ice_Giants_Expansion=Расширение «Ледяные гиганты»
+    Cheats_Expansion=Читы
+    Infinite_Area_Expansion=Бесконечное поле
+    Builder_Bundle=Набор строителя
+    Sandbox_Bundle=Набор песочницы
+    Full_Bundle=Полный набор
+    Upgrade_To_Full_Bundle=Полный набор
+    Most_Popular_Purchase=Самое популярное!
+    No_Connection=[Нет соединения]
+
+    Mac_Full_Version=Полная версия
+    View_Part_Expansion=Открыть дополнение
+
+    Not_All_Parts_Are_Owned_Full_Version=Не все детали куплены
+    Not_All_Parts_Are_Owned_Full_Version=Отключены некупленные детали
+    Not_All_Parts_Are_Owned_Full_Version=
+    Not_All_Parts_Are_Owned_Full_Version=Просмотреть пакет деталей?
+
+    More_Parts=Больше деталей
+    More_Skins=Больше текстур
+    Cannot_Use_Cheats_In_Career=Читы можно использовать только в режиме "Песочница"
+    Get_Infinite_Build_Area_Button=Приобрести Бесконечное поле
+    Get_Cheats_Expansion_Button=Приобрести Читы
+
+    Buy_Product=Купить %product% %price%
+
+    Timed_Sale_Text=%product_name% -%sale_percent%
+    Timed_Sale_Text=%time_left%
+
+    Time_Upgrade_Text=%product_name% -%sale_percent%
+    Time_Upgrade_Text=%time_left%
+
+    Purchase_Thanks_Msg=Вы приобрели %product%
+    Purchase_Thanks_Msg=
+    Purchase_Thanks_Msg=Спасибо за вашу поддержку!
+    Purchase_Thanks_Msg=Отправляйтесь исследовать звёзды!
+
+    Owned=%product% (есть)
+    Restore_Open=Восстановить покупки
+
+# Parts Expansion
+    PartsExpansion_Tanks=Множество вариантов топливных баков!
+    PartsExpansion_Engines=Двигатели высокой мощности!
+    PartsExpansion_Parts=Детали всех возможных форм и размеров!
+    PartsExpansion_Build=Огромное поле сборки для воплощения ваших идей в жизнь!
+
+# Skins Expansion
+    SkinsExpansion_Tanks=Наносите на детали разнообразные текстуры!
+    SkinsExpansion_Interstages=Окрашивайте всё от отделителей...
+    SkinsExpansion_Nosecones=... до носовых конусов...
+    SkinsExpansion_Fairings=... и даже обтекателей!
+
+# Planets Expansion
+    PlanetsExpansion_Jupiter=Исследуйте систему Юпитера и четырёх его крупнейших спутников!
+    PlanetsExpansion_Saturn=Посетите Сатурн, его эффектные кольца и его разнообразные спутники!
+    PlanetsExpansion_SaturnMoons=Приводнитесь в метановых океанах Титана и станьте свидетелем гейзеров Энцелада!
+
+    PlanetsExpansion_Uranus=Откройте для себя ледяной гигант Уран и его суровые спутники.
+    PlanetsExpansion_Uranus=Исследуйте высокие скалы Миранды и ледяные равнины Ариэля!
+
+    PlanetsExpansion_Neptune=Отправьтесь к Нептуну, далекому ледяному гиганту, и посетите захваченный спутник Тритон!
+
+    PlanetsExpansion_Pluto=Посетите Плутон и его двойной спутник Харон.
+    PlanetsExpansion_Pluto=Приземлитесь на ледяные ландшафты и горы этих далеких холодных миров!
+
+# Full bundle
+    FullBundle_Description=Получите все расширения по сниженной цене!
+
+    GoogleSignIn=Войти
+    GoogleSignOut=Выйти
+    SignInForPurchaseRecovery=Войти, чтобы восстановить покупки
+    CurrentGoogleAcc=Аккаунт: %email%
+    RecoveredPurchases=Восстановленные покупки:
+    PurchaseAddId=Добавить ID
+    PurchaseAlreadyRegistered=Этот ID покупки уже зарегистрирован.
+    OrderNotFound=Покупка не найдена, убедитесь, что ID верен.
+
+    OrderNotProcessed=Эта покупка не была обработана должным образом.
+    OrderNotProcessed=Возможно, был произведен возврат средств.
+
+    PurchaseNotConsumed=Эта покупка должна функционировать нормально и не может быть востребована.
+    PurchaseNotConsumed=Попробуйте использовать обычную опцию восстановления.
+
+    RestoredSuccessfully=Эта покупка должна функционировать нормально и не может быть востребована.
+    RestoredSuccessfully=Попробуйте использовать обычную опцию восстановления.
+
+[Sharing]
+    Share_Button=Поделиться
+    Upload_Blueprint_PC=Опубликовать чертёж
+    Download_Blueprint_PC=Скачать чертёж
+    Share_Button_PC=Поделиться
+    Download_Confirm=Скачать
+    URL_Field_TextBox=URL чертежа
+    Empty_Upload=Нельзя публиковать пустой чертёж
+    Uploading_Message=Публикация...
+    Upload_Fail=Не удалось опубликовать чертёж
+    Copied_URL_To_Clipboard=URL чертежа скопирован в буфер обмена
+    Sharing_Enter_Prompt=Выберите мир для загрузки чертежа
+    Must_Create_World_Download_BP=Вы должны создать мир, чтобы загрузить чертежи
+    Confirm_Download_Button=Скачать чертёж
+    Downloading_Message=Скачивание...
+    Download_Fail=Не удалось скачать чертёж
+    URL_Invalid=Некорректный URL чертежа
+    Sharing_Connect_Fail=Не удалось установить соединение с сервером
+
+[Settings Mobile]
+    Music_Name=Музыка
+    Sound_Name=Звук
+    Screen_Rotation_Name=Поворот экрана
+    FPS_Name=Лимит FPS
+    Language_Name=Язык
+    Menu_Scale=Масштаб
+    Menu_Opacity=Непрозрачность
+    Shakes_Name=Тряска камеры
+    Orbit_Line_Count=Прогноз орбиты
+    Anti_Aliasing=Сглаживание
+    Set_Save_Location=Задать место сохранения
+    Change_Save_Location=Сменить место сохранения
+    Open_Save_Location=Показать место сохранения
+
+    Current_Save_Location=Текущее место сохранения:
+    Current_Save_Location=%path%
+
+[Cheats]
+    Infinite_Build_Area_Name=Бесконечное поле
+    Part_Clipping_Name=Наложение деталей
+    Infinite_Fuel_Name=Бесконечное топливо
+    No_Atmospheric_Drag_Name=Нет аэродинамики
+    No_Collision_Damage_Name=Нет урона от ударов
+    No_Gravity_Name=Нет гравитации
+    No_Heat_Damage_Name=Нет теплового урона
+    No_Burn_Marks_Name=Нет следов горения
+    Refill_Fuel_Tanks=Заправить баки
+    Refilled_Tanks=Заправлены все топливные баки
+    Unlock_Cheats_Button=Включить читы
+
+    Unlock_Cheats_Warning=После включения читов режим вашего мира изменится с "Испытание" на "Песочница"
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Это действие нельзя будет отменить
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Хотите продолжить?
+
+[Tutorials]
+
+    Tut_Drag_And_Drop=Перетаскивайте детали,
+    Tut_Drag_And_Drop=чтобы собрать ракету
+
+    Tut_Part_Info=Нажмите, чтобы посмотреть
+    Tut_Part_Info=информацию о детали
+
+    Tut_Use_Part=Нажмите на Двигатель, чтобы включить его!
+    Tut_Use_Part=(Нажимайте на Детали, чтобы использовать их)
+
+    Tut_Retry=Изменить ракету
+    Tut_Retry=и повторить запуск?
+
+    Tut_Ignition=Зажигание!
+
+    Tut_Throttle=Установите Дроссель
+    Tut_Throttle=на 100%
+
+    Tut_Double_Click=Дважды щёлкните, чтобы выделить
+    Tut_Double_Click=все связанные детали
+
+    Tut_Symmetry_Mode=Режим симметрии
+    Tut_Area_Select=Зажмите и перетащите для выделения области
+
+    Tut_Stages=Ступени позволяют активировать
+    Tut_Stages=несколько деталей одновременно
+
+    Tut_Parachute=Используйте парашюты, чтобы
+    Tut_Parachute=безопасно посадить ваш экипаж
+    Tut_Parachute=в конце полёта
+
+    Tut_Capsule=Небольшая капсула с
+    Tut_Capsule=одним астронавтом внутри
+
+    Tut_Separator=Используйте разделители для
+    Tut_Separator=отсоединения ступеней, когда
+    Tut_Separator=у них заканчивается топливо
+
+    Tut_Fuel_Tanks=Топливные баки
+    Tut_Rocket_Engines=Ракетные двигатели
+    Tut_Example_Rockets=Примеры ракет
+    Tut_Infinite_Area=Неограниченную область можно включить в читах
+
+    Tut_No_Fuel_Source=У двигателя нет
+    Tut_No_Fuel_Source=источника топлива
+
+[Hub]
+    Funds_Text=Бюджет: %funds%
+    Go_To_Space_Center=Космический центр
+    Exit_To_Space_Center=Космический центр
+    Research_And_Development=Исследования %complete%/%total%
+    Challenges_Info=Испытания: %complete%/%total%
+    Challenges_Button=Испытания: %complete%/%total%
+    Challenges_Title=Испытания:
+
+    Challenges_Completed=<size=55>Испытание пройдено:</size>
+    Challenges_Completed=%challenge%
+
+    This_Is_Challenging_Game=Это сложная игра, которая
+    This_Is_Challenging_Game=требует терпения и настойчивости
+
+    Rocket_Science_Is_Hard=Ракетная наука — это сложно
+    Dont_Give_Up=Не сдавайтесь, продолжайте попытки, и вы добьетесь успеха!
+    New_Part_Unlock_Available=Доступна новая деталь
+    Insufficient_Funds=Недостаточно средств
+
+[Build]
+    Build_New_Rocket=Новая ракета
+    New=Новый
+    Expand_Last_Rocket=Продолжить сборку
+
+    Not_All_Parts_Owned=Не все детали куплены
+    Not_All_Parts_Owned=Отключены некупленные детали
+    Not_All_Parts_Owned=
+    Not_All_Parts_Owned=Посмотреть полную версию?
+
+    Symmetry_On=Симметрия: включена
+    Symmetry_Off=Симметрия: выключена
+
+    Interior_View_On=Вид интерьера: включен
+    Interior_View_Off=Вид интерьера: выключен
+
+    Launch_Button=Запуск
+    Move_Rocket_Button=Переместить
+
+# Clear build area
+    Clear_Warning=Очистить поле сборки?
+    Clear_Confirm=Очистить
+    Auto_Detach_Capsule=Автоотстыковка капсулы
+
+# Launch warnings
+    Warnings_Title=ВНИМАНИЕ:
+    Missing_Capsule=На ракете отсутствует капсула, что делает её неуправляемой
+    Missing_Parachute=На ракете отсутствует парашют
+    Missing_Heat_Shield=На ракете отсутствует тепловой щит
+    Missing_Fuel_Popup=У двигателя нет источника топлива
+
+    Too_Heavy=Ракета слишком тяжела, чтобы взлететь
+    Too_Heavy=%mass%
+    Too_Heavy=%thrust%
+
+    Launch_Anyway_Button=Всё равно запустить
+
+    Launch_Horizontally_Ask=Запустить горизонтально?
+    Launch_Horizontally_Confirm=Горизонтально
+    Launch_Vertically_Confirm=Вертикально
+
+# Example rockets
+    Example_Rockets_OpenMenu=Примеры ракет
+    Basic_Rocket=Простая ракета
+    Stages=Ступени
+    Ideal_Stages=Идеальные ступени
+    Lander=Посадочный аппарат
+
+[Map]
+    Toggle_Map_Button=Карта
+    Escape=Выход
+    Encounter=Вход
+    Rendezvous=Сближение
+    Transfer=Стартовое окно
+
+[Game]
+    Throttle_On=Вкл
+    Throttle_Off=Выкл
+    Ignition=ЗАЖИГАНИЕ
+    RCS=РСУ
+    Rocket_Has_No_RCS=Ваша ракета без двигателей RCS
+
+# Game supports screen rotation, we split into 2 lines in vertical mode
+    Height_Terrain_Vertical=Высота (рельеф):
+    Height_Terrain_Vertical=
+    Height_Terrain_Vertical=%height%
+
+    Height_Vertical=Высота:
+    Height_Vertical=
+    Height_Vertical=%height%
+
+    Velocity_Vertical=Скорость:
+    Velocity_Vertical=
+    Velocity_Vertical=%speed%
+
+    Velocity_Relative_Vertical=Скорость (цель):
+    Velocity_Relative_Vertical=
+    Velocity_Relative_Vertical=%speed%
+
+    Distance_Relative_Vertical=Расстояние (цель):
+    Distance_Relative_Vertical=
+    Distance_Relative_Vertical=%distance%
+
+    Angle_Vertical=Наклон:
+    Angle_Vertical=
+    Angle_Vertical=%angle% / %targetAngle%
+
+    Height_Terrain_Horizontal=Высота (рельеф): %height%
+    Height_Horizontal=Высота: %height%
+    Velocity_Horizontal=Скорость: %speed%
+    Velocity_Relative_Horizontal=Скорость (цель): %speed%
+    Distance_Relative_Horizontal=Расстояние (цель): %distance%
+    Angle_Horizontal=Наклон: %angle% / %targetAngle%
+
+    Relative_Velocity_Arrow=Относительная скорость
+    Relative_Velocity_Arrow=%velocity%
+
+    Side_Velocity_Arrow=Боковая скорость
+    Side_Velocity_Arrow=%velocity%
+
+    Forward_Velocity_Arrow=Расстояние
+    Forward_Velocity_Arrow=%distance%
+    Forward_Velocity_Arrow=
+    Forward_Velocity_Arrow=Скорость
+    Forward_Velocity_Arrow=%velocity%
+
+[Failure menu]
+    Failure_Cause=ПРИЧИНА АВАРИИ:
+    Failure_Crash_Into_Rocket=Столкновение с другим аппаратом
+    Failure_Crash_Into_The_Ocean=Разбился в океане
+    Failure_Burn_Up=Сгорание при входе в атмосферу
+
+[Dynamic_Planet_Specific]
+    Failure_Crash_Into_Terrain=Врезался в поверхность %planet{1}%
+    LandAndReturn_Title=Посадка на %planet{0}%
+    LandAndReturn=Приземлиться на поверхность %planet{1}%, затем безопасно вернуться
+    Survived_Reentry=Вошел в атмосферу %planet{1}%, максимальная температура %temperature%
+
+    Reached_Low_Orbit=Достиг низкой орбиты %planet{1}%
+    Reached_High_Orbit=Достиг высокой орбиты %planet{1}%
+    Descend_Low_Orbit=Спустился на низкую орбиту %planet{2}%
+    Capture_Low_Orbit=Вышел на низкую орбиту %planet{2}%
+    Capture_High_Orbit=Вышел на высокую орбиту %planet{2}%
+
+    Entered_Lower_Atmosphere=Вошел в нижние слои атмосферы %planet{1}%
+    Entered_Upper_Atmosphere=Вошел в верхние слои атмосферы %planet{3}%
+    Left_Lower_Atmosphere=Достиг верхних слоев атмосферы %planet{3}%
+    Left_Upper_Atmosphere=Покинул атмосферу %planet{3}%
+
+    Landed=Приземлился на поверхность %planet{1}%
+
+    Landed_At_Landmark=Приземлился на поверхность %planet{1}%
+    Landed_At_Landmark=<size=55>Местоположение: %landmark%</size>
+
+    Landed_At_Landmark__Short=Приземлился на поверхность %planet{1}%
+    Landed_At_Landmark__Short=- %landmark% -
+
+    Crashed_Into_Terrain=Разбился о поверхность %planet{1}%
+
+    Entered_SOI=Вошел в сферу влияния %planet{1}%
+    Escaped_SOI=Покинул сферу влияния %planet{1}%
+
+    Docked_Suborbital=Состыковался на суборбитальной траектории %planet{1}%
+    Docked_Orbit_Low=Пристыкован на низкой орбите %planet{1}%
+    Docked_Orbit_Transfer=Пристыкован на переходной орбите %planet{1}%
+    Docked_Orbit_High=Пристыкован на высокой орбите %planet{1}%
+    Docked_Escape=Пристыкован на траектории ухода от %planet{1}%
+    Docked_Surface=Пристыкован на поверхности %planet{1}%
+
+    Recover_Home=Благополучно возвращён на %planet{2}%
+
+[End mission menu]
+    Recover_Rocket=Вернуть
+    Destroy_Rocket=Уничтожить
+    Debris_Recover=Вернуть обломок
+    Debris_Destroy=Уничтожить обломок
+    Debris_Recover_Title=Вернуть обломок?
+    Debris_Destroy_Title=Уничтожить обломок?
+    View_Mission_Log=События полёта
+
+# Restart menu
+    Restart_Mission_To_Launch_Warning=ВНИМАНИЕ:
+    Restart_Mission_To_Launch_Warning=Весь несохранённый прогресс будет утерян
+
+    Restart_Mission_To_Build_Warning=ВНИМАНИЕ:
+    Restart_Mission_To_Build_Warning=Весь несохранённый прогресс будет утерян
+
+    Restart_Mission_To_Launch=Вернуться к запуску
+    Restart_Mission_To_Build=Вернуться к сборке
+    Revert_30_Secs=Вернуться на 30 сек
+    Revert_3_Min=Вернуться на 3 мин
+
+# End mission menu
+    End_Challenges_Title=Испытания:
+    End_Logs_Title=События полёта:
+    Continue_To_Log=Продолжить
+    Back_To_Challenges=Назад
+
+# Clear space junk/debris
+    Clear_Debris_Warning=Убрать обломки?
+    Clear_Debris_Warning=
+    Clear_Debris_Warning=Все неуправляемые аппараты будут удалены
+
+    Clear_Debris_Confirm=Убрать обломки
+
+# Select menu
+    Navigate_To=Выбрать цель
+    End_Navigation=Отменить цель
+    Focus=Сфокусироваться
+    Unfocus=Расфокусироваться
+    Track=Отслеживать
+    Stop_Tracking=Прекратить слежку
+    Switch_To=Переключиться
+
+[Rocket]
+    Default_Rocket_Name=Ракета
+    No_Control_Msg=Нет контроля
+
+[Timewarp]
+    Msg_Timewarp_Speed=Ускорение времени: %speed%x
+
+    Cannot_Timewarp_Below_Basic=Нельзя ускорять время ниже %height%
+    Cannot_Timewarp_Below=Нельзя ускорять время быстрее %speed%x на высоте ниже %height%
+    Cannot_Timewarp_While_Moving_On_Surface=Нельзя ускорять время быстрее %speed%x при движении по поверхности
+    Cannot_Timewarp_While_Moving_Water=Нельзя использовать ускорение времени быстрее чем в %speed%x раз, двигаясь по воде
+    Cannot_Timewarp_While_Accelerating=Нельзя ускорять время быстрее %speed%x с включенными двигателями
+    Cannot_Use_Part_While_Timewarping=Нельзя использовать %part{1}% при ускоренном времени
+    Cannot_Turn_While_Timewarping=Нельзя поворачивать при ускоренном времени
+
+    Timewarp_To_Button=Ускорить время
+
+[Units]
+    Thrust_To_Weight_Ratio=Тяга / вес: %value%
+    Mass=Масса: %value%т
+    Density=Плотность: %value%
+    Thrust=Тяга: %value%т
+    Burn_Time=Время работы: %value%с
+    Efficiency=Удельный импульс: %value%с
+    Mass_Unit=т
+    Meter_Unit=м
+    Km_Unit=км
+    Meter_Per_Second_Unit=м/с
+
+[Timestamps]
+    Second_Short=%value%с
+    Minute_Short=%value%м
+    Hour_Short=%value%ч
+    Day_Short=%value%д
+
+[Resource Types]
+    Solid_Fuel{0}=Твёрдое топливо
+    Solid_Fuel{1}=твёрдое топливо
+    Solid_Fuel{2}=твёрдого топлива
+
+    Solid_Fuel{3}=Твёрдое
+    Solid_Fuel{3}=топливо:
+
+    Liquid_Fuel{0}=Топливо
+    Liquid_Fuel{1}=топливо
+    Liquid_Fuel{2}=топлива
+    Liquid_Fuel{3}=Топливо:
+
+[Resource Uses]
+    Resource_Bars_Title=%resource_name{3}%
+    Info_Resource_Amount=%resource{0}%: %amount%
+    Msg_No_Resource_Source=Нет источника %resource{2}%
+    Msg_No_Resource_Left=Отсутствует %resource{1}%
+
+[Part Categories]
+    Basic_Parts=Основные
+    Six_Wide_Parts=6 в ширину
+    Eight_Wide_Parts=8 в ширину
+    Ten_Wide_Parts=10 в ширину
+    Twelve_Wide_Parts=12 в ширину
+    Engine_Parts=Двигатели
+    Aerodynamics_Parts=Аэродинамика
+    Fairings_Parts=Обтекатели
+    Structural_Parts=Структурные
+    Other_Parts=Другие
+    Redstone_Atlas=Редстоун Атлас
+    Boosters=Ускорители
+
+[Part Names]
+    Capsule_Name{0}=Капсула
+    Capsule_Name{1}=капсулу
+    Probe_Name{0}=Зонд
+    Probe_Name{1}=зонд
+    Parachute_Name{0}=Парашют
+    Parachute_Name{1}=парашют
+
+    Kolibri_Engine_Name{0}=Двигатель Колибри
+    Kolibri_Engine_Name{1}=двигатель Колибри
+    Hawk_Engine_Name{0}=Двигатель Ястреб
+    Hawk_Engine_Name{1}=двигатель Ястреб
+    Valiant_Engine_Name{0}=Двигатель Храбрый
+    Valiant_Engine_Name{1}=двигатель Храбрый
+    Titan_Engine_Name{0}=Двигатель Титан
+    Titan_Engine_Name{1}=двигатель Титан
+    Frontier_Engine_Name{0}=Двигатель Рубеж
+    Frontier_Engine_Name{1}=двигатель Рубеж
+    Peregrine_Engine_Name{0}=Двигатель Сапсан
+    Peregrine_Engine_Name{1}=двигатель Сапсан
+    Ion_Engine_Name{0}=Ионный двигатель
+    Ion_Engine_Name{1}=ионный двигатель
+    RCS_Thruster_Name{0}=Двигатели РСУ
+    RCS_Thruster_Name{1}=двигатели РСУ
+
+    Solid_Rocket_Booster{0}=Твердотопливный ускоритель
+    Solid_Rocket_Booster{1}=твердотопливный ускоритель
+
+    Fuel_Tank_Name{0}=Топливный бак
+    Fuel_Tank_Name{1}=топливный бак
+    Separator_Name{0}=Отделитель
+    Separator_Name{1}=отделитель
+    Side_Separator_Name{0}=Боковой отделитель
+    Side_Separator_Name{1}=боковой отделитель
+    Structural_Part_Name{0}=Структурная деталь
+    Structural_Part_Name{1}=структурную деталь
+    Landing_Leg_Name{0}=Посадочная опора
+    Landing_Leg_Name{1}=посадочную опору
+    Aerodynamic_Nose_Cone_Name{0}=Носовой конус
+    Aerodynamic_Nose_Cone_Name{1}=носовой конус
+    Aerodynamic_Fuselage_Name{0}=Фюзеляж
+    Aerodynamic_Fuselage_Name{1}=фюзеляж
+    Fairing_Name{0}=Обтекатель
+    Fairing_Name{1}=обтекатель
+    Rover_Wheel_Name{0}=Колесо
+    Rover_Wheel_Name{1}=колесо
+    Docking_Port_Name{0}=Стыковочный порт
+    Docking_Port_Name{1}=стыковочный порт
+    Solar_Panel_Name{0}=Солнечная панель
+    Solar_Panel_Name{1}=солнечную панель
+    Battery_Name{0}=Батарея
+    Battery_Name{1}=батарею
+    RTG_Name{0}=РИТЭГ
+    RTG_Name{1}=РИТЭГ
+    Heat_Shield_Name{0}=Тепловой щит
+    Heat_Shield_Name{1}=тепловой щит
+    Fuel_Pipe_Name{0}=Топливная труба
+    Fuel_Pipe_Name{1}=топливную трубу
+    A_7_Engine_Name=Двигатель А-7
+    Side_Cover_Name=Боковая обшивка
+    Cover_name=Обшивка
+    Fuselage_Name=Фюзеляж
+    LR_89_5_Engine_Name=Двигатель LR-89-5
+    LR_105_5_Engine_Name=Двигатель LR-105-5
+    Adapter_Name=Адаптер
+    Engine_Base_Name=Основание двигателя
+    Retro_Pack_Name=Ретро-пакет
+    LES_Name=Система аварийного спасения
+
+[Part Descriptions]
+    Capsule_Description=Небольшая капсула, вмещает одного космонавта
+    Probe_Description=Беспилотный зонд, используется для миссий в один конец
+    Parachute_Description=Парашют используется для посадки
+    Fuel_Tank_Description=Топливный бак содержит жидкое топливо и жидкий кислород
+    Separator_Description=Вертикальный отделитель, используется для отделения опустевших ступеней
+    Side_Separator_Description=Горизонтальный отделитель, используется для отделения боковых ускорителей
+    Landing_Leg_Description=Выдвижная посадочная опора, используется для посадки на поверхность небесных тел
+    Structural_Part_Description=Лёгкая и прочная структурная деталь
+    Hawk_Engine_Description=Мощный двигатель с низкой эффективностью, обычно используется на первых ступенях ракеты
+    Titan_Engine_Description=Мощный двигатель с низкой эффективностью, обычно используется на первых ступенях ракеты
+    Valiant_Engine_Description=Слабый, но высокоэффективный двигатель, используется в космосе, когда не требуется большая тяга
+    Frontier_Engine_Description=Слабый, но высокоэффективный двигатель, используется в космосе, когда не требуется большая тяга
+    Kolibri_Engine_Description=Маленький двигатель, используется на посадочных аппаратах
+    Ion_Engine_Description=Очень слабый двигатель с невероятно высокой эффективностью
+    RCS_Thruster_Description=Блок малых двигателей реактивной системы управления, используется для маневрирования и стыковки
+    Booster_Description=Обладает высокой мощностью, но низкой эффективностью, может быть запущен лишь один раз
+    Aerodynamic_Nose_Cone_Description=Аэродинамический носовой конус, используется для улучшения аэродинамики боковых ускорителей
+    Aerodynamic_Fuselage_Description=Аэродинамический фюзеляж, используется для защиты двигателей
+    Fairing_Description=Аэродинамические створки головного обтекателя, используются для защиты полезной нагрузки, размещаемой внутри
+    Battery_Description=Батарея используется для хранения электроэнергии
+    Solar_Panel_Description=Раскрывающаяся солнечная панель, используется для генерации электроэнергии
+    RTG_Description=Радиоизотопный термоэлектрический генератор или же просто РИТЭГ
+    Rover_Wheel_Description=Колесо используется для передвижения по поверхности небесных тел
+    Docking_Port_Description=Стыковочный порт используется для соединения космических аппаратов
+    Heat_Shield_Description=Теплостойкий щит, используется, чтобы пережить вход в атмосферу
+    Fuel_Pipe_Description=Топливная труба используется для перекачки топлива между баками
+
+[Modules]
+    Torque_Module_Torque=Сила вращения: %value%кН
+    Separation_Force=Сила отделения: %value%кН
+    Magnet_Force=Сила магнита: %value%кН
+
+    Max_Heat_Tolerance=Теплостойкость: %temperature%
+
+    State_On{0}=включен
+    State_Off{0}=выключен
+
+    Engine_Module_State=Двигатель %state{1}%
+    Engine_On_Label=Двигатель включен
+    Gimbal_On_Label=Поворот сопла
+
+    Booster_On=Ускоритель: Вкл.
+    Booster_Off=Ускоритель: Выкл.
+    Cannot_Ignite_Covered_Booster=Невозможно запустить закрытый ускоритель
+    Booster_Cannot_Be_Off=Твердотопливные ускорители не могут быть выключены после запуска
+
+    Msg_RCS_Module_State=РСУ %state{1}%а
+
+    Wheel_Module_State=Колесо %state{1}%о
+    Wheel_On_Label=Колесо включено
+
+    Panel_Expanded=Раскрыта
+    Landing_Leg_Expanded=Выдвинута
+
+    Detach_Edges_Label=Отделить основание
+    Adapt_To_Tanks_Label=Адаптация к бакам
+
+    Info_Parachute_Max_Height=Высота раскрытия: %height%
+    Msg_Cannot_Deploy_Parachute_In_Vacuum=Нельзя раскрывать парашют в вакууме
+    Msg_Cannot_Deploy_Parachute_Above=Нельзя раскрывать парашют выше %height%
+    Msg_Cannot_Fully_Deploy_Above=Нельзя полностью раскрывать парашют выше %height%
+    Msg_Cannot_Deploy_Parachute_While_Faster=Нельзя раскрывать парашют при скорости выше %velocity%
+    Msg_Cannot_Deploy_Parachute_While_Not_Moving=Нельзя раскрывать парашют при очень малой скорости
+    Msg_Cannot_Deploy_Parachute_Under_Water=Нельзя раскрыть парашют под водой
+    Msg_Parachute_Half_Deployed=Парашют раскрыт наполовину
+    Msg_Parachute_Fully_Deployed=Парашют раскрыт полностью
+    Msg_Parachute_Cut=Парашют срезан
+
+[Part Pick Categories]
+# Part Categories in Pick Part Menu
+    Part_Pick_Category_Aero=Аэро
+    Part_Pick_Category_Parachutes=Парашюты
+    Part_Pick_Category_Engines=Двигатели
+    Part_Pick_Category_Structural=Структуры
+    Part_Pick_Category_Utility=Другие
+    Part_Pick_Category_Control=Управление
+    Part_Pick_Category_Landing=Посадочные
+    Part_Pick_Category_Electricity=Электро
+
+    Part_Pick_Category_Fuel=Топливные
+    Part_Pick_Category_Fuel=баки
+
+    Part_Pick_Category_Fairings=Обтекатели
+    Part_Pick_Category_Wheels=Колёса
+    Part_Pick_Category_Docking=Стыковка
+
+    Part_Pick_Category_Heat_Protection=Тепловые
+    Part_Pick_Category_Heat_Protection=щиты
+
+    Part_Pick_Category_Staging=Ступени
+    Part_Pick_Category_Mounts=Крепления
+
+[Planets]
+    Sun{0}=Солнце
+    Sun{1}=Солнца
+    Sun{2}=Солнце
+    Sun{3}=Солнцу
+    Sun{4}=Солнцем
+    Sun{5}=Солнце
+    Mercury{0}=Меркурий
+    Mercury{1}=Меркурия
+    Mercury{2}=Меркурий
+    Mercury{3}=Меркурию
+    Mercury{4}=Меркурием
+    Mercury{5}=Меркурии
+    Venus{0}=Венера
+    Venus{1}=Венеры
+    Venus{2}=Венеру
+    Venus{3}=Венеру
+    Venus{4}=Венере
+    Venus{5}=Венерой
+    Earth{0}=Земля
+    Earth{1}=Земли
+    Earth{2}=Землю
+    Earth{3}=Землю
+    Earth{4}=Земле
+    Earth{5}=Землёй
+    Moon{0}=Луна
+    Moon{1}=Луны
+    Moon{2}=Луну
+    Moon{3}=Луну
+    Moon{4}=Луне
+    Moon{5}=Луной
+    Near_Earth_Asteroid{0}=Захваченный астероид
+    Near_Earth_Asteroid{1}=захваченного астероида
+    Near_Earth_Asteroid{2}=захваченный астероид
+    Near_Earth_Asteroid{3}=астероид
+    Near_Earth_Asteroid{4}=захваченному астероиду
+    Near_Earth_Asteroid{5}=захваченным астероидом
+    Near_Earth_Asteroid{6}=захваченном астероиде
+    Mars{0}=Марс
+    Mars{1}=Марса
+    Mars{2}=Марс
+    Mars{3}=Марсу
+    Mars{4}=Марсом
+    Mars{5}=Марсе
+    Phobos{0}=Фобос
+    Phobos{1}=Фобоса
+    Phobos{2}=Фобос
+    Phobos{3}=Фобосу
+    Phobos{4}=Фобосом
+    Phobos{5}=Фобосе
+    Deimos{0}=Деймос
+    Deimos{1}=Деймоса
+    Deimos{2}=Деймос
+    Deimos{3}=Деймосу
+    Deimos{4}=Деймосом
+    Deimos{5}=Деймосе
+    Ceres{0}=Церера
+    Jupiter{0}=Юпитер
+    Jupiter{1}=Юпитера
+    Jupiter{2}=Юпитер
+    Jupiter{3}=Юпитеру
+    Jupiter{4}=Юпитером
+    Jupiter{5}=Юпитере
+    Europa{0}=Европа
+    Europa{1}=Европы
+    Europa{2}=Европу
+    Europa{3}=Европу
+    Europa{4}=Европе
+    Europa{5}=Европой
+    Ganymede{0}=Ганимед
+    Ganymede{1}=Ганимеда
+    Ganymede{2}=Ганимед
+    Ganymede{3}=Ганимеду
+    Ganymede{4}=Ганимедом
+    Ganymede{5}=Ганимеде
+    Io{0}=Ио
+    Io{1}=Ио
+    Io{2}=Ио
+    Callisto{0}=Каллисто
+    Callisto{1}=Каллисто
+    Callisto{2}=Каллисто
+    Thebe{0}=Теба
+    Saturn{0}=Сатурн
+    Pan{0}=Пан
+    Enceladus{0}=Энцелад
+    Iapetus{0}=Япет
+    Titan{0}=Титан
+    Rhea{0}=Рея
+    Tethys{0}=Тетис
+    Dione{0}=Диона
+    Mimas{0}=Мимас
+    Uranus{0}=Уран
+    Miranda{0}=Миранда
+    Ariel{0}=Ариэль
+    Titania{0}=Титания
+    Umbriel{0}=Умбриэль
+    Oberon{0}=Оберон
+    Puck{0}=Пак
+    Neptune{0}=Нептун
+    Proteus{0}=Протей
+    Triton{0}=Тритон
+    Naiad{0}=Наяда
+    Pluto{0}=Плутон
+    Charon{0}=Харон
+    Nix{0}=Никта
+
+[Landmarks]
+    Sea_of_Tranquility=Море Спокойствия
+    Sea_of_Serenity=Море Ясности
+    Ocean_of_Storms=Океан Бурь
+    Copernicus_Crater=Кратер Коперник
+    Tycho_Crater=Кратер Тихо
+
+    Olympus_Mons=Гора Олимп
+    Valles_Marineris=Долины Маринер
+    Gale_Crater=Кратер Гейл
+    Hellas_Planitia=Равнина Эллада
+    Arcadia_Planitia=Равнина Аркадия
+    Utopia_Planitia=Равнина Утопия
+    Jezero_Crater=Кратер Езеро
+
+    Stickney_Crater=Кратер Стикни
+
+    Voltaire_Crater=Кратер Вольтер
+    Swift_Crater=Кратер Свифт
+
+    Atalanta_Planitia=Равнина Аталанты
+    Lavinia_Planitia=Равнина Лавинии
+
+    Caloris_Planitia=Равнина Жары
+    Borealis_Planitia=Северная равнина
+    Maxwell_Montes=Горы Максвелла
+
+    Laica_Crater=Кратер Лайка
+    Kachina_Chasmata=Качина Хазмы
+
+    Urvara_Crater=Кратер Урвара
+    Kerwan_Crater=Кратер Керван
+
+    Bosphorus_Regio=Область Босфор
+    Colchis_Regio=Область Колхида
+    Chalybes_Regio=Область Халиб
+
+    Conamara_Chaos=Хаос Конамара
+
+    Galileo_Regio=Область Галилея
+
+    Equatorial_Ridge=Экваториальный хребет
+
+    Verona_Rupes=Верона Рупес
+    Arden_Corona=Корона Арден
+    Elsinore_Corona=Корона Эльсинор
+
+    Mommur_Chasma=Моммур Хазма
+
+    Wunda_Crater=Кратер Вунда
+    Vuver_Crater=Кратер Вувер
+    Skynd_Crater=Кратер Скинд
+
+    Telemachus=Телемах
+    Ithaca_Chasma=Хазма Итака
+
+    Bogle_Crater=Кратер Богл
+    Lob_Crater=Кратер Лоб
+    Butz_Crater=Кратер Бутц
+
+    Palatine_Chasmata=Палатинские расщелины
+    Evander_Crater=Кратер Эвандера
+
+    Tirawa_Crater=Кратер Тирава
+
+    Tiger_Stripes=Тигровые полосы
+
+    Senkyo_Ocean=Океан Сенкё
+    Fensal_Ocean=Океан Фенсал
+    Shangri_La_Ocean=Океан Шангри-Ла
+
+    Bona_Chasma=Бона Хазма
+
+    Pharos_Crater=Кратер Фарос
+
+    Guttae=Гуттае
+
+    Herschel_Crater=Кратер Хершель
+
+    Sputnik_Planitia=Равнина Спутник
+
+    Serenity_Chasma=Serenity Chasma
+    Mordor_Macula=Mordor Macula
+
+    Metztli_Crater=Кратер Метцтли
+
+    Zethus_Crater=Кратер Зетус
+
+[Challenges]
+    Liftoff_Title=Взлёт
+    Liftoff=Взлететь и успешно приземлиться
+
+    Reach10km_Title=Достичь 10км
+    Reach10km=Достичь высоты 10км и успешно приземлиться
+
+    ReachSpace_Title=Достичь космоса
+    ReachSpace=Достичь высоты %height%, пережить вход в атмосферу и успешно приземлиться
+
+    Land100kmDownrange_Title=100км от запуска
+    Land100kmDownrange=Приземлиться в 100км от стартовой площадки
+
+    ReachLowEarthOrbit_Title=Достичь орбиты
+    ReachLowEarthOrbit=Выйти на низкую околоземную орбиту и успешно приземлиться
+
+    ReachHighEarthOrbit_Title=Достичь высокой орбиты
+    ReachHighEarthOrbit=Выйти на высокую земную орбиту и успешно приземлиться
+
+    MoonOrbit_Title=Орбита Луны
+    MoonOrbit=Выйти на низкую лунную орбиту и успешно вернуться
+
+    MoonTour_Title=Тур по Луне
+    MoonTour=Посетить 3 разных места на Луне и успешно вернуться
+
+    AsteroidImpact_Title=Удар по астероиду
+    AsteroidImpact=Врезаться в захваченный астероид на скорости более 200м/с
+
+    MarsGrandTour_Title=Большой тур по Марсу
+    MarsGrandTour=Посетить Марс, Фобос и Деймос за один полёт и успешно вернуться
+
+    VenusLanding_Title=Посадка на Венеру
+    VenusLanding=Пройти сквозь плотную атмосферу и сесть на поверхность Венеры
+
+    VenusReturn_Title=Возвращение с Венеры
+    VenusReturn=Сесть на поверхность Венеры, выбраться из плотной атмосферы и успешно вернуться
+
+    MercuryLanding_Title=Посадка на Меркурий
+    MercuryLanding=Сесть на поверхность Меркурия
+
+    MercuryReturn_Title=Возвращение с Меркурия
+    MercuryReturn=Сесть на поверхность Меркурия и успешно вернуться
+
+[Achievements]
+    Reached_Karman_Line=Преодоление линии Кармана, выход из атмосферы и достижение космоса
+    Reached_Height=Достижение высоты %height%
+
+[Mod Loader]
+    Mods_Button=Моды
+    Mods_Still_Loading=Загрузка модов ещё не завершена. Пожалуйста, подождите.
+    ModType_Label=Тип мода: %type%
+    Version_Label=Версия: %version%
+    CodeMod_Name=Мод с кодом
+    PartAssetPack_Name=Набор ассетов деталей
+    TexturePack_Name=Набор текстурных ассетов
+    SolarSystemPack_Name=Набор Солнечной системы
+    CodeModNotAllowedOnMobile=НЕ ПОДДЕРЖИВАЕТСЯ: Из-за ограничений на выполнение пользовательского кода на мобильных устройствах, моды с пользовательским кодом не поддерживаются
+    Author_Label=Автор: %name%
+    Changes_Warning=Хотите перезапустить игру сейчас, чтобы изменения модов вступили в силу?
+    Relaunch=Перезапустить
+
+    Set_ModsFolder_Question=Выбор папки для модов также переместит данные сохранений игры в эту папку.
+    Set_ModsFolder_Question=Ваши данные будут автоматически скопированы в папку.
+
+    Lost_Access_Mods=Доступ к папке хранения был утерян.
+    Lost_Access_Mods=Используйте ту же папку, чтобы сохранения были доступны.
+    Lost_Access_Mods=Старая папка находилась по адресу: %path%
+
+    Set_ModsFolder_Continue=Продолжить
+
+    Set_ModsFolder_Confirm_Copy=Вы хотите скопировать все ваши сохранения из:
+    Set_ModsFolder_Confirm_Copy=%oldPath%
+    Set_ModsFolder_Confirm_Copy=В:
+    Set_ModsFolder_Confirm_Copy=%newPath%
+    Set_ModsFolder_Confirm_Copy=Это перезапишет данные сохранения в новом расположении и может привести к потере данных!
+
+[Notifications]
+    Notify_For_New_Releases=Хотите получать уведомления, когда выходит новое обновление?
+    Notify_Me=Уведомить меня!

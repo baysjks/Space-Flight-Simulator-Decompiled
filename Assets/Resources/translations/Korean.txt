@@ -1,0 +1,1075 @@
+[None]
+    None=None
+    Font=normal
+
+[General]
+    Cancel=취소
+    Close=종료
+
+    On=켜짐
+    Off=꺼짐
+
+    Open_Settings_Button=설정
+    Open_Cheats_Button=치트
+    Help=도움말
+
+    Build_Rocket=로켓 구축
+    Resume_Game=게임 계속
+    Return_To_Main_Menu=메인 메뉴
+    Exit_To_Main_Menu=메인 메뉴로 나가기
+
+[Main Menu]
+    Play=플레이
+
+    Video_Tutorials_OpenButton=동영상 튜토리얼
+    Video_Orbit=궤도 튜토리얼
+    Video_Moon=달 튜토리얼
+    Video_Dock=도킹 튜토리얼
+
+    Development_Preview=개발 미리보기
+    Development_Preview_Explanation=개발 미리보기는 현재 작업 중인 향후 업데이트를 보여줍니다
+
+    Mod_Loader_OpenButton=모드 로더
+    Download_Mods=모드 다운로드
+    Open_Mods_Folder=모드 폴더 열기
+
+    Community_OpenButton=커뮤니티
+    Community_Youtube=Youtube
+    Community_Discord=Discord
+    Community_Reddit=Reddit
+    Community_Forums=포럼
+
+    Credits_OpenButton=감사의 말
+
+    Credits_Text=<Size=70> Štefo Mai Morojna </size>
+    Credits_Text=디자이너 - 프로그래머 - 아티스트
+    Credits_Text=
+    Credits_Text=<Size=70> Jordi van der Molen </size>
+    Credits_Text=프로그래머
+    Credits_Text=
+    Credits_Text=<Size=70> Chris Christo </size>
+    Credits_Text=프로그래머
+    Credits_Text=
+    Credits_Text=<Size=70> Josh </size>
+    Credits_Text=프로그래머
+    Credits_Text=
+    Credits_Text=<Size=70> Aidan Ginise </size>
+    Credits_Text=프로그래머
+    Credits_Text=
+    Credits_Text=<Size=70> Andrey Onischenko </size>
+    Credits_Text=프로그래머
+    Credits_Text=
+    Credits_Text=<Size=70> Aris Semertzidis </size>
+    Credits_Text=프로그래머
+    Credits_Text=
+    Credits_Text=<Size=70> Davi Vasc </size>
+    Credits_Text=작곡가
+    Credits_Text=
+    Credits_Text=<Size=70> Ashton Mills </size>
+    Credits_Text=작곡가
+
+    First_Time_Playing_Question=Spaceflight Simulator를
+    First_Time_Playing_Question=처음 플레이하시나요?
+
+    First_Time_Playing_Yes=처음 플레이
+    First_Time_Playing_No=이미 플레이함
+
+    Update_Available=새로운 업데이트가 있습니다!
+    Update_Available=
+    Update_Available=현재 버전: %old%
+    Update_Available=최신 버전: %new%
+
+    Update_Confirm=최신 정보
+
+    Rate_Title=게임을 평가하거나 리뷰를 남겨주시겠습니까?
+    Rate_Title=
+    Rate_Title=저희는 게임의 퀄리티를 중요하게 생각하며, 플레이어의 피드백은 게임을 개선하는 데 도움이 됩니다.
+    Rate_Title=
+    Rate_Title=수천 건의 리뷰를 검토하고 난 지금도 여전히 수많은 리뷰를 읽어본답니다!
+
+    Rate_Confirm=평가
+
+    Exit_Button=나가기
+    Close_Game=게임을 종료하시겠습니까?
+    Follow_Development=개발 소식 받기
+
+[Worlds Menu]
+    Create_New_World_Button=세계 생성
+    World_Delete=세계를 삭제하시겠습니까?
+
+# Create menu
+    Create_World_Title=세계 이름
+    Default_World_Name=내 세계
+    Select_Solar_System=세계의 태양계 선택
+
+    Select_Solar_System__NotFound=태양계를 다음과 같은 이유로 찾을 수 없습니다.
+    Select_Solar_System__NotFound=%system%
+    Select_Solar_System__NotFound=
+    Select_Solar_System__NotFound=새 태양계 선택
+
+    Default_Solar_System=태양계(기본값)
+    Custom_Solar_System=%name% (사용자 정의)
+
+# World info
+    World_Mode_Name=모드: %value%
+    Mode_Sandbox=샌드박스
+    Mode_Challenge=도전
+    Mode_Career=커리어
+
+    Allow_Cheats_Name=치트 허용: %value%
+    Allow_Cheats_Label=치트 허용
+
+    Allow_Quicksaves_Name=빠른 저장 허용: %value%
+    Allow_Quicksaves_Label=빠른 저장 허용
+
+    World_Difficulty_Name=난이도: %value%
+    Difficulty_Easy=쉬움
+    Difficulty_Normal=보통
+    Difficulty_Hard=어려움
+    Difficulty_Medium=보통
+    Difficulty_Extreme=극한
+    Difficulty_Realistic=현실적
+
+    World_SolarSystem_Name=태양계: %value%
+
+    Last_Played=마지막 플레이: %value% 전
+    Just_Played=마지막 플레이: 조금 전
+    Time_Played=플레이 타임: %value%
+
+[World Create Menu]
+    World_Create_Title=월드 생성
+    World_Name_Label=월드 이름:
+    Solar_System_Label=태양계:
+    Mode_Label=모드:
+    Difficulty_Label=난이도:
+
+[Teleport Menu]
+    Teleport_Cheat=순간이동
+    Teleport_Action=순간이동
+    Planet_Select=천체:
+    Surface_Teleport_Type=표면
+    Orbit_Teleport_Type=궤도
+    Teleport_Longitude=경도:
+    Teleport_Height=높이 (%unit%):
+    Teleport_Orbit_Prograde=순행
+    Teleport_Orbit_Retrograde=역행
+
+[Saving]
+# Blueprint stuff
+    Blueprints_Menu_Title=청사진
+    Unnamed_Blueprint=이름 없는 청사진
+    Save_Blueprint=청사진 저장
+    Load_Blueprint=청사진 로드
+    Cannot_Save_Empty_Build=빈 청사진을 저장할 수 없음
+
+# Quicksave stuff
+    Quicksaves_Menu_Title=빠른 세이브
+    Unnamed_Quicksave=이름 없는 빠른 세이브
+    Create_Quicksave=빠른 세이브 생성
+    Load_Quicksave=빠른 세이브 로드
+
+# Save and load menus
+    Save=저장
+    Load=로드
+    Import=가져오기
+    Delete=삭제
+    Rename=이름 바꾸기
+    Create=생성
+    Delete_File_With_Type=삭제: %filename% %filetype%
+
+# In progress
+    Saving_In_Progress=저장 중...
+    Loading_In_Progress=로딩 중...
+    Importing_In_Progress=가져오는 중...
+
+# filetype (injected)
+    Blueprint{0}=청사진
+    Blueprint{1}=청사진
+    Blueprint{2}=청사진
+    Quicksave{0}=빠른 세이브
+    Quicksave{1}=빠른 세이브
+    Quicksave{2}=빠른 세이브
+
+# Ask overwrite menu
+    File_Already_Exists=같은 이름의 %filetype{1}%이(가) 이미 존재합니다.
+    Overwrite_File=%filetype{1}% 덮어쓰기
+    New_File=새 %filetype{1}%
+
+# Load failure
+    Load_Failed=%filepath%에서 %filetype{1}%을(를) 로드할 수 없습니다.
+
+[Purchasing]
+    Open_Shop_Menu=확장팩
+    Open_Shop_Menu_2=상점 열기
+    Expansions_List_Title=확장팩 및 팩
+    Bundles_List_Title=번들
+    Parts_Expansion=부품 확장
+    Expand_View_Button=보기 확장
+    Redstone_Atlas_Pack=레드스톤 아틀라스 팩
+    Skins_Expansion=스킨 확장
+    Gas_Giants_Expansion=가스 거인 확장팩
+    Ice_Giants_Expansion=얼음 거인 확장팩
+    Cheats_Expansion=치트
+    Infinite_Area_Expansion=무한 빌드 영역
+    Builder_Bundle=빌더 번들
+    Sandbox_Bundle=샌드박스 번들
+    Full_Bundle=전체 번들
+    Upgrade_To_Full_Bundle=전체 번들로 업그레이드
+    Most_Popular_Purchase=가장 인기!
+    No_Connection=[연결 없음]
+
+    Mac_Full_Version=정식 버전
+    View_Part_Expansion=확장팩 보기
+
+    Not_All_Parts_Are_Owned_Full_Version=모든 부품을 보유하고 있지 않습니다
+    Not_All_Parts_Are_Owned_Full_Version=소유하지 않은 부품들은 비활성화되었습니다
+    Not_All_Parts_Are_Owned_Full_Version=
+    Not_All_Parts_Are_Owned_Full_Version=부품 확장팩을 보시겠습니까?
+
+    More_Parts=부품 더 보기...
+    More_Skins=스킨 더 보기...
+    Cannot_Use_Cheats_In_Career=치트는 샌드박스 모드에서만 사용할 수 있습니다
+    Get_Infinite_Build_Area_Button=무한 제작 공간
+    Get_Cheats_Expansion_Button=치트 확장팩 얻기
+
+    Buy_Product=%product% %price% 구매
+
+    Timed_Sale_Text=%product_name% -%sale_percent%
+    Timed_Sale_Text=%time_left%
+
+    Time_Upgrade_Text=%product_name%로 업그레이드 -%sale_percent%
+    Time_Upgrade_Text=%time_left%
+
+    Purchase_Thanks_Msg=구매: %product%
+    Purchase_Thanks_Msg=
+    Purchase_Thanks_Msg=구매해 주셔서 감사합니다.
+    Purchase_Thanks_Msg=이제 가서 별을 탐험하세요!
+
+    Owned=%product%(보유함)
+    Restore_Open=복원
+
+# Parts Expansion
+    PartsExpansion_Tanks=다양한 연료 탱크!
+    PartsExpansion_Engines=중량 기중기 엔진!
+    PartsExpansion_Parts=모든 모양과 크기의 부품!
+
+    PartsExpansion_Build=내 창작물을 만들어 내는 데
+    PartsExpansion_Build=충분한 공간!
+
+# Skins Expansion
+    SkinsExpansion_Tanks=다양한 스킨으로 부품을 칠하세요!
+    SkinsExpansion_Interstages=무대 사이에서 모두 색칠
+    SkinsExpansion_Nosecones=노즈콘부터
+    SkinsExpansion_Fairings=정형까지도요!
+
+# Planets Expansion
+    PlanetsExpansion_Jupiter=목성과 네 개의 위성을 탐험하세요!
+    PlanetsExpansion_Saturn=토성의 장관인 고리와 다양한 위성을 방문해 보세요!
+    PlanetsExpansion_SaturnMoons=타이탄의 메탄 해역에 착수하고 엔셀라두스의 간헐천을 목격하세요!
+
+    PlanetsExpansion_Uranus=얼음 거인 천왕성과 그 거친 위성들을 발견하세요.
+    PlanetsExpansion_Uranus=미란다의 거대한 절벽과 아리엘의 얼음 평원을 탐험하세요!
+
+    PlanetsExpansion_Neptune=멀리 있는 얼음 거인 해왕성으로 떠나 포획된 위성 트리톤을 방문하세요!
+
+    PlanetsExpansion_Pluto=명왕성과 이중 위성 카론을 방문하세요.
+    PlanetsExpansion_Pluto=이 먼 차가운 세계들의 얼음 지형과 산들에 착륙하세요!
+
+# Full bundle
+    FullBundle_Description=모든 확장팩을 할인된 가격에 만나보세요!
+
+    GoogleSignIn=로그인
+    GoogleSignOut=로그아웃
+    SignInForPurchaseRecovery=구매 내역 복구를 위해 로그인
+    CurrentGoogleAcc=계정: %email%
+    RecoveredPurchases=복구된 구매 내역:
+    PurchaseAddId=ID 추가
+    PurchaseAlreadyRegistered=이 구매 ID는 이미 등록되었습니다.
+    OrderNotFound=구매 내역을 찾을 수 없습니다. ID가 올바른지 확인해주세요.
+
+    OrderNotProcessed=이 구매 내역은 제대로 처리되지 않았습니다.
+    OrderNotProcessed=환불되었을 수 있습니다.
+
+    PurchaseNotConsumed=이 구매 내역은 정상적으로 작동 중이며 청구할 수 없습니다.
+    PurchaseNotConsumed=일반 복원 옵션을 사용해 보세요.
+
+    RestoredSuccessfully=이 구매 내역은 정상적으로 작동 중이며 청구할 수 없습니다.
+    RestoredSuccessfully=일반 복원 옵션을 사용해 보세요.
+
+[Sharing]
+    Share_Button=설계도 공유
+    Upload_Blueprint_PC=설계도 업로드
+    Download_Blueprint_PC=설계도 다운로드
+    Share_Button_PC=공유
+    Download_Confirm=다운로드
+    URL_Field_TextBox=설계도 URL
+    Empty_Upload=빈 설계도는 업로드할 수 없습니다
+    Uploading_Message=업로드 중...
+    Upload_Fail=설계도 업로드 실패
+    Copied_URL_To_Clipboard=설계도 URL이 클립보드에 복사되었습니다
+    Sharing_Enter_Prompt=설계도를 불러올 월드를 선택하세요
+    Must_Create_World_Download_BP=설계도를 다운로드하려면 먼저 월드를 생성해야 합니다.
+    Confirm_Download_Button=설계도 다운로드
+    Downloading_Message=다운로드 중...
+    Download_Fail=설계도 다운로드 실패
+    URL_Invalid=유효하지 않은 설계도 URL
+    Sharing_Connect_Fail=공유 서버에 연결할 수 없습니다
+
+[Settings Mobile]
+    Music_Name=음악
+    Sound_Name=사운드
+    Screen_Rotation_Name=화면 회전
+    FPS_Name=FPS
+    Language_Name=언어
+    Menu_Scale=인터페이스 크기
+    Menu_Opacity=인터페이스 투명도
+    Shakes_Name=카메라 흔들림
+    Orbit_Line_Count=궤도 선 개수
+    Anti_Aliasing=안티앨리어싱
+    Set_Save_Location=저장 위치 설정
+    Change_Save_Location=저장 위치 변경
+    Open_Save_Location=저장 위치 열기
+
+    Current_Save_Location=현재 저장 위치:
+    Current_Save_Location=%path%
+
+[Cheats]
+    Infinite_Build_Area_Name=무한 제작 영역
+    Part_Clipping_Name=부품 겹침
+    Infinite_Fuel_Name=무한 연료
+    No_Atmospheric_Drag_Name=대기 저항 없음
+    No_Collision_Damage_Name=충돌 피해 없음
+    No_Gravity_Name=중력 없음
+    No_Heat_Damage_Name=열 피해 없음
+    No_Burn_Marks_Name=그을음 없음
+    Refill_Fuel_Tanks=연료통 보충
+    Refilled_Tanks=모든 연료통을 채웠습니다
+    Unlock_Cheats_Button=치트 해제
+
+    Unlock_Cheats_Warning=치트를 활성화하면 현재 챌린지 세계가 샌드박스 세계로 전환됩니다.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=이 변경은 되돌릴 수 없습니다.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=계속하시겠습니까?
+
+[Tutorials]
+
+    Tut_Drag_And_Drop=부품을 끌어다 놓아
+    Tut_Drag_And_Drop=로켓을 조립하세요
+
+    Tut_Part_Info=클릭하여
+    Tut_Part_Info=부품 정보를 확인하세요
+
+    Tut_Use_Part=엔진을 클릭하여 켜세요!
+    Tut_Use_Part=(부품을 클릭하면 사용됩니다)
+
+    Tut_Retry=로켓을 수정하고
+    Tut_Retry=발사를 다시 시도할까요?
+
+    Tut_Ignition=점화!
+
+    Tut_Throttle=스로틀을
+    Tut_Throttle=100%로 조절하세요
+
+    Tut_Double_Click=연결된 모든 부품을 선택하려면
+    Tut_Double_Click=더블 클릭하세요
+
+    Tut_Symmetry_Mode=대칭 모드
+    Tut_Area_Select=누른 채 드래그해 영역 선택
+
+    Tut_Stages=단을 사용하면
+    Tut_Stages=한 번에 여러 부품을 작동시킬 수 있습니다
+
+    Tut_Parachute=비행 종료 시
+    Tut_Parachute=낙하산으로 승무원을
+    Tut_Parachute=안전하게 착륙시키세요
+
+    Tut_Capsule=안에 우주비행사 1명이 있는
+    Tut_Capsule=작은 캡슐
+
+    Tut_Separator=단 분리 장치를 사용해
+    Tut_Separator=연료가 떨어지면 단을 분리하세요
+
+    Tut_Fuel_Tanks=연료통
+    Tut_Rocket_Engines=로켓 엔진
+    Tut_Example_Rockets=예시 로켓
+    Tut_Infinite_Area=무한 영역은 치트에서 활성화할 수 있습니다
+
+    Tut_No_Fuel_Source=엔진에
+    Tut_No_Fuel_Source=연료 공급원이 없습니다
+
+[Hub]
+    Funds_Text=자금: %funds%
+    Go_To_Space_Center=우주 센터
+    Exit_To_Space_Center=우주 센터로 나가기
+    Research_And_Development=연구 및 개발 %complete%/%total%
+    Challenges_Info=도전 과제: %complete%/%total%
+    Challenges_Button=도전 과제: %complete%/%total%
+    Challenges_Title=도전 과제:
+
+    Challenges_Completed=<size=55>도전 과제 완료:</size>
+    Challenges_Completed=%challenge%
+
+    This_Is_Challenging_Game=이 게임은 도전적이며
+    This_Is_Challenging_Game=인내와 끈기가 필요합니다
+
+    Rocket_Science_Is_Hard=로켓 과학은 어렵습니다
+    Dont_Give_Up=포기하지 마세요. 계속 도전하면 성공할 것입니다!
+    New_Part_Unlock_Available=새 부품 잠금 해제가 가능합니다
+    Insufficient_Funds=자금 부족
+
+[Build]
+    Build_New_Rocket=새 로켓 구축
+    New=새로 만들기
+    Expand_Last_Rocket=제작 계속
+
+    Not_All_Parts_Owned=모든 부품을 보유하고 있지 않습니다
+    Not_All_Parts_Owned=소유하지 않은 부품들은 비활성화되었습니다
+    Not_All_Parts_Owned=
+    Not_All_Parts_Owned=정식 버전을 보시겠습니까?
+
+    Symmetry_On=대칭: 켜짐
+    Symmetry_Off=대칭: 꺼짐
+
+    Interior_View_On=내부 보기: 켬
+    Interior_View_Off=내부 보기: 끔
+
+    Launch_Button=발사
+    Move_Rocket_Button=로켓 이동
+
+# Clear build area
+    Clear_Warning=제거하시겠습니까?
+    Clear_Confirm=제거
+    Auto_Detach_Capsule=캡슐 자동 분리
+
+# Launch warnings
+    Warnings_Title=경고:
+    Missing_Capsule=로켓에 캡슐 없음
+    Missing_Parachute=로켓에 낙하산 없음
+    Missing_Heat_Shield=로켓에 열 보호막이 없습니다
+    Missing_Fuel_Popup=연료가 없습니다
+
+    Too_Heavy=로켓이 너무 무거워 이륙할 수 없음
+    Too_Heavy=
+    Too_Heavy=
+    Too_Heavy=중량을 줄이거나 더 강력한 엔진을 사용하세요.
+
+    Launch_Anyway_Button=어쨌든 발사
+
+    Launch_Horizontally_Ask=수평으로 발사할까요?
+    Launch_Horizontally_Confirm=수평 발사
+    Launch_Vertically_Confirm=수직 발사
+
+# Example rockets
+    Example_Rockets_OpenMenu=로켓 예시
+    Basic_Rocket=기본 로켓
+    Stages=단계
+    Ideal_Stages=이상적인 단계
+    Lander=착륙선
+
+[Map]
+    Toggle_Map_Button=지도
+    Escape=이탈
+    Encounter=탐사
+    Rendezvous=접선
+    Transfer=창 이동
+
+[Game]
+    Throttle_On=켜짐
+    Throttle_Off=꺼짐
+    Ignition=점화
+    RCS=RCS
+    Rocket_Has_No_RCS=로켓에 RCS 추력기가 없습니다
+
+# Game supports screen rotation, we split into 2 lines in vertical mode
+    Height_Terrain_Vertical=높이(지형):
+    Height_Terrain_Vertical=
+    Height_Terrain_Vertical=%height%
+
+    Height_Vertical=높이:
+    Height_Vertical=
+    Height_Vertical=%height%
+
+    Velocity_Vertical=속도:
+    Velocity_Vertical=
+    Velocity_Vertical=%speed%
+
+    Velocity_Relative_Vertical=속도(상대):
+    Velocity_Relative_Vertical=
+    Velocity_Relative_Vertical=%speed%
+
+    Distance_Relative_Vertical=거리(상대):
+    Distance_Relative_Vertical=
+    Distance_Relative_Vertical=%distance%
+
+    Angle_Vertical=각도:
+    Angle_Vertical=
+    Angle_Vertical=%angle%/%targetAngle%
+
+    Height_Terrain_Horizontal=높이(지형): %height%
+    Height_Horizontal=높이: %height%
+    Velocity_Horizontal=속도: %speed%
+    Velocity_Relative_Horizontal=속도(상대): %speed%
+    Distance_Relative_Horizontal=거리(상대): %distance%
+    Angle_Horizontal=각도: %angle%/%targetAngle%
+
+    Relative_Velocity_Arrow=상대 속도
+    Relative_Velocity_Arrow=%velocity%
+
+    Side_Velocity_Arrow=측면 속도
+    Side_Velocity_Arrow=%velocity%
+
+    Forward_Velocity_Arrow=거리
+    Forward_Velocity_Arrow=%distance%
+    Forward_Velocity_Arrow=
+    Forward_Velocity_Arrow=속도
+    Forward_Velocity_Arrow=%velocity%
+
+[Failure menu]
+    Failure_Cause=실패 원인:
+    Failure_Crash_Into_Rocket=다른 로켓과 충돌함
+    Failure_Crash_Into_The_Ocean=바다에 추락함
+    Failure_Burn_Up=재진입 시 연소됨
+
+[Dynamic_Planet_Specific]
+    Failure_Crash_Into_Terrain=%planet{1}% 표면에 충돌하여 추락함
+    LandAndReturn_Title=%planet{0}% 착륙
+    LandAndReturn=%planet{0}% 표면에 착륙한 다음 안전하게 귀환
+    Survived_Reentry=%planet{3}% 대기권으로 재진입, 최고 온도 %temperature%
+
+    Reached_Low_Orbit=%planet{0}% 저궤도에 도달
+    Reached_High_Orbit=%planet{0}% 고궤도에 도달
+    Descend_Low_Orbit=%planet{0}% 저궤도로 하강함
+    Capture_Low_Orbit=%planet{0}% 저궤도에 포획됨
+    Capture_High_Orbit=%planet{0}% 고궤도에 포획됨
+
+    Entered_Lower_Atmosphere=%planet{3}% 하층 대기에 진입
+    Entered_Upper_Atmosphere=%planet{3}% 상층권에 진입함
+    Left_Lower_Atmosphere=%planet{3}% 상층권에 도달함
+    Left_Upper_Atmosphere=%planet{3}% 대기권을 탈출함
+
+    Landed=%planet{1}% 표면에 착륙함
+
+    Landed_At_Landmark=%planet{1}% 표면에 착륙함
+    Landed_At_Landmark=<size=55>위치: %landmark%</size>
+
+    Landed_At_Landmark__Short=%planet{1}% 표면에 착륙함
+    Landed_At_Landmark__Short=- %landmark% -
+
+    Crashed_Into_Terrain=%planet{1}% 표면에 충돌함
+
+    Entered_SOI=%planet{1}% 영향권에 진입함
+    Escaped_SOI=%planet{1}% 영향권에서 벗어남
+
+    Docked_Suborbital=%planet{1}% 준궤도에서 도킹함
+    Docked_Orbit_Low=%planet{0}%의 저궤도에 도킹됨
+    Docked_Orbit_Transfer=%planet{1}%의 전이궤도에 도킹됨
+    Docked_Orbit_High=%planet{0}%의 고궤도에 도킹됨
+    Docked_Escape=%planet{1}%의 탈출궤도에 도킹됨
+    Docked_Surface=%planet{1}%의 표면에 도킹됨
+
+    Recover_Home=%planet{1}%로 안전하게 귀환함
+
+[End mission menu]
+    Recover_Rocket=로켓 회수
+    Destroy_Rocket=로켓 파괴
+    Debris_Recover=파편 회수
+    Debris_Destroy=파편 제거
+    Debris_Recover_Title=파편을 회수하시겠습니까?
+    Debris_Destroy_Title=파편을 제거하시겠습니까?
+    View_Mission_Log=미션 로그 보기
+
+# Restart menu
+    Restart_Mission_To_Launch_Warning=경고:
+    Restart_Mission_To_Launch_Warning=마지막 발사 이후의 모든 진행이 취소됩니다
+
+    Restart_Mission_To_Build_Warning=경고:
+    Restart_Mission_To_Build_Warning=마지막 발사 이후의 모든 진행이 취소됩니다
+
+    Restart_Mission_To_Launch=발사로 되돌리기
+    Restart_Mission_To_Build=빌드로 되돌리기
+    Revert_30_Secs=30초 되돌리기
+    Revert_3_Min=3분 되돌리기
+
+# End mission menu
+    End_Challenges_Title=도전 과제:
+    End_Logs_Title=미션 로그:
+    Continue_To_Log=계속
+    Back_To_Challenges=뒤로
+
+# Clear space junk/debris
+    Clear_Debris_Warning=파편을 제거하시겠습니까?
+    Clear_Debris_Warning=
+    Clear_Debris_Warning=제어할 수 없는 모든 로켓이 제거됩니다
+
+    Clear_Debris_Confirm=파편 제거
+
+# Select menu
+    Navigate_To=이동
+    End_Navigation=경로 종료
+    Focus=초점
+    Unfocus=초점 해제
+    Track=추적
+    Stop_Tracking=추적 중지
+    Switch_To=전환
+
+[Rocket]
+    Default_Rocket_Name=로켓
+    No_Control_Msg=제어 불가
+
+[Timewarp]
+    Msg_Timewarp_Speed=%speed%x 시간 가속
+
+    Cannot_Timewarp_Below_Basic=%height% 이하에서는 시간 가속을 사용할 수 없습니다
+    Cannot_Timewarp_Below=%height% 미만으로 타임 워프 할 수 없음
+    Cannot_Timewarp_While_Moving_On_Surface=표면에서 이동하는 동안 타임 워프 할 수 없음
+    Cannot_Timewarp_While_Moving_Water=물속에서 이동 중일 때는 %speed%x보다 빠르게 시간 가속할 수 없습니다
+    Cannot_Timewarp_While_Accelerating=가속 상태에서는 타임 워프 할 수 없음
+    Cannot_Use_Part_While_Timewarping=타임 워프 중에는 %part{1}%을(를) 사용할 수 없음
+    Cannot_Turn_While_Timewarping=타임 워프 중에는 회전할 수 없음
+
+    Timewarp_To_Button=여기서 시간 가속
+
+[Units]
+    Thrust_To_Weight_Ratio=추진력/무게: %value%
+    Mass=질량: %value% 톤
+    Density=밀도: %value%
+    Thrust=추진력: %value% 톤
+    Burn_Time=번 타임: %value%초
+    Efficiency=효율: %value%추진력
+    Mass_Unit=톤
+    Meter_Unit=미터
+    Km_Unit=킬로미터
+    Meter_Per_Second_Unit=m/s
+
+[Timestamps]
+    Second_Short=%value%초
+    Minute_Short=%value%분
+    Hour_Short=%value%시간
+    Day_Short=%value%일
+
+[Resource Types]
+    Solid_Fuel{0}=고체 연료
+    Solid_Fuel{1}=고체 연료
+    Liquid_Fuel{0}=액체 연료
+    Liquid_Fuel{1}=액체 연료
+
+[Resource Uses]
+    Resource_Bars_Title=%resource_name{0}%:
+    Info_Resource_Amount=%resource{0}%: %amount%
+    Msg_No_Resource_Source=%resource{1}% 소스 없음
+    Msg_No_Resource_Left=%resource{1}% 없음
+
+[Part Categories]
+    Basic_Parts=기본
+    Six_Wide_Parts=6 와이드
+    Eight_Wide_Parts=8 와이드
+    Ten_Wide_Parts=10 와이드
+    Twelve_Wide_Parts=12 와이드
+    Engine_Parts=엔진
+    Aerodynamics_Parts=공기 역학
+    Fairings_Parts=페어링
+    Structural_Parts=구조
+    Other_Parts=기타
+    Redstone_Atlas=레드스톤 아틀라스
+    Boosters=부스터
+
+[Part Names]
+    Capsule_Name{0}=캡슐
+    Capsule_Name{1}=캡슐
+    Probe_Name{0}=탐사선
+    Probe_Name{1}=탐사선
+    Parachute_Name{0}=낙하산
+    Parachute_Name{1}=낙하산
+
+    Kolibri_Engine_Name{0}=콜리브리 엔진
+    Kolibri_Engine_Name{1}=콜리브리 엔진
+    Hawk_Engine_Name{0}=호크 엔진
+    Hawk_Engine_Name{1}=호크 엔진
+    Valiant_Engine_Name{0}=발리언트 엔진
+    Valiant_Engine_Name{1}=발리언트 엔진
+    Titan_Engine_Name{0}=타이탄 엔진
+    Titan_Engine_Name{1}=타이탄 엔진
+    Frontier_Engine_Name{0}=프론티어 엔진
+    Frontier_Engine_Name{1}=프론티어 엔진
+    Peregrine_Engine_Name=페레그린 엔진
+    Ion_Engine_Name{0}=이온 엔진
+    Ion_Engine_Name{1}=이온 엔진
+    RCS_Thruster_Name{0}=RCS 추진기
+    RCS_Thruster_Name{1}=RCS 추진기
+
+    Solid_Rocket_Booster=고체 로켓 부스터
+
+    Fuel_Tank_Name{0}=연료 탱크
+    Fuel_Tank_Name{1}=연료 탱크
+    Separator_Name{0}=분리기
+    Separator_Name{1}=분리기
+    Side_Separator_Name{0}=측면 분리기
+    Side_Separator_Name{1}=측면 분리기
+    Structural_Part_Name{0}=구조 부품
+    Structural_Part_Name{1}=구조 부품
+    Landing_Leg_Name{0}=착륙 다리
+    Landing_Leg_Name{1}=착륙 다리
+    Aerodynamic_Nose_Cone_Name{0}=공기 역학적 노즈콘
+    Aerodynamic_Nose_Cone_Name{1}=공기 역학적 노즈콘
+    Aerodynamic_Fuselage_Name{0}=공기 역학적 기체
+    Aerodynamic_Fuselage_Name{1}=공기 역학적 기체
+    Fairing_Name{0}=페어링
+    Fairing_Name{1}=페어링
+    Rover_Wheel_Name{0}=로버 휠
+    Rover_Wheel_Name{1}=로버 휠
+    Docking_Port_Name{0}=도킹 포트
+    Docking_Port_Name{1}=도킹 포트
+    Solar_Panel_Name{0}=태양 전지 패널
+    Solar_Panel_Name{1}=태양 전지 패널
+    Battery_Name{0}=배터리
+    Battery_Name{1}=배터리
+    RTG_Name{0}=RTG
+    RTG_Name{1}=RTG
+    Heat_Shield_Name=열 보호막
+    Fuel_Pipe_Name=연료 파이프
+    A_7_Engine_Name=A-7 엔진
+    Side_Cover_Name=측면 덮개
+    Cover_name=덮개
+    Fuselage_Name=동체
+    LR_89_5_Engine_Name=LR-89-5 엔진
+    LR_105_5_Engine_Name=LR-105-5 엔진
+    Adapter_Name=어댑터
+    Engine_Base_Name=엔진 베이스
+    Retro_Pack_Name=레트로 팩
+    LES_Name=발사 탈출 시스템
+
+[Part Descriptions]
+    Capsule_Description=우주 비행사 한 명을 태울 수 있는 작은 캡슐
+    Probe_Description=편도 미션에 사용되는 무인 탐사선
+    Parachute_Description=착륙에 사용되는 낙하산
+    Fuel_Tank_Description=액체 연료와 액체 산소를 운반하는 연료 탱크
+    Separator_Description=빈 스테이지를 분리하는 데 사용되는 수직 분리기
+    Side_Separator_Description=측면 부스터 분리에 사용되는 수평 분리기
+    Landing_Leg_Description=달과 행성 표면에 착륙하는 데 사용되는 확장 및 축소 가능한 다리
+    Structural_Part_Description=가볍고 튼튼한 구조 부품
+    Hawk_Engine_Description=보통 로켓 첫 단계에서 사용되는 고추진력-저효율 엔진
+    Titan_Engine_Description=보통 로켓 첫 단계에서 사용되는 고추진력-저효율 엔진
+    Valiant_Engine_Description=고효율, 저추진력 고추진력이 필요하지 않은 우주에서 사용되는 엔진
+    Frontier_Engine_Description=고효율, 저추진력 고추진력이 필요하지 않은 우주에서 사용되는 엔진
+    Kolibri_Engine_Description=착륙선에 사용되는 작은 엔진
+    Ion_Engine_Description=엄청난 고효율의 저추진력 엔진
+    RCS_Thruster_Description=도킹에 사용되는 작은 방향성 추진기 세트
+
+    Booster_Description=추력이 높고 효율은 낮습니다
+    Booster_Description=점화하면 끄거나 스로틀을 조절할 수 없습니다
+
+    Aerodynamic_Nose_Cone_Description=측면 부스터의 공기 역학을 개선하는 데 사용되는 공기 역학적 노즈콘
+    Aerodynamic_Fuselage_Description=엔진을 덮는 데 사용되는 공기 역학적 기체
+    Fairing_Description=페이 로드를 캡슐화하는 데 사용되는 공기 역학적 페어링
+    Battery_Description=전력을 저장하는 데 사용되는 배터리
+    Solar_Panel_Description=확장 시 전력을 생성하는 태양 전지 패널
+    RTG_Description=방사성 동위 원소 열전 발전기 또는 RTG
+    Rover_Wheel_Description=행성 표면에서 운전하는 데 사용되는 로버 휠
+    Docking_Port_Description=두 대의 차량을 연결하는 데 사용할 수 있는 도킹 포트
+    Heat_Shield_Description=대기 재진입을 견디기 위한 열 보호막
+    Fuel_Pipe_Description=연료를 전달하는 관
+
+[Modules]
+    Torque_Module_Torque=토크: %value%kN
+    Separation_Force=분리력: %value%kN
+    Magnet_Force=자기력: %value%kN
+
+    Max_Heat_Tolerance=내열 한계: %temperature%
+
+    State_On{0}=켜짐
+    State_Off{0}=꺼짐
+
+    Engine_Module_State=엔진 %state{0}%
+    Engine_On_Label=엔진 켜짐
+    Gimbal_On_Label=짐벌 켜짐
+
+    Booster_On=부스터: 켜짐
+    Booster_Off=부스터: 꺼짐
+    Cannot_Ignite_Covered_Booster=덮개가 씌워진 부스터는 점화할 수 없습니다
+    Booster_Cannot_Be_Off=고체 연료 부스터는 한 번 점화하면 끌 수 없습니다
+
+    Msg_RCS_Module_State=RCS %state{0}%
+
+    Wheel_Module_State=로버 휠 %state{0}%
+    Wheel_On_Label=휠 온
+
+    Panel_Expanded=확장됨
+    Landing_Leg_Expanded=작동됨
+
+    Detach_Edges_Label=모서리 분리
+    Adapt_To_Tanks_Label=연료통에 맞춤
+
+    Info_Parachute_Max_Height=최대 작동 높이: %height%
+    Msg_Cannot_Deploy_Parachute_In_Vacuum=진공 상태에서 낙하산을 펼칠 수 없음
+    Msg_Cannot_Deploy_Parachute_Above=%height% 이상에서 낙하산을 펼칠 수 없음
+    Msg_Cannot_Fully_Deploy_Above=%height% 이상에서 낙하산을 완전히 펼칠 수 없음
+    Msg_Cannot_Deploy_Parachute_While_Faster=%velocity%보다 빠르게 갈 때 낙하산을 펼칠 수 없음
+    Msg_Cannot_Deploy_Parachute_While_Not_Moving=이동하지 않는 동안에는 낙하산을 펼칠 수 없음
+    Msg_Cannot_Deploy_Parachute_Under_Water=물속에서는 낙하산을 펼칠 수 없습니다
+    Msg_Parachute_Half_Deployed=낙하산 절반 펼침
+    Msg_Parachute_Fully_Deployed=낙하산 완전 펼침
+    Msg_Parachute_Cut=낙하산 컷
+
+[Part Pick Categories]
+# Part Categories in Pick Part Menu
+    Part_Pick_Category_Aero=에어로
+    Part_Pick_Category_Parachutes=낙하산
+    Part_Pick_Category_Engines=엔진
+    Part_Pick_Category_Structural=구조
+    Part_Pick_Category_Utility=유틸
+    Part_Pick_Category_Control=제어
+    Part_Pick_Category_Landing=착륙
+    Part_Pick_Category_Electricity=전력
+
+    Part_Pick_Category_Fuel=연료
+    Part_Pick_Category_Fuel=탱크
+
+    Part_Pick_Category_Fairings=페어링
+    Part_Pick_Category_Wheels=바퀴
+    Part_Pick_Category_Docking=도킹
+
+    Part_Pick_Category_Heat_Protection=열
+    Part_Pick_Category_Heat_Protection=보호막
+
+    Part_Pick_Category_Staging=스테이징
+    Part_Pick_Category_Mounts=마운트
+
+[Planets]
+    Sun{0}=태양
+    Sun{1}=태양
+    Sun{2}=태양의
+    Mercury{0}=수성
+    Mercury{1}=수성
+    Mercury{2}=수성의
+    Venus{0}=금성
+    Venus{1}=금성
+    Venus{2}=금성의
+    Earth{0}=지구
+    Earth{1}=지구
+    Earth{2}=지구의
+    Earth{3}=지구의
+    Moon{0}=달
+    Moon{1}=달
+    Moon{2}=달의
+    Near_Earth_Asteroid{0}=포획된 소행성
+    Near_Earth_Asteroid{1}=포획된 소행성
+    Near_Earth_Asteroid{2}=포획된 소행성의
+    Mars{0}=화성
+    Mars{1}=화성
+    Mars{2}=화성의
+    Phobos{0}=포보스
+    Phobos{1}=포보스
+    Phobos{2}=포보스의
+    Deimos{0}=데이모스
+    Deimos{1}=데이모스
+    Deimos{2}=데이모스의
+    Ceres{0}=세레스
+    Jupiter{0}=목성
+    Jupiter{1}=목성
+    Jupiter{2}=목성의
+    Jupiter{3}=목성의
+    Europa{0}=유로파
+    Europa{1}=유로파
+    Europa{2}=유로파의
+    Ganymede{0}=가니메데
+    Ganymede{1}=가니메데
+    Ganymede{2}=가니메데의
+    Io{0}=이오
+    Io{1}=이오
+    Io{2}=이오의
+    Callisto{0}=칼리스토
+    Callisto{1}=칼리스토
+    Callisto{2}=칼리스토의
+    Thebe{0}=Thebe
+    Saturn{0}=토성
+    Pan{0}=판
+    Enceladus{0}=엔셀라두스
+    Iapetus{0}=이아페투스
+    Titan{0}=타이탄
+    Rhea{0}=레아
+    Tethys{0}=테티스
+    Dione{0}=디오네
+    Mimas{0}=미마스
+    Uranus{0}=천왕성
+    Miranda{0}=미란다
+    Ariel{0}=아리엘
+    Titania{0}=티타니아
+    Umbriel{0}=움브리엘
+    Oberon{0}=오베론
+    Puck{0}=퍼크
+    Neptune{0}=해왕성
+    Proteus{0}=프로테우스
+    Triton{0}=트리톤
+    Naiad{0}=나이아드
+    Pluto{0}=명왕성
+    Charon{0}=카론
+    Nix{0}=Nix
+
+[Landmarks]
+    Sea_of_Tranquility=평온의 바다
+    Sea_of_Serenity=고요의 바다
+    Ocean_of_Storms=폭풍의 바다
+    Copernicus_Crater=코페르니쿠스 분화구
+    Tycho_Crater=티코 분화구
+
+    Olympus_Mons=올림포스 몬스
+    Valles_Marineris=발레스 마리네리스
+    Gale_Crater=게일 분화구
+    Hellas_Planitia=헬라스 분지
+    Arcadia_Planitia=아르카디아 평원
+    Utopia_Planitia=유토피아 평원
+    Jezero_Crater=예제로 분화구
+
+    Stickney_Crater=스틱니 분화구
+
+    Voltaire_Crater=볼테르 분화구
+    Swift_Crater=스위프트 분화구
+
+    Atalanta_Planitia=아탈란타 평원
+    Lavinia_Planitia=라비니아 평원
+
+    Caloris_Planitia=칼로리스 평원
+    Borealis_Planitia=보레알리스 평원
+    Maxwell_Montes=막스웰 산맥
+
+    Laica_Crater=라이카 분화구
+    Kachina_Chasmata=카치나 협곡
+
+    Urvara_Crater=우르바라 분화구
+    Kerwan_Crater=케르완 분화구
+
+    Bosphorus_Regio=보스포러스 지역
+    Colchis_Regio=콜키스 지역
+    Chalybes_Regio=칼리베스 지역
+
+    Conamara_Chaos=코나마라 카오스
+
+    Galileo_Regio=갈릴레오 지역
+
+    Equatorial_Ridge=적도 능선
+
+    Verona_Rupes=베로나 절벽
+    Arden_Corona=아덴 코로나
+    Elsinore_Corona=엘시노어 코로나
+
+    Mommur_Chasma=몸무르 카스마
+
+    Wunda_Crater=Wunda 분화구
+    Vuver_Crater=Vuver 분화구
+    Skynd_Crater=Skynd 분화구
+
+    Telemachus=텔레마쿠스
+    Ithaca_Chasma=이타카 카스마
+
+    Bogle_Crater=보글 분화구
+    Lob_Crater=롭 분화구
+    Butz_Crater=버츠 분화구
+
+    Palatine_Chasmata=팔라틴 협곡
+    Evander_Crater=에반더 분화구
+
+    Tirawa_Crater=티라와 충돌구
+
+    Tiger_Stripes=타이거 스트라이프
+
+    Senkyo_Ocean=센쿄 바다
+    Fensal_Ocean=펜살 바다
+    Shangri_La_Ocean=샹그릴라 바다
+
+    Bona_Chasma=보나 협곡
+
+    Pharos_Crater=파로스 분화구
+
+    Guttae=구타에
+
+    Herschel_Crater=허셜 분화구
+
+    Sputnik_Planitia=스푸트니크 평원
+
+    Serenity_Chasma=세레니티 협곡
+    Mordor_Macula=모르도르 반점
+
+    Metztli_Crater=Metztli Crater
+
+    Zethus_Crater=Zethus Crater
+
+[Challenges]
+    Liftoff_Title=이륙
+    Liftoff=이륙한 뒤 안전하게 착륙하세요
+
+    Reach10km_Title=고도 10km
+    Reach10km=고도 10km에 도달한 뒤 안전하게 착륙하세요
+
+    ReachSpace_Title=우주 도달
+    ReachSpace=%height%에 도달한 후 재진입을 견뎌 안전하게 착륙하세요
+
+    Land100kmDownrange_Title=발사대에서 100km 착륙
+    Land100kmDownrange=발사대에서 최소 100km 떨어진 곳에 착륙하세요
+
+    ReachLowEarthOrbit_Title=저지구궤도 진입
+    ReachLowEarthOrbit=저지구궤도에 진입한 뒤 안전하게 착륙하세요
+
+    ReachHighEarthOrbit_Title=고지구궤도 진입
+    ReachHighEarthOrbit=고지구궤도에 진입한 뒤 안전하게 착륙하세요
+
+    MoonOrbit_Title=달 궤도
+    MoonOrbit=달 저궤도에 진입한 뒤 안전하게 귀환하세요
+
+    MoonTour_Title=달 투어
+    MoonTour=서로 다른 3곳의 지점에 착륙한 뒤 안전하게 귀환하세요
+
+    AsteroidImpact_Title=소행성 충돌
+    AsteroidImpact=포획된 소행성의 표면에 초속 200m/s 이상으로 충돌하세요
+
+    MarsGrandTour_Title=화성 그랜드 투어
+    MarsGrandTour=한 번의 비행으로 화성과 포보스, 데이모스에 착륙한 뒤 안전하게 귀환하세요
+
+    VenusLanding_Title=금성 착륙
+    VenusLanding=짙은 대기를 뚫고 하강하여 금성 표면에 착륙하세요
+
+    VenusReturn_Title=금성 귀환
+    VenusReturn=금성 표면에 착륙한 뒤 짙은 대기를 뚫고 상승하여 안전하게 귀환하세요
+
+    MercuryLanding_Title=수성 착륙
+    MercuryLanding=수성 표면에 착륙하세요
+
+    MercuryReturn_Title=수성 귀환
+    MercuryReturn=수성 표면에 착륙한 뒤 안전하게 귀환하세요
+
+[Achievements]
+    Reached_Karman_Line=카르만 라인을 넘어 대기를 벗어나 우주에 도달했습니다
+    Reached_Height=%height% 고도에 도달했습니다
+
+[Mod Loader]
+    Mods_Button=모드
+    Mods_Still_Loading=모드 로딩이 아직 완료되지 않았습니다. 잠시만 기다려 주세요.
+    ModType_Label=모드 유형: %type%
+    Version_Label=버전: %version%
+    CodeMod_Name=코드 모드
+    PartAssetPack_Name=부품 에셋 팩
+    TexturePack_Name=텍스처 에셋 팩
+    SolarSystemPack_Name=태양계 팩
+    CodeModNotAllowedOnMobile=지원되지 않음: 모바일 환경에서는 사용자 지정 코드 실행 제한으로 인해 사용자 지정 코드가 포함된 모드는 지원되지 않습니다.
+    Author_Label=제작자: %name%
+    Changes_Warning=모드 변경 사항을 적용하려면 지금 게임을 다시 시작하시겠습니까?
+    Relaunch=재시작
+
+    Set_ModsFolder_Question=모드 폴더를 선택하면 게임 저장 데이터도 해당 폴더로 이동됩니다.
+    Set_ModsFolder_Question=데이터는 자동으로 폴더로 복사됩니다.
+
+    Lost_Access_Mods=저장 폴더에 대한 접근 권한이 상실되었습니다.
+    Lost_Access_Mods=세이브에 접근하려면 동일한 폴더를 다시 사용하세요.
+    Lost_Access_Mods=이전 폴더 경로: %path%
+
+    Set_ModsFolder_Continue=계속
+
+    Set_ModsFolder_Confirm_Copy=다음 경로에서 모든 세이브를 복사하시겠습니까:
+    Set_ModsFolder_Confirm_Copy=%oldPath%
+    Set_ModsFolder_Confirm_Copy=다음 위치로:
+    Set_ModsFolder_Confirm_Copy=%newPath%
+    Set_ModsFolder_Confirm_Copy=이 작업은 새 위치의 저장 데이터를 덮어쓰며 데이터가 손상될 수 있습니다!
+
+[Notifications]
+    Notify_For_New_Releases=새 업데이트가 출시되면 알림을 받으시겠습니까?
+    Notify_Me=알림 받기

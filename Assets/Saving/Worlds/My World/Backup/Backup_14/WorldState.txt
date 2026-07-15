@@ -1,0 +1,14 @@
+{
+  "worldTime": 1004411.8436170741,
+  "timewarpPhase": 1,
+  "mapView": false,
+  "mapPosition": {
+    "x": 365.06887835418189,
+    "y": 315025.98846945004,
+    "z": 204766.89250514252
+  },
+  "mapAddress": "Planet:Earth",
+  "targetAddress": "null",
+  "playerAddress": "null",
+  "cameraDistance": 17.6977634
+}

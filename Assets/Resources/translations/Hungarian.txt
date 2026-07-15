@@ -1,0 +1,1039 @@
+[None]
+    None=None
+    Font=normal
+
+[General]
+    Cancel=Mégse
+    Close=Bezárás
+
+    On=Be
+    Off=Ki
+
+    Open_Settings_Button=Beállítások
+    Open_Cheats_Button=Csalókódok
+    Help=Súgó
+
+    Build_Rocket=Rakéta építése
+    Resume_Game=Játék folytatása
+    Return_To_Main_Menu=Főmenü
+    Exit_To_Main_Menu=Kilépés a főmenübe
+
+[Main Menu]
+    Play=Indítás
+
+    Video_Tutorials_OpenButton=Videó útmutatók
+    Video_Orbit=Pálya útmutató
+    Video_Moon=Hold útmutató
+    Video_Dock=Dokkolás útmutató
+
+    Development_Preview=Fejlesztési előzetes
+    Development_Preview_Explanation=A fejlesztési előzetes bemutatja azokat a jövőbeli frissítéseket, amelyeken dolgozunk
+
+    Mod_Loader_OpenButton=Mod betöltő
+    Download_Mods=Modok letöltése
+    Open_Mods_Folder=Modok mappa megnyitása
+
+    Community_OpenButton=Közösség
+    Community_Youtube=YouTube
+    Community_Discord=Discord
+    Community_Reddit=Reddit
+    Community_Forums=Fórumok
+
+    Credits_OpenButton=Készítők
+
+    Credits_Text=<Size=70> Štefo Mai Morojna </size>
+    Credits_Text=Tervező - Programozó - Grafikus
+    Credits_Text=
+    Credits_Text=<Size=70> Jordi van der Molen </size>
+    Credits_Text=Programozó
+    Credits_Text=
+    Credits_Text=<Size=70> Chris Christo </size>
+    Credits_Text=Programozó
+    Credits_Text=
+    Credits_Text=<Size=70> Josh </size>
+    Credits_Text=Programozó
+    Credits_Text=
+    Credits_Text=<Size=70> Aidan Ginise </size>
+    Credits_Text=Programozó
+    Credits_Text=
+    Credits_Text=<Size=70> Andrey Onischenko </size>
+    Credits_Text=Programozó
+    Credits_Text=
+    Credits_Text=<Size=70> Aris Semertzidis </size>
+    Credits_Text=Programozó
+    Credits_Text=
+    Credits_Text=<Size=70> Davi Vasc </size>
+    Credits_Text=Zeneszerző
+    Credits_Text=
+    Credits_Text=<Size=70> Ashton Mills </size>
+    Credits_Text=Zeneszerző
+
+    First_Time_Playing_Question=Először játszol a
+    First_Time_Playing_Question=Spaceflight Simulatorral?
+
+    First_Time_Playing_Yes=Először játszom
+    First_Time_Playing_No=Már játszottam
+
+    Update_Available=Új frissítés érhető el!\n\nAktuális verzió: %old%\nLegújabb verzió: %new%
+    Update_Confirm=Frissítés
+
+    Rate_Title=Szeretnéd értékelni vagy véleményezni a játékot?\n\nNagyon fontos számunkra a játék minősége; a visszajelzésed segít minket fejleszteni.\n\nMég a több ezer értékelés ellenére is sokat olvasunk el belőlük!
+    Rate_Confirm=Értékelés
+
+    Exit_Button=Kilépés
+    Close_Game=Bezárja a játékot?
+    Follow_Development=Fejlesztés követése
+
+[Worlds Menu]
+    Create_New_World_Button=Új világ létrehozása
+    World_Delete=Világ törlése?
+
+# Create menu
+    Create_World_Title=Világ neve
+    Default_World_Name=Világom
+    Select_Solar_System=Válaszd ki a világ naprendszerét
+    Select_Solar_System__NotFound=A naprendszer nem található:\n%system%\n\nVálassz egy másik naprendszert
+    Default_Solar_System=Naprendszer (Alapértelmezett)
+    Custom_Solar_System=%name% (Egyedi)
+
+# World info
+    World_Mode_Name=Mód: %value%
+    Mode_Sandbox=Szabad játékmód
+    Mode_Challenge=Kihívás
+    Mode_Career=Karrier
+
+    Allow_Cheats_Name=Csalókódok engedélyezése: %value%
+    Allow_Cheats_Label=Csalókódok engedélyezése
+
+    Allow_Quicksaves_Name=Gyorsmentés engedélyezése: %value%
+    Allow_Quicksaves_Label=Gyors mentések engedélyezése
+
+    World_Difficulty_Name=Nehézség: %value%
+    Difficulty_Easy=Könnyű
+    Difficulty_Normal=Normál
+    Difficulty_Hard=Nehéz
+    Difficulty_Medium=Közepes
+    Difficulty_Extreme=Extrém
+    Difficulty_Realistic=Realisztikus
+
+    World_SolarSystem_Name=Naprendszer: %value%
+
+    Last_Played=Utoljára játszott: %value%
+    Just_Played=Utoljára játszva: egy pillanattal ezelőtt
+    Time_Played=Játékidő: %value%
+
+[World Create Menu]
+    World_Create_Title=Új világ
+    World_Name_Label=Világ neve:
+    Solar_System_Label=Naprendszer:
+    Mode_Label=Mód:
+    Difficulty_Label=Nehézség:
+
+[Teleport Menu]
+    Teleport_Cheat=Teleportálás
+    Teleport_Action=Teleportálás
+    Planet_Select=Égitest:
+    Surface_Teleport_Type=Felszín
+    Orbit_Teleport_Type=Pálya
+    Teleport_Longitude=Hosszúság:
+    Teleport_Height=Magasság (%unit%):
+    Teleport_Orbit_Prograde=Prográd
+    Teleport_Orbit_Retrograde=Retrógrád
+
+[Saving]
+# Blueprint stuff
+    Blueprints_Menu_Title=Tervrajzok
+    Unnamed_Blueprint=Névtelen tervrajz
+    Save_Blueprint=Tervrajz mentése
+    Load_Blueprint=Tervrajz betöltése
+    Cannot_Save_Empty_Build=Üres tervrajz nem menthető
+
+# Quicksave stuff
+    Quicksaves_Menu_Title=Gyorsmentések
+    Unnamed_Quicksave=Névtelen gyorsmentés
+    Create_Quicksave=Gyorsmentés létrehozása
+    Load_Quicksave=Gyorsmentés betöltése
+
+# Save and load menus
+    Save=Mentés
+    Load=Betöltés
+    Import=Importálás
+    Delete=Törlés
+    Rename=Átnevezés
+    Create=Létrehozás
+    Delete_File_With_Type=Törlés: %filename% %filetype%
+
+# In progress
+    Saving_In_Progress=Mentés...
+    Loading_In_Progress=Betöltés...
+    Importing_In_Progress=Importálás...
+
+# filetype (injected)
+    Blueprint=Tervrajz
+    Quicksave=Gyorsmentés
+
+# Ask overwrite menu
+    File_Already_Exists=Ilyen nevű %filetype% már létezik
+    Overwrite_File=Felülírás: %filetype%
+    New_File=Új %filetype%
+
+# Load failure
+    Load_Failed=Nem sikerült betölteni a(z) %filetype%-t: %filepath%
+
+[Purchasing]
+    Open_Shop_Menu=Kiegészítők
+    Open_Shop_Menu_2=Bolt megnyitása
+    Expansions_List_Title=Kiegészítők és csomagok
+    Bundles_List_Title=Csomagok
+    Parts_Expansion=Alkatrészek kiegészítő
+    Expand_View_Button=Nézet kibővítése
+    Redstone_Atlas_Pack=Redstone Atlas csomag
+    Skins_Expansion=Kinézetek kiegészítő
+    Gas_Giants_Expansion=Gázóriások kiegészítő
+    Ice_Giants_Expansion=Jégóriások kiegészítő
+    Cheats_Expansion=Csalókódok
+    Infinite_Area_Expansion=Végtelen építési terület
+    Builder_Bundle=Építőcsomag
+    Sandbox_Bundle=Szabad játékmód csomag
+    Full_Bundle=Teljes csomag
+    Upgrade_To_Full_Bundle=Frissítés teljes csomagra
+    Most_Popular_Purchase=Legnépszerűbb!
+    No_Connection=[Nincs kapcsolat]
+
+    Mac_Full_Version=Teljes verzió
+    View_Part_Expansion=Bővítmény megtekintése
+
+    Not_All_Parts_Are_Owned_Full_Version=Nem minden alkatrész nálad van
+    Not_All_Parts_Are_Owned_Full_Version=A nem birtokolt alkatrészek le vannak tiltva
+    Not_All_Parts_Are_Owned_Full_Version=
+    Not_All_Parts_Are_Owned_Full_Version=Megtekinted az alkatrészek bővítményét?
+
+    More_Parts=Alkatrészek bővítménye
+    More_Skins=Kinézetek bővítménye
+    Cannot_Use_Cheats_In_Career=A csalókódok csak szabad játékmódú világban használhatók.
+    Get_Infinite_Build_Area_Button=Végtelen építési terület
+    Get_Cheats_Expansion_Button=Csalókódok bővítmény
+
+    Buy_Product=Vásárolj %product% %price%
+
+    Timed_Sale_Text=%product_name% -%sale_percent%
+    Timed_Sale_Text=%time_left%
+
+    Time_Upgrade_Text=Frissíts a %product_name%-ra -%sale_percent%
+    Time_Upgrade_Text=%time_left%
+
+    Purchase_Thanks_Msg=Megvásárolva: %product%
+    Purchase_Thanks_Msg=
+    Purchase_Thanks_Msg=Köszönjük a támogatást!
+    Purchase_Thanks_Msg=Most indulj, és fedezd fel a csillagokat!
+
+    Owned=%product% (Megvásárolva)
+    Restore_Open=Vásárlások visszaállítása
+
+# Parts Expansion
+    PartsExpansion_Tanks=Széles választék üzemanyagtartályokból!
+    PartsExpansion_Engines=Nagy teherbírású hajtóművek!
+    PartsExpansion_Parts=Alkatrészek minden formában és méretben!
+
+    PartsExpansion_Build=Nagy építési tér, hogy életre keltsd
+    PartsExpansion_Build=alkotásaidat!
+
+# Skins Expansion
+    SkinsExpansion_Tanks=Fesd át alkatrészeidet sokféle kinézettel!
+    SkinsExpansion_Interstages=Színezd a fokozatok közötti részeket
+    SkinsExpansion_Nosecones=az orrkúpokig
+    SkinsExpansion_Fairings=sőt, még a védőburkolatokat is
+
+# Planets Expansion
+    PlanetsExpansion_Jupiter=Fedezd fel Jupitert és négy holdját!
+    PlanetsExpansion_Saturn=Látogasd meg Szaturnuszt, lenyűgöző gyűrűivel és változatos holdjaival!
+    PlanetsExpansion_SaturnMoons=Csobbanj le Titan metánóceánjaiba, és csodáld meg Enceladus gejzíreit!
+
+    PlanetsExpansion_Uranus=Fedezd fel a jégóriás Uránuszt és zord holdjait.
+    PlanetsExpansion_Uranus=Fedezd fel Miranda magas szikláit és Ariel jeges síkságait!
+
+    PlanetsExpansion_Neptune=Utazz Neptunuszhoz, a távoli jégóriáshoz, és látogasd meg befogott holdját, Tritont!
+
+    PlanetsExpansion_Pluto=Látogasd meg Plútót és kettős holdját, Charont.
+    PlanetsExpansion_Pluto=Szállj le ezeknek a távoli, hideg világoknak a jeges tájain és hegyein!
+
+# Full bundle
+    FullBundle_Description=Szerezd meg az összes kiegészítőt kedvezményes áron!
+
+    GoogleSignIn=Bejelentkezés
+    GoogleSignOut=Kijelentkezés
+    SignInForPurchaseRecovery=Jelentkezzen be a vásárlások visszanyeréséhez
+    CurrentGoogleAcc=Fiók: %email%
+    RecoveredPurchases=Visszanyert vásárlások:
+    PurchaseAddId=Azonosító hozzáadása
+    PurchaseAlreadyRegistered=Ez a vásárlási azonosító már regisztrálva van.
+    OrderNotFound=A vásárlás nem található, ellenőrizze, hogy az azonosító helyes-e.
+
+    OrderNotProcessed=Ez a vásárlás nem került megfelelően feldolgozásra.
+    OrderNotProcessed=Lehet, hogy visszatérítették.
+
+    PurchaseNotConsumed=Ez a vásárlás megfelelően működik, és nem igényelhető.
+    PurchaseNotConsumed=Próbálja meg használni a szokásos visszaállítási lehetőséget.
+
+    RestoredSuccessfully=Ez a vásárlás megfelelően működik, és nem igényelhető.
+    RestoredSuccessfully=Próbálja meg használni a szokásos visszaállítási lehetőséget.
+
+[Sharing]
+    Share_Button=Tervrajz megosztása
+    Upload_Blueprint_PC=Tervrajz feltöltése
+    Download_Blueprint_PC=Tervrajz letöltése
+    Share_Button_PC=Megosztás
+    Download_Confirm=Letöltés
+    URL_Field_TextBox=Tervrajz URL
+    Empty_Upload=Üres tervrajz nem tölthető fel
+    Uploading_Message=Feltöltés...
+    Upload_Fail=A tervrajz feltöltése sikertelen
+    Copied_URL_To_Clipboard=A tervrajz URL-je a vágólapra másolva
+    Sharing_Enter_Prompt=Válaszd ki, melyik világba szeretnéd betölteni a tervrajzot
+    Must_Create_World_Download_BP=Világot kell létrehoznod a tervrajzok letöltéséhez
+    Confirm_Download_Button=Tervrajz letöltése
+    Downloading_Message=Letöltés...
+    Download_Fail=A tervrajz letöltése sikertelen
+    URL_Invalid=Érvénytelen tervrajz URL
+    Sharing_Connect_Fail=Nem sikerült csatlakozni a megosztó szerverekhez
+
+[Settings Mobile]
+    Music_Name=Zene
+    Sound_Name=Hang
+    Screen_Rotation_Name=Képernyő forgatás
+    FPS_Name=FPS
+    Language_Name=Nyelv
+    Menu_Scale=Felület mérete
+    Menu_Opacity=Felület átlátszósága
+    Shakes_Name=Kamera rázkódás
+    Orbit_Line_Count=Pályavonalak száma
+    Anti_Aliasing=Élsimítás
+    Set_Save_Location=Mentés helye
+    Change_Save_Location=Mentés helye
+    Open_Save_Location=Mentés megnyitása
+
+    Current_Save_Location=Aktuális mentés helye:
+    Current_Save_Location=%path%
+
+[Cheats]
+    Infinite_Build_Area_Name=Végtelen építési terület
+    Part_Clipping_Name=Alkatrész átfedés
+    Infinite_Fuel_Name=Korlátlan üzemanyag
+    No_Atmospheric_Drag_Name=Nincs légköri ellenállás
+    No_Collision_Damage_Name=Nincs ütközési sérülés
+    No_Gravity_Name=Nincs gravitáció
+    No_Heat_Damage_Name=Nincs hőkárosodás
+    No_Burn_Marks_Name=Nincsenek égésnyomok
+    Refill_Fuel_Tanks=Tartályok utántöltése
+    Refilled_Tanks=Minden üzemanyagtartály feltöltve
+    Unlock_Cheats_Button=Csalókódok feloldása
+
+    Unlock_Cheats_Warning=A csalókódok engedélyezése a Kihívás világát Szabad játékmóddá alakítja át.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Ez a változtatás visszavonhatatlan.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Biztosan folytatni szeretnéd?
+
+[Tutorials]
+
+    Tut_Drag_And_Drop=Húzd és ejtsd az alkatrészeket
+    Tut_Drag_And_Drop=hogy megépítsd a Rakétát
+
+    Tut_Part_Info=Kattints az alkatrészre
+    Tut_Part_Info=az adatainak megtekintéséhez
+
+    Tut_Use_Part=Kattints a Hajtóműre a bekapcsoláshoz!
+    Tut_Use_Part=(Kattints az alkatrészekre a használathoz)
+
+    Tut_Retry=Módosítsd a rakétát
+    Tut_Retry=és próbáld újra az indítást?
+
+    Tut_Ignition=Gyújtás!
+
+    Tut_Throttle=Állítsd a gázkart
+    Tut_Throttle=100%-ra
+
+    Tut_Double_Click=Dupla kattintás a
+    Tut_Double_Click=csatlakoztatott alkatrészek kiválasztásához
+
+    Tut_Symmetry_Mode=Szimmetria mód
+    Tut_Area_Select=Tartsd lenyomva, majd húzd a terület kijelöléséhez
+
+    Tut_Stages=A fokozatok lehetővé teszik,
+    Tut_Stages=hogy egyszerre több alkatrészt aktiválj
+
+    Tut_Parachute=Használj ejtőernyőket, hogy a legénység
+    Tut_Parachute=biztonságosan leszálljon a repülés végén
+
+    Tut_Capsule=Kis kapszula,
+    Tut_Capsule=benne egy űrhajóssal
+
+    Tut_Separator=Használj fokozatelválasztókat a
+    Tut_Separator=fokozatok leválasztásához, amikor
+    Tut_Separator=kifogynak az üzemanyagból
+
+    Tut_Fuel_Tanks=Üzemanyagtartályok
+    Tut_Rocket_Engines=Rakétahajtóművek
+    Tut_Example_Rockets=Példa rakéták
+    Tut_Infinite_Area=A végtelen terület bekapcsolható a Csalókódoknál
+
+    Tut_No_Fuel_Source=A Hajtóműnek nincs
+    Tut_No_Fuel_Source=üzemanyagforrása
+
+[Hub]
+    Funds_Text=Pénz: %funds%
+    Go_To_Space_Center=Űrközpont
+    Exit_To_Space_Center=Vissza az Űrközpontba
+    Research_And_Development=Kutatás és fejlesztés %complete%/%total%
+    Challenges_Info=Kihívások: %complete%/%total%
+    Challenges_Button=Kihívások: %complete%/%total%
+    Challenges_Title=Kihívások:
+
+    Challenges_Completed=<size=55>Kihívás teljesítve:</size>
+    Challenges_Completed=%challenge%
+
+    This_Is_Challenging_Game=Ez egy kihívást jelentő játék, amely
+    This_Is_Challenging_Game=türelmet és kitartást igényel
+
+    Rocket_Science_Is_Hard=A rakétatudomány nehéz
+    Dont_Give_Up=Ne add fel, próbálkozz tovább, és sikerülni fog!
+    New_Part_Unlock_Available=Új alkatrész elérhető
+    Insufficient_Funds=Nincs elég pénz
+
+[Build]
+    Build_New_Rocket=Építs új rakétát
+    New=Új
+    Expand_Last_Rocket=Építés folytatása
+
+    Not_All_Parts_Owned=Nem minden alkatrész a tulajdonodban van
+    Not_All_Parts_Owned=A nem tulajdonolt alkatrészek le vannak tiltva
+    Not_All_Parts_Owned=
+    Not_All_Parts_Owned=Teljes verzió megtekintése?
+
+    Symmetry_On=Szimmetria: Be
+    Symmetry_Off=Szimmetria: Ki
+
+    Interior_View_On=Belső nézet: Be
+    Interior_View_Off=Belső nézet: Ki
+
+    Launch_Button=Indítás
+    Move_Rocket_Button=Rakéta mozgatása
+
+# Clear build area
+    Clear_Warning=Törölni az építési területet?
+    Clear_Confirm=Törlés
+    Auto_Detach_Capsule=Kapszula automatikus leválasztása
+
+# Launch warnings
+    Warnings_Title=FIGYELMEZTETÉS:
+    Missing_Capsule=A rakétádon nincs kapszula vagy szonda, ezért irányíthatatlan
+    Missing_Parachute=A rakétádon nincs ejtőernyő
+    Missing_Heat_Shield=A rakétádon nincs hőpajzs
+    Missing_Fuel_Popup=Nincs üzemanyagforrás
+
+    Too_Heavy=A rakétád túl nehéz az indításhoz
+    Too_Heavy=%mass%
+    Too_Heavy=%thrust%
+
+    Launch_Anyway_Button=Mégis indít
+
+    Launch_Horizontally_Ask=Indítsuk vízszintesen?
+    Launch_Horizontally_Confirm=Indíts vízszintesen
+    Launch_Vertically_Confirm=Indíts függőlegesen
+
+# Example rockets
+    Example_Rockets_OpenMenu=Példa rakéták
+    Basic_Rocket=Alap rakéta
+    Stages=Kétfokozatú rakéta
+    Ideal_Stages=Háromfokozatú rakéta
+    Lander=Holdleszálló
+
+[Map]
+    Toggle_Map_Button=Térkép
+    Escape=Kilépés
+    Encounter=Megközelítés
+    Rendezvous=Randevú
+    Transfer=Átviteli ablak
+
+[Game]
+    Throttle_On=Be
+    Throttle_Off=Ki
+    Ignition=GYÚJTÁS
+    RCS=RCS
+    Rocket_Has_No_RCS=A rakétádnak nincsenek RCS tolóhajtóművei
+
+# Game supports screen rotation, we split into 2 lines in vertical mode
+    Height_Terrain_Vertical=Magasság (domborzat):\n\n%height%
+    Height_Vertical=Magasság:\n\n%height%
+    Velocity_Vertical=Sebesség:\n\n%speed%
+    Velocity_Relative_Vertical=Sebesség (relatív):\n\n%speed%
+    Distance_Relative_Vertical=Távolság (relatív):\n\n%distance%
+    Angle_Vertical=Szög:\n\n%angle% / %targetAngle%
+
+    Height_Terrain_Horizontal=Magasság (felszín): %height%
+    Height_Horizontal=Magasság: %height%
+    Velocity_Horizontal=Sebesség: %speed%
+    Velocity_Relative_Horizontal=Sebesség (relatív): %speed%
+    Distance_Relative_Horizontal=Távolság (relatív): %distance%
+    Angle_Horizontal=Szög: %angle% / %targetAngle%
+
+    Relative_Velocity_Arrow=Relatív sebesség
+    Relative_Velocity_Arrow=%velocity%
+
+    Side_Velocity_Arrow=Oldalsó sebesség
+    Side_Velocity_Arrow=%velocity%
+
+    Forward_Velocity_Arrow=Távolság
+    Forward_Velocity_Arrow=%distance%
+    Forward_Velocity_Arrow=
+    Forward_Velocity_Arrow=Sebesség
+    Forward_Velocity_Arrow=%velocity%
+
+[Failure menu]
+    Failure_Cause=Hiba oka:
+    Failure_Crash_Into_Rocket=Egy másik rakétának ütközött
+    Failure_Crash_Into_The_Ocean=Belezuhant az óceánba
+    Failure_Burn_Up=Újra belépéskor elégett
+
+[Dynamic_Planet_Specific]
+    Failure_Crash_Into_Terrain=Becsapódott %planet{1}% felszínébe
+    LandAndReturn_Title=Leszállás: %planet{0}%
+    LandAndReturn=Szállj le %planet{0}% felszínére, majd térj vissza épségben
+    Survived_Reentry=Újra belépett %planet{3}% légkörébe, maximális hőmérséklet: %temperature%
+
+    Reached_Low_Orbit=Elérte %planet{0}% alacsony körpályáját
+    Reached_High_Orbit=Elérte %planet{0}% magas körpályáját
+    Descend_Low_Orbit=Lereszkedett %planet{0}% alacsony körpályájára
+    Capture_Low_Orbit=Bekerült %planet{0}% alacsony körpályájába
+    Capture_High_Orbit=Bekerült %planet{0}% magas körpályájába
+
+    Entered_Lower_Atmosphere=Belépett %planet{3}% alsó légkörébe
+    Entered_Upper_Atmosphere=Belépett %planet{3}% felső légkörébe
+    Left_Lower_Atmosphere=Elérte %planet{3}% felső légkörét
+    Left_Upper_Atmosphere=Kilépett %planet{3}% légköréből
+
+    Landed=Leszállt %planet{1}% felszínére
+
+    Landed_At_Landmark=Leszállt %planet{1}% felszínére
+    Landed_At_Landmark=<size=55>Helyszín: %landmark%</size>
+
+    Landed_At_Landmark__Short=Leszállt %planet{1}% felszínére
+    Landed_At_Landmark__Short=- %landmark% -
+
+    Crashed_Into_Terrain=Összeütközött %planet{1}% felszínével
+
+    Entered_SOI=Belépett %planet{1}% befolyási övezetébe
+    Escaped_SOI=Elhagyta %planet{1}% befolyási övezetét
+
+    Docked_Suborbital=Dokkolt %planet{1}% szubalorbitális pályáján
+    Docked_Orbit_Low=Dokkolva alacsony %planet{0}% körpályán
+    Docked_Orbit_Transfer=Dokkolva %planet{1}% átviteli pályáján
+    Docked_Orbit_High=Dokkolva magas %planet{0}% körpályán
+    Docked_Escape=Dokkolva %planet{1}% menekülési pályáján
+    Docked_Surface=Dokkolva %planet{1}% felszínén
+
+    Recover_Home=Sikeresen visszatért %planet{1}%re
+
+[End mission menu]
+    Recover_Rocket=Visszahozás
+    Destroy_Rocket=Megsemmisítés
+    Debris_Recover=Törmelék visszahozása
+    Debris_Destroy=Törmelék megsemmisítése
+    Debris_Recover_Title=Visszahozzuk a törmeléket?
+    Debris_Destroy_Title=Megsemmisítjük a törmeléket?
+    View_Mission_Log=Repülési napló megtekintése
+
+# Restart menu
+    Restart_Mission_To_Launch_Warning=FIGYELEM:
+    Restart_Mission_To_Launch_Warning=Ez visszavon minden, ami a legutóbbi indítás óta történt
+
+    Restart_Mission_To_Build_Warning=FIGYELEM:
+    Restart_Mission_To_Build_Warning=Ez visszavon minden, ami a legutóbbi indítás óta történt
+
+    Restart_Mission_To_Launch=Vissza az indításhoz
+    Restart_Mission_To_Build=Vissza az építéshez
+    Revert_30_Secs=Vissza 30 mp
+    Revert_3_Min=Vissza 3 perc
+
+# End mission menu
+    End_Challenges_Title=Kihívások:
+    End_Logs_Title=Repülési napló:
+    Continue_To_Log=Folytatás
+    Back_To_Challenges=Vissza
+
+# Clear space junk/debris
+    Clear_Debris_Warning=Törölje a törmeléket?
+    Clear_Debris_Warning=
+    Clear_Debris_Warning=Ez eltávolít minden irányíthatatlan rakétát.
+
+    Clear_Debris_Confirm=Töröld a törmeléket
+
+# Select menu
+    Navigate_To=Ugrás ide
+    End_Navigation=Navigálás vége
+    Focus=Fókusz
+    Unfocus=Fókusz törlése
+    Track=Követés
+    Stop_Tracking=Követés leállítása
+    Switch_To=Váltás erre
+
+[Rocket]
+    Default_Rocket_Name=Rakéta
+    No_Control_Msg=Nincs irányítás
+
+[Timewarp]
+    Msg_Timewarp_Speed=Időgyorsítás %speed%x
+
+    Cannot_Timewarp_Below_Basic=Nem lehet időgyorsítani %height% alatt
+    Cannot_Timewarp_Below=Nem lehet %height% alatt %speed%x-nél gyorsabb időgyorsítást használni
+    Cannot_Timewarp_While_Moving_On_Surface=A felszínen mozogva nem lehet %speed%x-nél gyorsabb időgyorsítást használni
+    Cannot_Timewarp_While_Moving_Water=Vízben mozogva nem lehet %speed%x-nél gyorsabb időgyorsítást alkalmazni
+    Cannot_Timewarp_While_Accelerating=Gyorsulás alatt nem lehet %speed%x-nél gyorsabb időgyorsítást használni
+    Cannot_Use_Part_While_Timewarping=Időgyorsítás közben a %part% nem használható
+    Cannot_Turn_While_Timewarping=Időgyorsítás közben nem lehet fordulni
+
+    Timewarp_To_Button=Időgyorsítás ide
+
+[Units]
+    Thrust_To_Weight_Ratio=Tolóerő / Tömeg: %value%
+    Mass=Tömeg: %value%t
+    Density=Sűrűség: %value%
+    Thrust=Tolóerő: %value%t
+    Burn_Time=Égési idő: %value%s
+    Efficiency=Hatékonyság: %value% Isp
+    Mass_Unit=t
+    Meter_Unit=m
+    Km_Unit=km
+    Meter_Per_Second_Unit=m/s
+
+[Timestamps]
+    Second_Short=%value%mp
+    Minute_Short=%value%min
+    Hour_Short=%value%ó
+    Day_Short=%value%nap
+
+[Resource Types]
+    Solid_Fuel=Szilárd üzemanyag
+    Liquid_Fuel=Folyékony üzemanyag
+
+[Resource Uses]
+    Resource_Bars_Title=%resource_name%:
+    Info_Resource_Amount=%resource%: %amount%
+    Msg_No_Resource_Source=Nincs %resource% forrás
+    Msg_No_Resource_Left=Elfogyott a %resource%
+
+[Part Categories]
+    Basic_Parts=Alapok
+    Six_Wide_Parts=6 széles
+    Eight_Wide_Parts=8 széles
+    Ten_Wide_Parts=10 széles
+    Twelve_Wide_Parts=12 széles
+    Engine_Parts=Hajtóművek
+    Aerodynamics_Parts=Aerodinamika
+    Fairings_Parts=Védőburkolatok
+    Structural_Parts=Szerkezeti
+    Other_Parts=Egyéb
+    Redstone_Atlas=Redstone atlasz
+    Boosters=Segédrakéták
+
+[Part Names]
+    Capsule_Name=Kapszula
+    Probe_Name=Szonda
+    Parachute_Name=Ejtőernyő
+
+    Kolibri_Engine_Name=Kolibri-hajtómű
+    Hawk_Engine_Name=Hawk-hajtómű
+    Valiant_Engine_Name=Valiant-hajtómű
+    Titan_Engine_Name=Titan-hajtómű
+    Frontier_Engine_Name=Frontier-hajtómű
+    Peregrine_Engine_Name=Peregrine hajtómű
+    Ion_Engine_Name=Ion hajtómű
+    RCS_Thruster_Name=RCS hajtómű
+
+    Solid_Rocket_Booster=Szilárd segédrakéta
+
+    Fuel_Tank_Name=Üzemanyagtartály
+    Separator_Name=Fokozatelválasztó
+    Side_Separator_Name=Oldalsó leválasztó
+    Structural_Part_Name=Szerkezeti elem
+    Landing_Leg_Name=Leszállóláb
+    Aerodynamic_Nose_Cone_Name=Aerodinamikai orrkúp
+    Aerodynamic_Fuselage_Name=Aerodinamikai törzs
+    Fairing_Name=Védőburkolat
+    Rover_Wheel_Name=Bolygójáró kerék
+    Docking_Port_Name=Dokkolóport
+    Solar_Panel_Name=Napelem
+    Battery_Name=Akkumulátor
+    RTG_Name=RTG
+    Heat_Shield_Name=Hőpajzs
+    Fuel_Pipe_Name=Üzemanyagcső
+    A_7_Engine_Name=A-7 hajtómű
+    Side_Cover_Name=Oldalsó burkolat
+    Cover_name=Burkolat
+    Fuselage_Name=Törzs
+    LR_89_5_Engine_Name=LR-89-5 hajtómű
+    LR_105_5_Engine_Name=LR-105-5 hajtómű
+    Adapter_Name=Adapter
+    Engine_Base_Name=Hajtóműtartó
+    Retro_Pack_Name=Retro csomag
+    LES_Name=Indítási menekülőrendszer
+
+[Part Descriptions]
+    Capsule_Description=Kis kapszula, egy űrhajós számára.
+    Probe_Description=Pilóta nélküli szonda, visszaút nélküli küldetésekhez
+    Parachute_Description=Leszálláshoz használt ejtőernyő
+    Fuel_Tank_Description=Folyékony üzemanyagot és folyékony oxigént tároló üzemanyagtartály
+    Separator_Description=Függőleges fokozatelválasztó az üres fokozatok leválasztásához
+    Side_Separator_Description=Vízszintes leválasztó az oldalsó segédrakéták leválasztásához
+    Landing_Leg_Description=Kihúzható és behúzható leszállóláb holdak és bolygók felszínén való leszálláshoz
+    Structural_Part_Description=Könnyű és erős szerkezeti elem
+    Hawk_Engine_Description=Nagy tolóerejű, alacsonyabb hatékonyságú hajtómű; általában a rakéta első fokozatában használatos
+    Titan_Engine_Description=Nagy tolóerejű, alacsonyabb hatékonyságú hajtómű; általában a rakéta első fokozatában használatos
+    Valiant_Engine_Description=Magas hatékonyságú, alacsony tolóerejű hajtómű. Űrben használatos, ha a nagy tolóerő nem prioritás
+    Frontier_Engine_Description=Magas hatékonyságú, alacsony tolóerejű hajtómű. Űrben használatos, ha a nagy tolóerő nem prioritás
+    Kolibri_Engine_Description=Kis méretű hajtómű leszállómodulokhoz
+    Ion_Engine_Description=Alacsony tolóerejű, rendkívül nagy hatékonyságú hajtómű
+    RCS_Thruster_Description=Kis, irányított manőverező hajtóművek, dokkoláshoz használatosak
+
+    Booster_Description=Nagy tolóerővel rendelkezik, alacsony hatékonyságú
+    Booster_Description=Egyszer begyújtva nem kapcsolható ki és nem szabályozható a tolóereje
+
+    Aerodynamic_Nose_Cone_Description=Aerodinamikus orrkúp az oldalsó segédrakéták aerodinamikájának javítására
+    Aerodynamic_Fuselage_Description=Aerodinamikus burkolat a hajtóművek takarására
+    Fairing_Description=Aerodinamikus védőburkolat a hasznos teher befedésére
+    Battery_Description=Elektromos energia tárolására szolgáló akkumulátor
+    Solar_Panel_Description=Kinyitott állapotban energiát termelő napelem
+    RTG_Description=Radioizotópos termoelektromos generátor (RTG)
+    Rover_Wheel_Description=Bolygójáró kerék a bolygók felszínén való közlekedéshez
+    Docking_Port_Description=Dokkolóport, amellyel két jármű összekapcsolható
+    Heat_Shield_Description=Hőpajzs a légköri visszatérés túléléséhez
+    Fuel_Pipe_Description=Üzemanyag átvitelére szolgáló cső
+
+[Modules]
+    Torque_Module_Torque=Nyomaték: %value% kN
+    Separation_Force=Elválasztóerő: %value% kN
+    Magnet_Force=Mágneses erő: %value% kN
+
+    Max_Heat_Tolerance=Hőállóság: %temperature%
+
+    State_On{0}=Be
+    State_Off{0}=Ki
+
+    Engine_Module_State=Hajtómű %state%
+    Engine_On_Label=Hajtómű be
+    Gimbal_On_Label=Gimbal be
+
+    Booster_On=Segédrakéta: Be
+    Booster_Off=Segédrakéta: Ki
+    Cannot_Ignite_Covered_Booster=Nem lehet meggyújtani a lefedett segédrakétát
+    Booster_Cannot_Be_Off=A szilárd hajtóanyagú segédrakéták nem kapcsolhatók ki begyújtás után
+
+    Msg_RCS_Module_State=RCS %state%
+
+    Wheel_Module_State=Bolygójáró kerék %state%
+    Wheel_On_Label=Kerék be
+
+    Panel_Expanded=Kibontva
+    Landing_Leg_Expanded=Kiküldve
+
+    Detach_Edges_Label=Élek leválasztása
+    Adapt_To_Tanks_Label=Igazítás az üzemanyagtartályokhoz
+
+    Info_Parachute_Max_Height=Maximális kinyitási magasság: %height%
+    Msg_Cannot_Deploy_Parachute_In_Vacuum=Ejtőernyőt nem lehet kinyitni vákuumban
+    Msg_Cannot_Deploy_Parachute_Above=Ejtőernyőt nem lehet kinyitni %height% fölött
+    Msg_Cannot_Fully_Deploy_Above=Ejtőernyőt nem lehet teljesen kinyitni %height% fölött
+    Msg_Cannot_Deploy_Parachute_While_Faster=Ejtőernyőt nem lehet kinyitni, ha a sebesség nagyobb, mint %velocity%
+    Msg_Cannot_Deploy_Parachute_While_Not_Moving=Ejtőernyőt nem lehet kinyitni, ha nem mozog
+    Msg_Cannot_Deploy_Parachute_Under_Water=Ejtőernyőt nem lehet kinyitni víz alatt
+    Msg_Parachute_Half_Deployed=Ejtőernyő félig kinyitva
+    Msg_Parachute_Fully_Deployed=Ejtőernyő teljesen kinyitva
+    Msg_Parachute_Cut=Ejtőernyő levágva
+
+[Part Pick Categories]
+# Part Categories in Pick Part Menu
+    Part_Pick_Category_Aero=Aerodinamikai
+    Part_Pick_Category_Parachutes=Ejtőernyők
+    Part_Pick_Category_Engines=Hajtóművek
+    Part_Pick_Category_Structural=Szerkezeti
+    Part_Pick_Category_Utility=Kiegészítők
+    Part_Pick_Category_Control=Vezérlés
+    Part_Pick_Category_Landing=Leszállás
+    Part_Pick_Category_Electricity=Elektromos
+
+    Part_Pick_Category_Fuel=Üzemanyag
+    Part_Pick_Category_Fuel=Tartályok
+
+    Part_Pick_Category_Fairings=Védőburkolatok
+    Part_Pick_Category_Wheels=Kerekek
+    Part_Pick_Category_Docking=Dokkolás
+    Part_Pick_Category_Heat_Protection=Hőpajzsok
+    Part_Pick_Category_Staging=Fokozatok
+    Part_Pick_Category_Mounts=Tartók
+
+[Planets]
+    Sun{0}=Nap
+    Sun{1}=Nap
+    Sun{2}=a Nap
+    Mercury{0}=Merkúr
+    Mercury{1}=Merkúr
+    Mercury{2}=a Merkúr
+    Venus{0}=Vénusz
+    Venus{1}=Vénusz
+    Venus{2}=a Vénusz
+    Earth{0}=Föld
+    Earth{1}=Föld
+    Earth{2}=a Föld
+    Moon{0}=Hold
+    Moon{1}=Hold
+    Moon{2}=a Hold
+    Near_Earth_Asteroid{0}=Elfogott aszteroida
+    Near_Earth_Asteroid{1}=Elfogott aszteroida
+    Near_Earth_Asteroid{2}=az Elfogott aszteroida
+    Mars{0}=Mars
+    Mars{1}=Mars
+    Mars{2}=a Mars
+    Phobos{0}=Phobos
+    Phobos{1}=Phobos
+    Phobos{2}=a Phobos
+    Deimos{0}=Deimos
+    Deimos{1}=Deimos
+    Deimos{2}=a Deimos
+    Ceres{0}=Ceres
+    Ceres{1}=Ceres
+    Ceres{2}=a Ceres
+    Jupiter{0}=Jupiter
+    Jupiter{1}=Jupiter
+    Jupiter{2}=a Jupiter
+    Europa{0}=Európa
+    Europa{1}=Európa
+    Europa{2}=az Európa
+    Ganymede{0}=Ganymedész
+    Ganymede{1}=Ganymedész
+    Ganymede{2}=a Ganymedész
+    Io{0}=Io
+    Io{1}=Io
+    Io{2}=az Io
+    Callisto{0}=Kalliszto
+    Callisto{1}=Kalliszto
+    Callisto{2}=a Kalliszto
+    Thebe{0}=Thebe
+    Saturn{0}=Szaturnusz
+    Saturn{1}=Szaturnusz
+    Saturn{2}=a Szaturnusz
+    Pan{0}=Pan
+    Pan{1}=Pan
+    Pan{2}=a Pan
+    Enceladus{0}=Enceladusz
+    Enceladus{1}=Enceladusz
+    Enceladus{2}=az Enceladusz
+    Iapetus{0}=Iapetusz
+    Iapetus{1}=Iapetusz
+    Iapetus{2}=az Iapetusz
+    Titan{0}=Titán
+    Titan{1}=Titán
+    Titan{2}=a Titán
+    Rhea{0}=Rhea
+    Tethys{0}=Tethys
+    Dione{0}=Dione
+    Mimas{0}=Mimas
+    Uranus{0}=Uránusz
+    Uranus{1}=Uránusz
+    Uranus{2}=az Uránusz
+    Miranda{0}=Miranda
+    Miranda{1}=Miranda
+    Miranda{2}=a Miranda
+    Ariel{0}=Ariel
+    Ariel{1}=Ariel
+    Ariel{2}=az Ariel
+    Titania{0}=Titania
+    Titania{1}=Titania
+    Titania{2}=a Titania
+    Umbriel{0}=Umbriel
+    Oberon{0}=Oberon
+    Puck{0}=Puck
+    Neptune{0}=Neptunusz
+    Neptune{1}=Neptunusz
+    Neptune{2}=a Neptunusz
+    Proteus{0}=Proteusz
+    Proteus{1}=Proteusz
+    Proteus{2}=a Proteusz
+    Triton{0}=Triton
+    Triton{1}=Triton
+    Triton{2}=a Triton
+    Naiad{0}=Naiad
+    Pluto{0}=Plútó
+    Pluto{1}=Plútó
+    Pluto{2}=a Plútó
+    Charon{0}=Charon
+    Charon{1}=Charon
+    Charon{2}=a Charon
+    Nix{0}=Nix
+
+[Landmarks]
+    Sea_of_Tranquility=Nyugalom-tenger
+    Sea_of_Serenity=Derűség-tenger
+    Ocean_of_Storms=Viharok óceánja
+    Copernicus_Crater=Copernicus-kráter
+    Tycho_Crater=Tycho-kráter
+
+    Olympus_Mons=Olympus Mons
+    Valles_Marineris=Valles Marineris
+    Gale_Crater=Gale-kráter
+    Hellas_Planitia=Hellas-planitia
+    Arcadia_Planitia=Arcadia-planitia
+    Utopia_Planitia=Utopia-planitia
+    Jezero_Crater=Jezero-kráter
+
+    Stickney_Crater=Stickney-kráter
+
+    Voltaire_Crater=Voltaire-kráter
+    Swift_Crater=Swift-kráter
+
+    Atalanta_Planitia=Atalanta-planitia
+    Lavinia_Planitia=Lavinia-planitia
+
+    Caloris_Planitia=Caloris-planitia
+    Borealis_Planitia=Borealis-planitia
+    Maxwell_Montes=Maxwell-hegység
+
+    Laica_Crater=Laica-kráter
+    Kachina_Chasmata=Kachina Chasmata
+
+    Urvara_Crater=Urvara Crater
+    Kerwan_Crater=Kerwan Crater
+
+    Bosphorus_Regio=Bosphorus Regio
+    Colchis_Regio=Colchis Regio
+    Chalybes_Regio=Chalybes Regio
+
+    Conamara_Chaos=Conamara Chaos
+
+    Galileo_Regio=Galileo Regio
+
+    Equatorial_Ridge=Equatorial Ridge
+
+    Verona_Rupes=Verona Rupes
+    Arden_Corona=Arden Corona
+    Elsinore_Corona=Elsinore Corona
+
+    Mommur_Chasma=Mommur Chasma
+
+    Wunda_Crater=Wunda Crater
+    Vuver_Crater=Vuver Crater
+    Skynd_Crater=Skynd Crater
+
+    Telemachus=Telemachus
+    Ithaca_Chasma=Ithaca Chasma
+
+    Bogle_Crater=Bogle-kráter
+    Lob_Crater=Lob-kráter
+    Butz_Crater=Butz-kráter
+
+    Palatine_Chasmata=Palatine-hasadékok
+    Evander_Crater=Evander Crater
+
+    Tirawa_Crater=Tirawa Crater
+
+    Tiger_Stripes=Tiger Stripes
+
+    Senkyo_Ocean=Senkyo Ocean
+    Fensal_Ocean=Fensal Ocean
+    Shangri_La_Ocean=Shangri La Ocean
+
+    Bona_Chasma=Bona Chasma
+
+    Pharos_Crater=Pharos Crater
+
+    Guttae=Guttae
+
+    Herschel_Crater=Herschel-kráter
+
+    Sputnik_Planitia=Sputnik Planitia
+
+    Serenity_Chasma=Serenity Chasma
+    Mordor_Macula=Mordor Macula
+
+    Metztli_Crater=Metztli kráter
+
+    Zethus_Crater=Zethus kráter
+
+[Challenges]
+    Liftoff_Title=Felszállás
+    Liftoff=Szállj fel, majd szállj le biztonságosan
+
+    Reach10km_Title=Érj el 10 km-t
+    Reach10km=Érj el 10 km magasságot, majd szállj le biztonságosan
+
+    ReachSpace_Title=Juss az űrbe
+    ReachSpace=Juss el %height%-ig, majd éld túl a légkörbe való visszatérést és szállj le biztonságosan
+
+    Land100kmDownrange_Title=Leszállás 100 km-re
+    Land100kmDownrange=Szállj le legalább 100 km-re a kilövőállástól
+
+    ReachLowEarthOrbit_Title=Alacsony Földpálya
+    ReachLowEarthOrbit=Juss alacsony Föld körüli pályára, majd szállj le biztonságosan
+
+    ReachHighEarthOrbit_Title=Magas Földpálya
+    ReachHighEarthOrbit=Juss magas Föld körüli pályára, majd szállj le biztonságosan
+
+    MoonOrbit_Title=Holdpálya
+    MoonOrbit=Kerülj alacsony Hold körüli pályára, majd térj vissza biztonságosan
+
+    MoonTour_Title=Holdkörút
+    MoonTour=Szállj le három különböző nevezetes helyen a Holdon, majd térj vissza biztonságosan
+
+    AsteroidImpact_Title=Aszteroida becsapódás
+    AsteroidImpact=Csapódj be a befogott aszteroida felszínébe 200+ m/s sebességgel
+
+    MarsGrandTour_Title=Mars körút
+    MarsGrandTour=Szállj le Marson, Phoboson és Deimoson egyetlen repülés alatt, majd térj vissza biztonságosan
+
+    VenusLanding_Title=Vénusz leszállás
+    VenusLanding=Ereszkedj át a sűrű légkörön, és szállj le a Vénusz felszínére
+
+    VenusReturn_Title=Vénusz visszatérés
+    VenusReturn=Szállj le a Vénusz felszínére, majd emelkedj ki a sűrű légkörből és térj vissza biztonságosan
+
+    MercuryLanding_Title=Merkúr leszállás
+    MercuryLanding=Szállj le a Merkúr felszínére
+
+    MercuryReturn_Title=Merkúr visszatérés
+    MercuryReturn=Szállj le a Merkúr felszínére, majd térj vissza biztonságosan
+
+[Achievements]
+    Reached_Karman_Line=Átlépted a Kármán-vonalat, elhagytad a légkört és elértél az űrt
+    Reached_Height=Elérted a %height% magasságot
+
+[Mod Loader]
+    Mods_Button=Módosítások
+    Mods_Still_Loading=A módosítások betöltése még nem fejeződött be. Kérlek, várj.
+    ModType_Label=Módosítás típusa: %type%
+    Version_Label=Verzió: %version%
+    CodeMod_Name=Kód módosítás
+    PartAssetPack_Name=Alkatrészek csomag
+    TexturePack_Name=Textúra csomag
+    SolarSystemPack_Name=Naprendszer csomag
+    CodeModNotAllowedOnMobile=NEM TÁMOGATOTT: Mobilon a saját kód futtatására vonatkozó korlátozások miatt a saját kódot tartalmazó módosítások nem támogatottak
+    Author_Label=Szerző: %name%
+    Changes_Warning=Szeretnéd most újraindítani a játékot, hogy a módosítások érvénybe lépjenek?
+    Relaunch=Újraindítás
+
+    Set_ModsFolder_Question=A módok mappájának kiválasztása a játék mentéseit is áthelyezi abba a mappába.
+    Set_ModsFolder_Question=Az adataidat automatikusan átmásoljuk a mappába.
+
+    Lost_Access_Mods=Elveszett a hozzáférés a tárolómappához.
+    Lost_Access_Mods=A mentések eléréséhez használd újra ugyanazt a mappát.
+    Lost_Access_Mods=A régi mappa helye: %path%
+
+    Set_ModsFolder_Continue=Folytatás
+
+    Set_ModsFolder_Confirm_Copy=Szeretnéd átmásolni az összes mentésedet innen:
+    Set_ModsFolder_Confirm_Copy=%oldPath%
+    Set_ModsFolder_Confirm_Copy=ide:
+    Set_ModsFolder_Confirm_Copy=%newPath%
+    Set_ModsFolder_Confirm_Copy=Ez felülírhatja a mentéseket az új helyen, és adatvesztéssel járhat!
+
+[Notifications]
+    Notify_For_New_Releases=Szeretnél értesítést kapni, amikor új frissítés érkezik?
+    Notify_Me=Értesíts!

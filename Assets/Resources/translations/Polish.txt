@@ -1,0 +1,1070 @@
+[None]
+    None=None
+    Font=normal
+
+[General]
+    Cancel=Anuluj
+    Close=Zamknij
+
+    On=Włączone
+    Off=Wyłączone
+
+    Open_Settings_Button=Ustawienia
+    Open_Cheats_Button=Kody
+    Help=Pomoc
+
+    Build_Rocket=Budowanie rakiety
+    Resume_Game=Wznów grę
+    Return_To_Main_Menu=Menu główne
+    Exit_To_Main_Menu=Wyjście do menu głównego
+
+[Main Menu]
+    Play=Graj
+
+    Video_Tutorials_OpenButton=Samouczki wideo
+    Video_Orbit=Samouczek – orbitowanie
+    Video_Moon=Samouczek – księżyc
+    Video_Dock=Samouczek – dokowanie
+
+    Development_Preview=Podgląd deweloperski
+    Development_Preview_Explanation=Podgląd deweloperski prezentuje nadchodzące aktualizacje, nad którymi pracujemy.
+
+    Mod_Loader_OpenButton=Wczytywacz modów
+    Download_Mods=Pobierz Mody
+    Open_Mods_Folder=Otwórz folder modów
+
+    Community_OpenButton=Społeczność
+    Community_Youtube=YouTube
+    Community_Discord=Discord
+    Community_Reddit=Reddit
+    Community_Forums=Forum
+
+    Credits_OpenButton=Autorzy
+
+    Credits_Text=<Size=70> Štefo Mai Morojna </size>
+    Credits_Text=Projektant - Programista - Artysta
+    Credits_Text=
+    Credits_Text=<Size=70> Jordi van der Molen </size>
+    Credits_Text=Programista
+    Credits_Text=
+    Credits_Text=<Size=70> Chris Christo </size>
+    Credits_Text=Programista
+    Credits_Text=
+    Credits_Text=<Size=70> Josh </size>
+    Credits_Text=Programista
+    Credits_Text=
+    Credits_Text=<Size=70> Aidan Ginise </size>
+    Credits_Text=Programista
+    Credits_Text=
+    Credits_Text=<Size=70> Andrey Onischenko </size>
+    Credits_Text=Programista
+    Credits_Text=
+    Credits_Text=<Size=70> Aris Semertzidis </size>
+    Credits_Text=Programista
+    Credits_Text=
+    Credits_Text=<Size=70> Davi Vasc </size>
+    Credits_Text=Kompozytor
+    Credits_Text=
+    Credits_Text=<Size=70> Ashton Mills </size>
+    Credits_Text=Kompozytor
+
+    First_Time_Playing_Question=Grasz po raz pierwszy w
+    First_Time_Playing_Question=Spaceflight Simulator?
+
+    First_Time_Playing_Yes=Pierwszy raz
+    First_Time_Playing_No=Grałem wcześniej
+
+    Update_Available=Dostępna jest nowa aktualizacja!
+    Update_Available=
+    Update_Available=Bieżąca wersja: %old%
+    Update_Available=Najnowsza wersja: %new%
+
+    Update_Confirm=Aktualizuj
+
+    Rate_Title=Czy chcesz ocenić grę lub napisać jej recenzję?
+    Rate_Title=
+    Rate_Title=Bardzo zależy nam na jakości gry, a Twoja opinia pomoże nam ją poprawić.
+    Rate_Title=
+    Rate_Title=Otrzymaliśmy już tysiące recenzji, ale wciąż je czytamy!
+
+    Rate_Confirm=Oceń
+
+    Exit_Button=Wyjście
+    Close_Game=Zamknąć grę?
+    Follow_Development=Śledź rozwój
+
+[Worlds Menu]
+    Create_New_World_Button=Utwórz świat
+    World_Delete=Usunąć świat?
+
+# Create menu
+    Create_World_Title=Nazwa świata
+    Default_World_Name=Mój świat
+    Select_Solar_System=Wybierz układ słoneczny swojego świata
+
+    Select_Solar_System__NotFound=Nie znaleziono układu słonecznego:
+    Select_Solar_System__NotFound=%system%
+    Select_Solar_System__NotFound=
+    Select_Solar_System__NotFound=Wybierz nowy układ słoneczny
+
+    Default_Solar_System=Układ słoneczny (domyślny)
+    Custom_Solar_System=%name% (niestandardowy)
+
+# World info
+    World_Mode_Name=Tryb: %value%
+    Mode_Sandbox=Piaskownica
+    Mode_Challenge=Wyzwanie
+    Mode_Career=Kariera
+
+    Allow_Cheats_Name=Zezwól na kody: %value%
+    Allow_Cheats_Label=Zezwól na kody
+
+    Allow_Quicksaves_Name=Włącz szybkie zapisy: %value%
+    Allow_Quicksaves_Label=Włącz szybkie zapisy
+
+    World_Difficulty_Name=Poziom trudności: %value%
+    Difficulty_Easy=Łatwy
+    Difficulty_Normal=Normalny
+    Difficulty_Hard=Trudny
+    Difficulty_Medium=Średni
+    Difficulty_Extreme=Ekstremalny
+    Difficulty_Realistic=Realistyczny
+
+    World_SolarSystem_Name=Układ Słoneczny: %value%
+
+    Last_Played=Ostatnia gra: %value% temu
+    Just_Played=Ostatnia gra: chwilę temu
+    Time_Played=Długość rozgrywki: %value%
+
+[World Create Menu]
+    World_Create_Title=Stwórz świat
+    World_Name_Label=Nazwa Świata:
+    Solar_System_Label=Układ Słoneczny:
+    Mode_Label=Tryb:
+    Difficulty_Label=Poziom trudności:
+
+[Teleport Menu]
+    Teleport_Cheat=Teleportacja
+    Teleport_Action=Teleportuj
+    Planet_Select=Ciało niebieskie:
+    Surface_Teleport_Type=Powierzchnia
+    Orbit_Teleport_Type=Orbita
+    Teleport_Longitude=Długość geograficzna:
+    Teleport_Height=Wysokość (%unit%):
+    Teleport_Orbit_Prograde=W kierunku ruchu
+    Teleport_Orbit_Retrograde=W przeciwnym kierunku
+
+[Saving]
+# Blueprint stuff
+    Blueprints_Menu_Title=Projekty
+    Unnamed_Blueprint=Nienazwany projekt
+    Save_Blueprint=Zapisz projekt
+    Load_Blueprint=Wczytaj projekt
+    Cannot_Save_Empty_Build=Nie można zapisać pustego projektu
+
+# Quicksave stuff
+    Quicksaves_Menu_Title=Szybkie zapisy
+    Unnamed_Quicksave=Nienazwany szybki zapis
+    Create_Quicksave=Utwórz szybki zapis
+    Load_Quicksave=Wczytaj szybki zapis
+
+# Save and load menus
+    Save=Zapisz
+    Load=Wczytaj
+    Import=Importuj
+    Delete=Usuń
+    Rename=Zmień nazwę
+    Create=Utwórz
+    Delete_File_With_Type=Usuń %filename% %filetype%
+
+# In progress
+    Saving_In_Progress=Zapisywanie...
+    Loading_In_Progress=Wczytywanie...
+    Importing_In_Progress=Importowanie...
+
+# filetype (injected)
+    Blueprint{0}=Projekt
+    Blueprint{1}=projekt
+    Blueprint{2}=projekty
+    Quicksave{0}=Szybki zapis
+    Quicksave{1}=szybki zapis
+    Quicksave{2}=szybkie zapisy
+
+# Ask overwrite menu
+    File_Already_Exists=Uwaga: %filetype{1}% o tej nazwie już istnieje
+    Overwrite_File=Nadpisz %filetype{1}%
+    New_File=Nowy %filetype{1}%
+
+# Load failure
+    Load_Failed=Uwaga: %filetype{1}% nie można zostać wczytany ze ścieżki %filepath%
+
+[Purchasing]
+    Open_Shop_Menu=Rozszerzenia
+    Open_Shop_Menu_2=Otwórz sklep
+    Expansions_List_Title=Rozszerzenia i Pakiety
+    Bundles_List_Title=Pakiety
+    Parts_Expansion=Rozszerzenie z podzespołami
+    Expand_View_Button=Rozwiń widok
+    Redstone_Atlas_Pack=Pakiet Redstone Atlas
+    Skins_Expansion=Rozszerzenie ze skórkami
+    Gas_Giants_Expansion=Rozszerzenie Gazowe Giganty
+    Ice_Giants_Expansion=Rozszerzenie Lodowe Giganty
+    Cheats_Expansion=Kody
+    Infinite_Area_Expansion=Nieskończony obszar budowy
+    Builder_Bundle=Zestaw konstruktora
+    Sandbox_Bundle=Zestaw piaskownicy
+    Full_Bundle=Pełny zestaw
+    Upgrade_To_Full_Bundle=Uaktualnij do pełnego zestawu
+    Most_Popular_Purchase=Najpopularniejsze!
+    No_Connection=[Brak połączenia]
+
+    Mac_Full_Version=Pełna Wersja
+    View_Part_Expansion=Wyświetl rozszerzenie
+
+    Not_All_Parts_Are_Owned_Full_Version=Not all parts are owned
+    Not_All_Parts_Are_Owned_Full_Version=Disabled not owned parts
+    Not_All_Parts_Are_Owned_Full_Version=
+    Not_All_Parts_Are_Owned_Full_Version=View parts expansion?
+
+    More_Parts=Więcej podzespołów...
+    More_Skins=Więcej skórek...
+    Cannot_Use_Cheats_In_Career=Kody mogą być używane tylko w świecie trybu piaskownicy
+    Get_Infinite_Build_Area_Button=Uzyskaj Nieskończony Obszar Budowy
+    Get_Cheats_Expansion_Button=Uzyskaj Rozszerzenie Kodów
+
+    Buy_Product=Kup %product%: %price%
+
+    Timed_Sale_Text=%product_name% -%sale_percent%
+    Timed_Sale_Text=%time_left%
+
+    Time_Upgrade_Text=Ulepsz do %product_name% -%sale_percent%
+    Time_Upgrade_Text=%time_left%
+
+    Purchase_Thanks_Msg=Zakupiono: %product%
+    Purchase_Thanks_Msg=
+    Purchase_Thanks_Msg=Dziękujemy za zakup
+    Purchase_Thanks_Msg=Ruszaj odkrywać gwiazdy!
+
+    Owned=%product% (w posiadaniu)
+    Restore_Open=Przywróć
+
+# Parts Expansion
+    PartsExpansion_Tanks=Szeroki wybór zbiorników paliwa!
+    PartsExpansion_Engines=Silniki o dużym udźwigu!
+    PartsExpansion_Parts=Podzespoły w różnych kształtach i rozmiarach!
+
+    PartsExpansion_Build=Duża przestrzeń, na której zbudujesz
+    PartsExpansion_Build=i uruchomisz swoje projekty!
+
+# Skins Expansion
+    SkinsExpansion_Tanks=Ozdabiaj podzespoły różnorodnymi skórkami!
+    SkinsExpansion_Interstages=Pokoloruj wszystko, od etapów pośrednich
+    SkinsExpansion_Nosecones=po czubki rakiet,
+    SkinsExpansion_Fairings=a nawet owiewki ładunku.
+
+# Planets Expansion
+    PlanetsExpansion_Jupiter=Odkryj Jowisza i jego cztery największe księżyce!
+    PlanetsExpansion_Saturn=Odwiedź Saturna, jego spektakularne pierścienie i różnorodne księżyce!
+    PlanetsExpansion_SaturnMoons=Zanurkuj w metanowych oceanach Tytana i podziwiaj gejzery Enceladusa!
+
+    PlanetsExpansion_Uranus=Odkryj lodowego giganta Urana i jego surowe księżyce.
+    PlanetsExpansion_Uranus=Zbadaj strzeliste klify Mirandy i lodowe równiny Ariela!
+
+    PlanetsExpansion_Neptune=Wypraw się na Neptuna, odległego lodowego giganta i odwiedź schwytany księżyc Tryton!
+
+    PlanetsExpansion_Pluto=Odwiedź Plutona i jego binarny księżyc, Charona.
+    PlanetsExpansion_Pluto=Wyląduj na lodowych krajobrazach i górach tych odległych, zimnych światów!
+
+# Full bundle
+    FullBundle_Description=Zdobądź wszystkie rozszerzenia w obniżonej cenie!
+
+    GoogleSignIn=Zaloguj się
+    GoogleSignOut=Wyloguj się
+    SignInForPurchaseRecovery=Zaloguj się, aby odzyskać zakupy
+    CurrentGoogleAcc=Konto: %email%
+    RecoveredPurchases=Odzyskane zakupy:
+    PurchaseAddId=Dodaj ID
+    PurchaseAlreadyRegistered=To ID zakupu zostało już zarejestrowane.
+    OrderNotFound=Zakup nie został znaleziony, upewnij się, że ID jest poprawne.
+
+    OrderNotProcessed=Ten zakup nie został prawidłowo przetworzony.
+    OrderNotProcessed=Możliwe, że został zwrócony.
+
+    PurchaseNotConsumed=Ten zakup powinien działać normalnie i nie można go odebrać.
+    PurchaseNotConsumed=Spróbuj użyć standardowej opcji przywracania.
+
+    RestoredSuccessfully=Ten zakup powinien działać normalnie i nie można go odebrać.
+    RestoredSuccessfully=Spróbuj użyć standardowej opcji przywracania.
+
+[Sharing]
+    Share_Button=Udostępnij Schemat
+    Upload_Blueprint_PC=Prześlij Schemat
+    Download_Blueprint_PC=Pobierz Schemat
+    Share_Button_PC=Udostępnij
+    Download_Confirm=Pobierz
+    URL_Field_TextBox=URL Schematu
+    Empty_Upload=Nie można przesłać pustego schematu
+    Uploading_Message=Przesyłanie...
+    Upload_Fail=Nie udało się przesłać schematu
+    Copied_URL_To_Clipboard=Skopiowano URL schematu do schowka
+    Sharing_Enter_Prompt=Wybierz świat, do którego chcesz załadować schemat
+    Must_Create_World_Download_BP=Musisz stworzyć świat, aby pobrać schematy.
+    Confirm_Download_Button=Pobierz Schemat
+    Downloading_Message=Pobieranie...
+    Download_Fail=Nie udało się pobrać schematu
+    URL_Invalid=Nieprawidłowy URL schematu
+    Sharing_Connect_Fail=Nie można połączyć się z serwerami udostępniania
+
+[Settings Mobile]
+    Music_Name=Muzyka
+    Sound_Name=Dźwięk
+    Screen_Rotation_Name=Obrót ekranu
+    FPS_Name=FPS
+    Language_Name=Język
+    Menu_Scale=Skala interfejsu
+    Menu_Opacity=Przezroczystość interfejsu
+    Shakes_Name=Drgania kamery
+    Orbit_Line_Count=Liczba linii orbity
+    Anti_Aliasing=Wygładzanie krawędzi
+    Set_Save_Location=Ustaw lokalizację zapisu
+    Change_Save_Location=Zmień lokalizację zapisu
+    Open_Save_Location=Otwórz lokalizację zapisu
+
+    Current_Save_Location=Obecna lokalizacja zapisu:
+    Current_Save_Location=%path%
+
+[Cheats]
+    Infinite_Build_Area_Name=Nieskończony obszar budowy
+    Part_Clipping_Name=Nakładanie części
+    Infinite_Fuel_Name=Nieskończone paliwo
+    No_Atmospheric_Drag_Name=Brak oporu atmosferycznego
+    No_Collision_Damage_Name=Brak obrażeń od kolizji
+    No_Gravity_Name=Brak grawitacji
+    No_Heat_Damage_Name=Brak obrażeń od przegrzania
+    No_Burn_Marks_Name=Brak śladów spalania
+    Refill_Fuel_Tanks=Napełnij zbiorniki
+    Refilled_Tanks=Uzupełniono wszystkie zbiorniki paliwa
+    Unlock_Cheats_Button=Odblokuj kody
+
+    Unlock_Cheats_Warning=Włączenie kodów zamieni twój świat wyzwań w świat piaskownicy.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Ta zmiana jest nieodwracalna.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Czy na pewno chcesz kontynuować?
+
+[Tutorials]
+
+    Tut_Drag_And_Drop=Przeciągnij i upuść części
+    Tut_Drag_And_Drop=aby zbudować rakietę
+
+    Tut_Part_Info=Kliknij, aby wyświetlić
+    Tut_Part_Info=informacje o części
+
+    Tut_Use_Part=Kliknij silnik, aby go włączyć!
+    Tut_Use_Part=(Kliknij części, aby ich użyć)
+
+    Tut_Retry=Zmodyfikować rakietę
+    Tut_Retry=i spróbować ponownie?
+
+    Tut_Ignition=Zapłon!
+
+    Tut_Throttle=Ustaw przepustnicę
+    Tut_Throttle=do 100%
+
+    Tut_Double_Click=Kliknij dwukrotnie, aby zaznaczyć
+    Tut_Double_Click=wszystkie połączone części
+
+    Tut_Symmetry_Mode=Tryb symetrii
+    Tut_Area_Select=Przytrzymaj, przeciągnij, aby zaznaczyć obszar
+
+    Tut_Stages=Stopnie pozwalają aktywować
+    Tut_Stages=wiele części naraz
+
+    Tut_Parachute=Użyj spadochronów, aby bezpiecznie sprowadzić załogę
+    Tut_Parachute=na koniec lotu
+
+    Tut_Capsule=Mała kapsuła z jednym astronautą w środku
+
+    Tut_Separator=Użyj separatorów, aby odłączyć stopnie, gdy
+    Tut_Separator=skończy im się paliwo
+
+    Tut_Fuel_Tanks=Zbiorniki paliwa
+    Tut_Rocket_Engines=Silniki rakietowe
+    Tut_Example_Rockets=Przykładowe rakiety
+    Tut_Infinite_Area=Nieskończony obszar można włączyć w kodach
+
+    Tut_No_Fuel_Source=Silnik nie ma
+    Tut_No_Fuel_Source=źródła paliwa
+
+[Hub]
+    Funds_Text=Fundusze: %funds%
+    Go_To_Space_Center=Centrum Kosmiczne
+    Exit_To_Space_Center=Wróć do Centrum Kosm.
+    Research_And_Development=Badania i Rozwój %complete%/%total%
+    Challenges_Info=Wyzwania: %complete%/%total%
+    Challenges_Button=Wyzwania: %complete%/%total%
+    Challenges_Title=Wyzwania:
+
+    Challenges_Completed=<size=55>Wyzwanie ukończone:</size>
+    Challenges_Completed=%challenge%
+
+    This_Is_Challenging_Game=To wymagająca gra,
+    This_Is_Challenging_Game=która wymaga cierpliwości i wytrwałości
+
+    Rocket_Science_Is_Hard=Inżynieria rakietowa jest trudna
+    Dont_Give_Up=Nie poddawaj się, próbuj dalej i osiągniesz sukces!
+    New_Part_Unlock_Available=Można odblokować nową część
+    Insufficient_Funds=Niewystarczające środki
+
+[Build]
+    Build_New_Rocket=Zbuduj nową rakietę
+    New=Nowy
+    Expand_Last_Rocket=Kontynuuj budowę
+
+    Not_All_Parts_Owned=Not all parts are owned
+    Not_All_Parts_Owned=Disabled not owned parts
+    Not_All_Parts_Owned=
+    Not_All_Parts_Owned=View full version?
+
+    Symmetry_On=Symetria: Wł.
+    Symmetry_Off=Symetria: Wył.
+
+    Interior_View_On=Widok wewn.: Włącz.
+    Interior_View_Off=Widok wewn.: Wyłącz.
+
+    Launch_Button=Start
+    Move_Rocket_Button=Przesuń rakietę
+
+# Clear build area
+    Clear_Warning=Wyczyścić?
+    Clear_Confirm=Wyczyść
+    Auto_Detach_Capsule=Automatyczne odłączenie Kapsuły
+
+# Launch warnings
+    Warnings_Title=OSTRZEŻENIE:
+    Missing_Capsule=Twoja rakieta nie ma kapsuły
+    Missing_Parachute=Twoja rakieta nie ma spadochronu
+    Missing_Heat_Shield=Twoja Rakieta nie ma osłony termicznej
+    Missing_Fuel_Popup=Brak źródła paliwa
+
+    Too_Heavy=Twoja rakieta jest zbyt ciężka, by wystartować
+    Too_Heavy=
+    Too_Heavy=
+    Too_Heavy=Zmniejsz masę lub zastosuj mocniejszy silnik
+
+    Launch_Anyway_Button=Startuj mimo to
+
+    Launch_Horizontally_Ask=Wystartować poziomo?
+    Launch_Horizontally_Confirm=Start Poziomy
+    Launch_Vertically_Confirm=Start Pionowy
+
+# Example rockets
+    Example_Rockets_OpenMenu=Przykładowe rakiety
+    Basic_Rocket=Podstawowa rakieta
+    Stages=Stopnie
+    Ideal_Stages=Idealne stopnie
+    Lander=Lądownik
+
+[Map]
+    Toggle_Map_Button=Mapa
+    Escape=Ucieczka
+    Encounter=Spotkanie
+    Rendezvous=Rendez-vous
+    Transfer=Okno startowe
+
+[Game]
+    Throttle_On=Wł.
+    Throttle_Off=Wył.
+    Ignition=ZAPŁON
+    RCS=RCS
+    Rocket_Has_No_RCS=Twoja rakieta nie ma pędników RCS
+
+# Game supports screen rotation, we split into 2 lines in vertical mode
+    Height_Terrain_Vertical=Wysokość (terenu):
+    Height_Terrain_Vertical=
+    Height_Terrain_Vertical=%height%
+
+    Height_Vertical=Wysokość:
+    Height_Vertical=
+    Height_Vertical=%height%
+
+    Velocity_Vertical=Prędkość:
+    Velocity_Vertical=
+    Velocity_Vertical=%speed%
+
+    Velocity_Relative_Vertical=Prędkość (Względna):
+    Velocity_Relative_Vertical=
+    Velocity_Relative_Vertical=%speed%
+
+    Distance_Relative_Vertical=Odległość (Względna):
+    Distance_Relative_Vertical=
+    Distance_Relative_Vertical=%distance%
+
+    Angle_Vertical=Kąt:
+    Angle_Vertical=
+    Angle_Vertical=%angle% / %targetAngle%
+
+    Height_Terrain_Horizontal=Wysokość (terenu): %height%
+    Height_Horizontal=Wysokość: %height%
+    Velocity_Horizontal=Prędkość: %speed%
+    Velocity_Relative_Horizontal=Prędkość (Względna): %speed%
+    Distance_Relative_Horizontal=Odległość (Względna): %distance%
+    Angle_Horizontal=Kąt: %angle% / %targetAngle%
+
+    Relative_Velocity_Arrow=Prędkość względna
+    Relative_Velocity_Arrow=%velocity%
+
+    Side_Velocity_Arrow=Prędkość boczna
+    Side_Velocity_Arrow=%velocity%
+
+    Forward_Velocity_Arrow=Dystans
+    Forward_Velocity_Arrow=%distance%
+    Forward_Velocity_Arrow=
+    Forward_Velocity_Arrow=Prędkość
+    Forward_Velocity_Arrow=%velocity%
+
+[Failure menu]
+    Failure_Cause=PRZYCZYNA AWARII:
+    Failure_Crash_Into_Rocket=Zderzył się z inną rakietą
+    Failure_Crash_Into_The_Ocean=Wpadł do oceanu
+    Failure_Burn_Up=Spłonął podczas ponownego wejścia
+
+[Dynamic_Planet_Specific]
+    Failure_Crash_Into_Terrain=Rozbito się o powierzchnię %planet{0}%
+    LandAndReturn_Title=Lądowanie %planet{0}%
+    LandAndReturn=Wyląduj na powierzchni %planet{0}%, a następnie bezpiecznie wróć
+    Survived_Reentry=Ponownie wszedł w %planet{3}% atmosferę, maksymalna temperatura %temperature%
+
+    Reached_Low_Orbit=Osiągnięto niską orbitę %planet{0}%
+    Reached_High_Orbit=Osiągnięto wysoką orbitę %planet{0}%
+    Descend_Low_Orbit=Zejście na niską orbitę %planet{0}%
+    Capture_Low_Orbit=Przechwycono na niską orbitę %planet{0}%
+    Capture_High_Orbit=Przechwycono na wysoką orbitę %planet{0}%
+
+    Entered_Lower_Atmosphere=Wszedł w %planet{3}% dolną atmosferę
+    Entered_Upper_Atmosphere=Weszła w górną atmosferę %planet{3}%
+    Left_Lower_Atmosphere=Dotarła do górnej atmosfery %planet{3}%
+    Left_Upper_Atmosphere=Uciekła z atmosfery %planet{3}%
+
+    Landed=Wylądowała na powierzchni %planet{1}%
+
+    Landed_At_Landmark=Wylądowała na powierzchni %planet{1}%
+    Landed_At_Landmark=<size=55>Miejsce: %landmark%</size>
+
+    Landed_At_Landmark__Short=Wylądowała na powierzchni %planet{1}%
+    Landed_At_Landmark__Short=- %landmark% -
+
+    Crashed_Into_Terrain=Rozbiła się o powierzchnię %planet{1}%
+
+    Entered_SOI=Weszła w sferę wpływu %planet{1}%
+    Escaped_SOI=Uciekła ze sfery wpływu %planet{1}%
+
+    Docked_Suborbital=Zadokowała na orbicie suborbitalnej %planet{1}%
+    Docked_Orbit_Low=Zadokowano na niskiej orbicie %planet{0}%
+    Docked_Orbit_Transfer=Zadokowano na orbicie transferowej %planet{1}%
+    Docked_Orbit_High=Zadokowano na wysokiej orbicie %planet{0}%
+    Docked_Escape=Zadokowano na trajektorii ucieczki z %planet{1}%
+    Docked_Surface=Zadokowano na powierzchni %planet{1}%
+
+    Recover_Home=Bezpiecznie powrócono do %planet{1}%
+
+[End mission menu]
+    Recover_Rocket=Odzyskaj
+    Destroy_Rocket=Zniszcz
+    Debris_Recover=Odzyskaj szczątki
+    Debris_Destroy=Zniszcz szczątki
+    Debris_Recover_Title=Odzyskać szczątki?
+    Debris_Destroy_Title=Zniszczyć szczątki?
+    View_Mission_Log=Wyświetl Dziennik Lotu
+
+# Restart menu
+    Restart_Mission_To_Launch_Warning=OSTRZEŻENIE:
+    Restart_Mission_To_Launch_Warning=Spowoduje to utratę wszystkich postępów od ostatniego startu
+
+    Restart_Mission_To_Build_Warning=OSTRZEŻENIE:
+    Restart_Mission_To_Build_Warning=Spowoduje to utratę wszystkich postępów od ostatniego startu
+
+    Restart_Mission_To_Launch=Wróć do Startu
+    Restart_Mission_To_Build=Wróć do Budowania
+    Revert_30_Secs=Cofnij o 30 sek.
+    Revert_3_Min=Cofnij o 3 min.
+
+# End mission menu
+    End_Challenges_Title=Wyzwania:
+    End_Logs_Title=Dziennik Misji:
+    Continue_To_Log=Kontynuuj
+    Back_To_Challenges=Wstecz
+
+# Clear space junk/debris
+    Clear_Debris_Warning=Usunąć szczątki?
+    Clear_Debris_Warning=
+    Clear_Debris_Warning=Spowoduje to usunięcie wszystkich niekontrolowanych rakiet
+
+    Clear_Debris_Confirm=Usuń szczątki
+
+# Select menu
+    Navigate_To=Nawiguj do
+    End_Navigation=Zakończ nawigację
+    Focus=Skup
+    Unfocus=Usuń skupienie
+    Track=Śledź
+    Stop_Tracking=Zakończ śledzenie
+    Switch_To=Przełącz na
+
+[Rocket]
+    Default_Rocket_Name=Rakieta
+    No_Control_Msg=Brak kontroli
+
+[Timewarp]
+    Msg_Timewarp_Speed=Przyśpieszenie czasu %speed%x
+
+    Cannot_Timewarp_Below_Basic=Nie można Przyspieszenie czasu poniżej %height%
+    Cannot_Timewarp_Below=Nie można przyśpieszać czasu poniżej %height%
+    Cannot_Timewarp_While_Moving_On_Surface=Nie można przyśpieszać czasu podczas ruchu blisko powierzchni
+    Cannot_Timewarp_While_Moving_Water=Nie można Przyspieszenie czasu szybciej niż %speed%x podczas ruchu w wodzie
+    Cannot_Timewarp_While_Accelerating=Nie można przyśpieszać czasu podczas przyśpieszania pojazdem
+    Cannot_Use_Part_While_Timewarping=Podczas przyśpieszania czasu nie można użyć %part{1}%
+    Cannot_Turn_While_Timewarping=Podczas przyśpieszania czasu nie można obracać pojazdem
+
+    Timewarp_To_Button=Przyspiesz czas tutaj
+
+[Units]
+    Thrust_To_Weight_Ratio=Ciąg / Waga: %value%
+    Mass=Masa: %value%t
+    Density=Gęstość: %value%
+    Thrust=Siła ciągu: %value%t
+    Burn_Time=Czas pracy silnika: %value%s
+    Efficiency=Sprawność: %value% Isp
+    Mass_Unit=t
+    Meter_Unit=m
+    Km_Unit=km
+    Meter_Per_Second_Unit=m/s
+
+[Timestamps]
+    Second_Short=%value%s
+    Minute_Short=%value%m
+    Hour_Short=%value%h
+    Day_Short=%value%d
+
+[Resource Types]
+    Solid_Fuel{0}=Paliwo stałe
+    Solid_Fuel{1}=paliwo stałe
+    Liquid_Fuel{0}=Paliwo płynne
+    Liquid_Fuel{1}=paliwo płynne
+
+[Resource Uses]
+    Resource_Bars_Title=%resource_name{0}%:
+    Info_Resource_Amount=%resource{0}%: %amount%
+    Msg_No_Resource_Source=Brak źródła: %resource{1}%
+    Msg_No_Resource_Left=Brak zasobu: %resource{1}%
+
+[Part Categories]
+    Basic_Parts=Podstawy
+    Six_Wide_Parts=Szerokość: 6
+    Eight_Wide_Parts=Szerokość: 8
+    Ten_Wide_Parts=Szerokość: 10
+    Twelve_Wide_Parts=Szerokość: 12
+    Engine_Parts=Silniki
+    Aerodynamics_Parts=Aerodynamika
+    Fairings_Parts=Owiewki
+    Structural_Parts=Struktura
+    Other_Parts=Inne
+    Redstone_Atlas=Redstone Atlas
+    Boosters=Dopalacze
+
+[Part Names]
+    Capsule_Name{0}=Kapsuła
+    Capsule_Name{1}=kapsuła
+    Probe_Name{0}=Sonda
+    Probe_Name{1}=sonda
+    Parachute_Name{0}=Spadochron
+    Parachute_Name{1}=spadochron
+
+    Kolibri_Engine_Name{0}=Silnik Koliber
+    Kolibri_Engine_Name{1}=silnik Koliber
+    Hawk_Engine_Name{0}=Silnik Jastrząb
+    Hawk_Engine_Name{1}=silnik Jastrząb
+    Valiant_Engine_Name{0}=Silnik Waleczny
+    Valiant_Engine_Name{1}=silnik Waleczny
+    Titan_Engine_Name{0}=Silnik Tytan
+    Titan_Engine_Name{1}=silnik Tytan
+    Frontier_Engine_Name{0}=Silnik Pogranicze
+    Frontier_Engine_Name{1}=silnik Pogranicze
+    Peregrine_Engine_Name=Silnik Peregrine
+    Ion_Engine_Name{0}=Silnik jonowy
+    Ion_Engine_Name{1}=silnik jonowy
+    RCS_Thruster_Name{0}=Silnik manewrowy (RCS)
+    RCS_Thruster_Name{1}=silnik manewrowy (RCS)
+
+    Solid_Rocket_Booster=Stały Dopalacz rakietowy
+
+    Fuel_Tank_Name{0}=Zbiornik paliwa
+    Fuel_Tank_Name{1}=zbiornik paliwa
+    Separator_Name{0}=Separator
+    Separator_Name{1}=separator
+    Side_Separator_Name{0}=Separator boczny
+    Side_Separator_Name{1}=separator boczny
+    Structural_Part_Name{0}=Element strukturalny
+    Structural_Part_Name{1}=element strukturalny
+    Landing_Leg_Name{0}=Noga do lądowania
+    Landing_Leg_Name{1}=noga do lądowania
+    Aerodynamic_Nose_Cone_Name{0}=Aerodynamiczny stożek kadłuba
+    Aerodynamic_Nose_Cone_Name{1}=aerodynamiczny stożek kadłuba
+    Aerodynamic_Fuselage_Name{0}=Aerodynamiczny kadłub
+    Aerodynamic_Fuselage_Name{1}=aerodynamiczny kadłub
+    Fairing_Name{0}=Owiewka
+    Fairing_Name{1}=owiewka
+    Rover_Wheel_Name{0}=Koło łazika
+    Rover_Wheel_Name{1}=koło łazika
+    Docking_Port_Name{0}=Port dokowania
+    Docking_Port_Name{1}=port dokowania
+    Solar_Panel_Name{0}=Panel słoneczny
+    Solar_Panel_Name{1}=panel słoneczny
+    Battery_Name{0}=Akumulator
+    Battery_Name{1}=akumulator
+    RTG_Name{0}=RTG
+    RTG_Name{1}=rtg
+    Heat_Shield_Name=Osłona termiczna
+    Fuel_Pipe_Name=Rura paliwowa
+    A_7_Engine_Name=Silnik A-7
+    Side_Cover_Name=Osłona boczna
+    Cover_name=Osłona
+    Fuselage_Name=Kadłub
+    LR_89_5_Engine_Name=Silnik LR-89-5
+    LR_105_5_Engine_Name=Silnik LR-105-5
+    Adapter_Name=Adapter
+    Engine_Base_Name=Baza Silnika
+    Retro_Pack_Name=Pakiet Retro
+    LES_Name=System ratunkowy
+
+[Part Descriptions]
+    Capsule_Description=Mała jednoosobowa kapsuła.
+    Probe_Description=Bezzałogowa sonda używana do misji w jedną stronę.
+    Parachute_Description=Spadochron używany do lądowania.
+    Fuel_Tank_Description=Zbiornik paliwa zawierający ciekłe paliwo i ciekły tlen.
+    Separator_Description=Separator pionowy służący do odłączania pustych stopni.
+    Side_Separator_Description=Separator poziomy służący do odłączania bocznych silników pomocniczych.
+    Landing_Leg_Description=Wysuwana i chowana podpora służąca do lądowania na powierzchni księżyców i planet.
+    Structural_Part_Description=Lekki, lecz wytrzymały element strukturalny pojazdu.
+    Hawk_Engine_Description=Silnik o dużej sile ciągu i niższej sprawności, zwykle używany w pierwszym stopniu rakiety.
+    Titan_Engine_Description=Silnik o dużej sile ciągu i niższej sprawności, zwykle używany w pierwszym stopniu rakiety.
+    Valiant_Engine_Description=Wysoka sprawność, mała siła ciągu. Używany w przestrzeni kosmicznej, gdzie duży ciąg nie jest najważniejszy.
+    Frontier_Engine_Description=Wysoka sprawność, mała siła ciągu. Używany w przestrzeni kosmicznej, gdzie duży ciąg nie jest najważniejszy.
+    Kolibri_Engine_Description=Niewielki silnik używany w lądownikach.
+    Ion_Engine_Description=Silnik o małym ciągu i niewiarygodnie wysokiej sprawności.
+    RCS_Thruster_Description=Zestaw małych silników kierunkowych używanych do dokowania.
+
+    Booster_Description=Ma wysoki Ciąg, niską wydajność
+    Booster_Description=Nie można wyłączyć ani regulować przepustnicy po zapłonie
+
+    Aerodynamic_Nose_Cone_Description=Aerodynamiczny stożek nosowy. Poprawia aerodynamikę bocznych silników pomocniczych.
+    Aerodynamic_Fuselage_Description=Aerodynamiczny kadłub służący do osłaniania silników.
+    Fairing_Description=Aerodynamiczna owiewka służąca do zabezpieczenia użytecznego ładunku.
+    Battery_Description=Akumulator do magazynowania energii elektrycznej.
+    Solar_Panel_Description=Panel słoneczny, który po rozłożeniu wytwarza energię.
+    RTG_Description=Radioizotopowy generator termoelektryczny.
+    Rover_Wheel_Description=Koło do łazika służące do jazdy po powierzchniach planet.
+    Docking_Port_Description=Port dokowania, który może służyć do połączenia dwóch pojazdów.
+    Heat_Shield_Description=Osłona odporna na ciepło, używana do przetrwania ponownego wejścia w Atmosfera
+    Fuel_Pipe_Description=Rura używana do transferu paliwa
+
+[Modules]
+    Torque_Module_Torque=Moment obrotowy: %value%kN
+    Separation_Force=Siła separacji: %value%kN
+    Magnet_Force=Siła magnetyczna: %value%kN
+
+    Max_Heat_Tolerance=Tolerancja ciepła: %temperature%
+
+    State_On{0}=Wł.
+    State_Off{0}=Wył.
+
+    Engine_Module_State=Silnik %state{0}%
+    Engine_On_Label=Silnik włączony
+    Gimbal_On_Label=Gimbal włączony
+
+    Booster_On=Dopalacz: Włączony
+    Booster_Off=Dopalacz: Wyłączony
+    Cannot_Ignite_Covered_Booster=Nie można zapalić zakrytego dopalacza
+    Booster_Cannot_Be_Off=Dopalaczy na paliwo stałe nie można wyłączyć po zapłonie
+
+    Msg_RCS_Module_State=RCS %state{0}%
+
+    Wheel_Module_State=Koło łazika %state{0}%
+    Wheel_On_Label=Koło włączone
+
+    Panel_Expanded=Rozłożony
+    Landing_Leg_Expanded=Rozłożony
+
+    Detach_Edges_Label=Odłącz krawędzie
+    Adapt_To_Tanks_Label=Dostosuj do Zbiornik paliwa
+
+    Info_Parachute_Max_Height=Maksymalna wysokość rozłożenia: %height%
+    Msg_Cannot_Deploy_Parachute_In_Vacuum=Nie można rozłożyć spadochronu w próżni
+    Msg_Cannot_Deploy_Parachute_Above=Nie można rozłożyć spadochronu powyżej %height%
+    Msg_Cannot_Fully_Deploy_Above=Nie można w pełni rozłożyć spadochronu powyżej %height%
+    Msg_Cannot_Deploy_Parachute_While_Faster=Nie można rozłożyć spadochronu, gdy prędkość jest większa niż %velocity%
+    Msg_Cannot_Deploy_Parachute_While_Not_Moving=Nie można rozłożyć spadochronu, gdy pojazd jest w stanie spoczynku
+    Msg_Cannot_Deploy_Parachute_Under_Water=Nie można rozłożyć Spadochron pod wodą
+    Msg_Parachute_Half_Deployed=Spadochron rozłożony częściowo
+    Msg_Parachute_Fully_Deployed=Spadochron rozłożony całkowicie
+    Msg_Parachute_Cut=Spadochron urwany
+
+[Part Pick Categories]
+# Part Categories in Pick Part Menu
+    Part_Pick_Category_Aero=Aerodynamika
+    Part_Pick_Category_Parachutes=Spadochrony
+    Part_Pick_Category_Engines=Silniki
+    Part_Pick_Category_Structural=Konstrukcyjne
+    Part_Pick_Category_Utility=Użytkowe
+    Part_Pick_Category_Control=Sterowanie
+    Part_Pick_Category_Landing=Lądowanie
+    Part_Pick_Category_Electricity=Elektryczne
+
+    Part_Pick_Category_Fuel=Zbiorniki
+    Part_Pick_Category_Fuel=Paliwa
+
+    Part_Pick_Category_Fairings=Owiewki
+    Part_Pick_Category_Wheels=Koła
+    Part_Pick_Category_Docking=Dokowanie
+
+    Part_Pick_Category_Heat_Protection=Osłony
+    Part_Pick_Category_Heat_Protection=Termiczne
+
+    Part_Pick_Category_Staging=Stopniowanie
+    Part_Pick_Category_Mounts=Mocowania
+
+[Planets]
+    Sun{1}=Słońca
+    Sun{0}=Słońca
+    Sun{2}=Słońce
+    Mercury{1}=Merkurego
+    Mercury{0}=Merkurego
+    Mercury{2}=Merkury
+    Venus{0}=Wenus
+    Venus{1}=Wenus
+    Earth{0}=Ziemi
+    Earth{1}=Ziemi
+    Earth{2}=Ziemia
+    Moon{1}=Księżyca
+    Moon{0}=Księżyca
+    Moon{2}=Księżyc
+    Near_Earth_Asteroid{0}=Schwytanej Asteroidy
+    Near_Earth_Asteroid{1}=Schwytanej Asteroidy
+    Near_Earth_Asteroid{2}=Schwytana Asteroida
+    Mars{1}=Marsa
+    Mars{0}=Marsa
+    Mars{2}=Mars
+    Phobos{1}=Fobosa
+    Phobos{0}=Fobosa
+    Phobos{2}=Fobos
+    Deimos{1}=Deimosa
+    Deimos{0}=Deimosa
+    Deimos{2}=Deimos
+    Ceres{0}=Ceres
+    Jupiter{1}=Jowisza
+    Jupiter{0}=Jowisza
+    Jupiter{2}=Jowisz
+    Europa{1}=Europy
+    Europa{0}=Europy
+    Europa{2}=Europa
+    Ganymede{1}=Ganimedesa
+    Ganymede{0}=Ganimedesa
+    Ganymede{2}=Ganimedes
+    Io{0}=Io
+    Io{1}=Io
+    Io{2}=Io
+    Callisto{0}=Kallisto
+    Callisto{1}=Kallisto
+    Callisto{2}=Kallisto
+    Thebe{0}=Thebe
+    Saturn{0}=Saturn
+    Pan{0}=Pan
+    Enceladus{0}=Enceladus
+    Iapetus{0}=Japet
+    Titan{0}=Tytan
+    Rhea{0}=Rea
+    Tethys{0}=Tetyda
+    Dione{0}=Dione
+    Mimas{0}=Mimas
+    Uranus{0}=Uran
+    Miranda{0}=Miranda
+    Ariel{0}=Ariel
+    Titania{0}=Tytania
+    Umbriel{0}=Umbriel
+    Oberon{0}=Oberon
+    Puck{0}=Puck
+    Neptune{0}=Neptun
+    Proteus{0}=Proteusz
+    Triton{0}=Tryton
+    Naiad{0}=Naiad
+    Pluto{0}=Pluton
+    Charon{0}=Charon
+    Nix{0}=Nix
+
+[Landmarks]
+    Sea_of_Tranquility=Morze Spokoju
+    Sea_of_Serenity=Morze Jasności
+    Ocean_of_Storms=Ocean Burz
+    Copernicus_Crater=Krater Kopernika
+    Tycho_Crater=Krater Tycho
+
+    Olympus_Mons=Olympus Mons
+    Valles_Marineris=Valles Marineris
+    Gale_Crater=Krater Gale
+    Hellas_Planitia=Hellas Planitia
+    Arcadia_Planitia=Arcadia Planitia
+    Utopia_Planitia=Utopia Planitia
+    Jezero_Crater=Krater Jezero
+
+    Stickney_Crater=Krater Stickney
+
+    Voltaire_Crater=Krater Wolter
+    Swift_Crater=Krater Swift
+
+    Atalanta_Planitia=Równina Atalanta
+    Lavinia_Planitia=Równina Lawinia
+
+    Caloris_Planitia=Równina Caloris
+    Borealis_Planitia=Równina Borealis
+    Maxwell_Montes=Góry Maxwella
+
+    Laica_Crater=Krater Laica
+    Kachina_Chasmata=Kachina Chasmata
+
+    Urvara_Crater=Krater Urvara
+    Kerwan_Crater=Krater Kerwan
+
+    Bosphorus_Regio=Bosphorus Regio
+    Colchis_Regio=Colchis Regio
+    Chalybes_Regio=Chalybes Regio
+
+    Conamara_Chaos=Conamara Chaos
+
+    Galileo_Regio=Galileo Regio
+
+    Equatorial_Ridge=Grzbiet Równikowy
+
+    Verona_Rupes=Verona Rupes
+    Arden_Corona=Arden Corona
+    Elsinore_Corona=Elsinore Corona
+
+    Mommur_Chasma=Mommur Chasma
+
+    Wunda_Crater=Krater Wunda
+    Vuver_Crater=Krater Vuver
+    Skynd_Crater=Krater Skynd
+
+    Telemachus=Telemach
+    Ithaca_Chasma=Ithaca Chasma
+
+    Bogle_Crater=Krater Bogle
+    Lob_Crater=Krater Lob
+    Butz_Crater=Krater Butz
+
+    Palatine_Chasmata=Wąwozy Palatyńskie
+    Evander_Crater=Krater Evandera
+
+    Tirawa_Crater=Krater Tirawa
+
+    Tiger_Stripes=Tygrysie Paski
+
+    Senkyo_Ocean=Ocean Senkyo
+    Fensal_Ocean=Ocean Fensal
+    Shangri_La_Ocean=Ocean Shangri La
+
+    Bona_Chasma=Bona Chasma
+
+    Pharos_Crater=Krater Pharos
+
+    Guttae=Guttae
+
+    Herschel_Crater=Krater Herschela
+
+    Sputnik_Planitia=Sputnik Planitia
+
+    Serenity_Chasma=Serenity Chasma
+    Mordor_Macula=Mordor Macula
+
+    Metztli_Crater=Krater Metztli
+
+    Zethus_Crater=Krater Zethus
+
+[Challenges]
+    Liftoff_Title=Start
+    Liftoff=Start i bezpieczne lądowanie
+
+    Reach10km_Title=Osiągnij 10 km
+    Reach10km=Osiągnij 10 km i bezpiecznie wyląduj
+
+    ReachSpace_Title=Osiągnij kosmos
+    ReachSpace=Osiągnij %height%, następnie przetrwaj ponowne wejście i bezpiecznie wyląduj
+
+    Land100kmDownrange_Title=Wyląduj 100 km dalej
+    Land100kmDownrange=Wyląduj co najmniej 100 km od wyrzutni
+
+    ReachLowEarthOrbit_Title=Niska Orbita Ziemi
+    ReachLowEarthOrbit=Osiągnij niską orbitę Ziemi, następnie bezpiecznie wyląduj
+
+    ReachHighEarthOrbit_Title=Wysoka Orbita Ziemi
+    ReachHighEarthOrbit=Osiągnij wysoką orbitę Ziemi, następnie bezpiecznie wyląduj
+
+    MoonOrbit_Title=Orbita Księżyca
+    MoonOrbit=Wejdź na niską orbitę Księżyca, następnie bezpiecznie wróć
+
+    MoonTour_Title=Podróż po Księżycu
+    MoonTour=Wyląduj w 3 różnych punktach orientacyjnych, następnie bezpiecznie wróć
+
+    AsteroidImpact_Title=Uderzenie w Asteroidę
+    AsteroidImpact=Rozbij się o powierzchnię Przechwyconej Asteroidy z prędkością ponad 200 m/s
+
+    MarsGrandTour_Title=Marsjańska Podróż
+    MarsGrandTour=Wyląduj na Marsie, Fobosie i Deimosie w jednym locie, a następnie bezpiecznie wróć
+
+    VenusLanding_Title=Lądowanie na Wenus
+    VenusLanding=Zejdź przez gęstą atmosferę i wyląduj na powierzchni Wenus
+
+    VenusReturn_Title=Powrót z Wenus
+    VenusReturn=Wyląduj na powierzchni Wenus, następnie wznieś się przez gęstą atmosferę i bezpiecznie wróć
+
+    MercuryLanding_Title=Lądowanie na Merkurym
+    MercuryLanding=Wyląduj na powierzchni Merkurego
+
+    MercuryReturn_Title=Powrót z Merkurego
+    MercuryReturn=Wyląduj na powierzchni Merkurego, a następnie bezpiecznie wróć
+
+[Achievements]
+    Reached_Karman_Line=Przekroczono linię Kármána, opuszczając atmosferę i docierając w przestrzeń kosmiczną
+    Reached_Height=Osiągnięto %height% wysokości
+
+[Mod Loader]
+    Mods_Button=Mody
+    Mods_Still_Loading=Ładowanie modów jeszcze nie zakończone. Proszę czekać.
+    ModType_Label=Typ modu: %type%
+    Version_Label=Wersja: %version%
+    CodeMod_Name=Mod kodowy
+    PartAssetPack_Name=Pakiet zasobów części
+    TexturePack_Name=Pakiet zasobów tekstur
+    SolarSystemPack_Name=Pakiet Układu Słonecznego
+    CodeModNotAllowedOnMobile=NIEWSPIERANE: Ze względu na ograniczenia wykonawcze kodu niestandardowego na urządzeniach mobilnych, mody z niestandardowym kodem nie są obsługiwane
+    Author_Label=Autor: %name%
+    Changes_Warning=Czy chcesz ponownie uruchomić grę teraz, aby zmiany modów weszły w życie?
+    Relaunch=Uruchom ponownie
+
+    Set_ModsFolder_Question=Wybranie folderu z modami przeniesie również dane zapisu gry do tego folderu.
+    Set_ModsFolder_Question=Twoje dane zostaną automatycznie skopiowane do folderu.
+
+    Lost_Access_Mods=Utracono dostęp do folderu zapisu.
+    Lost_Access_Mods=Aby uzyskać dostęp do zapisów, użyj ponownie tego samego folderu.
+    Lost_Access_Mods=Stary folder znajdował się pod adresem: %path%
+
+    Set_ModsFolder_Continue=Kontynuuj
+
+    Set_ModsFolder_Confirm_Copy=Czy chcesz skopiować wszystkie swoje zapisy z:
+    Set_ModsFolder_Confirm_Copy=%oldPath%
+    Set_ModsFolder_Confirm_Copy=Do:
+    Set_ModsFolder_Confirm_Copy=%newPath%
+    Set_ModsFolder_Confirm_Copy=Spowoduje to nadpisanie danych zapisu w nowej lokalizacji i może być destrukcyjne!
+
+[Notifications]
+    Notify_For_New_Releases=Chcesz otrzymać powiadomienie, gdy wyjdzie nowa aktualizacja?
+    Notify_Me=Powiadom mnie!

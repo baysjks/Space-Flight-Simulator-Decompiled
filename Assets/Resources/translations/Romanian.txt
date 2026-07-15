@@ -1,0 +1,1074 @@
+[None]
+    None=None
+    Font=normal
+
+[General]
+    Cancel=Anulare
+    Close=Închide
+
+    On=Pornit
+    Off=Oprit
+
+    Open_Settings_Button=Setări
+    Open_Cheats_Button=Coduri
+    Help=Ajutor
+
+    Build_Rocket=Construiește rachetă
+    Resume_Game=Reia jocul
+    Return_To_Main_Menu=Meniu principal
+    Exit_To_Main_Menu=Ieși la meniu
+
+[Main Menu]
+    Play=Joacă
+
+    Video_Tutorials_OpenButton=Tutoriale video
+    Video_Orbit=Tutorial Orbită
+    Video_Moon=Tutorial Lună
+    Video_Dock=Tutorial Andocare
+
+    Development_Preview=Previzualizare în dezvoltare
+    Development_Preview_Explanation=Previzualizarea în dezvoltare prezintă actualizările viitoare la care lucrăm
+
+    Mod_Loader_OpenButton=Manager moduri
+    Download_Mods=Descarcă moduri
+    Open_Mods_Folder=Deschide folder moduri
+
+    Community_OpenButton=Comunitate
+    Community_Youtube=Youtube
+    Community_Discord=Discord
+    Community_Reddit=Reddit
+    Community_Forums=Forumuri
+
+    Credits_OpenButton=Credite
+
+    Credits_Text=<Size=70> Štefo Mai Morojna </size>
+    Credits_Text=Designer - Programator - Artist
+    Credits_Text=
+    Credits_Text=<Size=70> Jordi van der Molen </size>
+    Credits_Text=Programator
+    Credits_Text=
+    Credits_Text=<Size=70> Chris Christo </size>
+    Credits_Text=Programator
+    Credits_Text=
+    Credits_Text=<Size=70> Josh </size>
+    Credits_Text=Programator
+    Credits_Text=
+    Credits_Text=<Size=70> Aidan Ginise </size>
+    Credits_Text=Programator
+    Credits_Text=
+    Credits_Text=<Size=70> Andrey Onischenko </size>
+    Credits_Text=Programator
+    Credits_Text=
+    Credits_Text=<Size=70> Aris Semertzidis </size>
+    Credits_Text=Programator
+    Credits_Text=
+    Credits_Text=<Size=70> Davi Vasc </size>
+    Credits_Text=Compozitor
+    Credits_Text=
+    Credits_Text=<Size=70> Ashton Mills </size>
+    Credits_Text=Compozitor
+
+    First_Time_Playing_Question=Joci pentru prima dată
+    First_Time_Playing_Question=Spaceflight Simulator?
+
+    First_Time_Playing_Yes=Prima dată
+    First_Time_Playing_No=Am mai jucat
+
+    Update_Available=O actualizare nouă este disponibilă!
+    Update_Available=
+    Update_Available=Versiunea curentă: %old%
+    Update_Available=Versiunea cea mai recentă: %new%
+
+    Update_Confirm=Actualizează
+
+    Rate_Title=Doriți să evaluați sau să scrieți o recenzie pentru joc?
+    Rate_Title=
+    Rate_Title=Ne pasă foarte mult de calitatea jocului; feedback-ul dvs. ne ajută să-l îmbunătățim
+    Rate_Title=
+    Rate_Title=Chiar și după mii de recenzii, continuăm să citim multe dintre ele!
+
+    Rate_Confirm=Evaluează
+
+    Exit_Button=Ieșire
+    Close_Game=Închideți jocul?
+    Follow_Development=Urmăriți dezvoltarea
+
+[Worlds Menu]
+    Create_New_World_Button=Creează lume nouă
+    World_Delete=Ștergeți lumea?
+
+# Create menu
+    Create_World_Title=Nume lume
+    Default_World_Name=Lumea mea
+    Select_Solar_System=Selectați sistemul solar al lumii
+
+    Select_Solar_System__NotFound=Sistemul solar nu a fost găsit:
+    Select_Solar_System__NotFound=%system%
+    Select_Solar_System__NotFound=
+    Select_Solar_System__NotFound=Selectați un alt sistem solar
+
+    Default_Solar_System=Sistem solar (implicit)
+    Custom_Solar_System=%name% (personalizat)
+
+# World info
+    World_Mode_Name=Mod: %value%
+    Mode_Sandbox=mod liber
+    Mode_Challenge=Provocare
+    Mode_Career=Carieră
+
+    Allow_Cheats_Name=Permite coduri: %value%
+    Allow_Cheats_Label=Permite coduri
+
+    Allow_Quicksaves_Name=Permite salvări rapide: %value%
+    Allow_Quicksaves_Label=Permite salvări rapide
+
+    World_Difficulty_Name=Dificultate: %value%
+    Difficulty_Easy=Ușor
+    Difficulty_Normal=Normal
+    Difficulty_Hard=Dificil
+    Difficulty_Medium=Mediu
+    Difficulty_Extreme=Extrem
+    Difficulty_Realistic=Realist
+
+    World_SolarSystem_Name=Sistem solar: %value%
+
+    Last_Played=Ultima jucare: acum %value%
+    Just_Played=Ultima jucare: acum un moment
+    Time_Played=Timp de joc: %value%
+
+[World Create Menu]
+    World_Create_Title=Creează lume
+    World_Name_Label=Nume lume:
+    Solar_System_Label=Sistem solar:
+    Mode_Label=Mod:
+    Difficulty_Label=Dificultate:
+
+[Teleport Menu]
+    Teleport_Cheat=Teleportare
+    Teleport_Action=Teleportare
+    Planet_Select=Corp ceresc:
+    Surface_Teleport_Type=Suprafață
+    Orbit_Teleport_Type=Orbită
+    Teleport_Longitude=Longitudine:
+    Teleport_Height=Înălțime (%unit%):
+    Teleport_Orbit_Prograde=Prograd
+    Teleport_Orbit_Retrograde=Retrograd
+
+[Saving]
+# Blueprint stuff
+    Blueprints_Menu_Title=Șabloane
+    Unnamed_Blueprint=Șablon fără nume
+    Save_Blueprint=Salvează șablon
+    Load_Blueprint=Încarcă șablon
+    Cannot_Save_Empty_Build=Nu se poate salva un șablon gol
+
+# Quicksave stuff
+    Quicksaves_Menu_Title=Salvări rapide
+    Unnamed_Quicksave=Salvare rapidă fără nume
+    Create_Quicksave=Creează salvare rapidă
+    Load_Quicksave=Încarcă salvare rapidă
+
+# Save and load menus
+    Save=Salvează
+    Load=Încarcă
+    Import=Importă
+    Delete=Șterge
+    Rename=Redenumește
+    Create=Creează
+    Delete_File_With_Type=Șterge %filename% %filetype%
+
+# In progress
+    Saving_In_Progress=Se salvează...
+    Loading_In_Progress=Se încarcă...
+    Importing_In_Progress=Se importă...
+
+# filetype (injected)
+    Blueprint=Șablon
+    Quicksave=Salvare rapidă
+
+# Ask overwrite menu
+    File_Already_Exists=%filetype% cu acest nume există deja
+    Overwrite_File=Suprascrie %filetype%
+    New_File=Nou %filetype%
+
+# Load failure
+    Load_Failed=Nu s-a putut încărca %filetype% din %filepath%
+
+[Purchasing]
+    Open_Shop_Menu=Extensii
+    Open_Shop_Menu_2=Deschide magazin
+    Expansions_List_Title=Extensii și pachete
+    Bundles_List_Title=Pachete
+    Parts_Expansion=Extensie de piese
+    Expand_View_Button=Extinde vizualizarea
+    Redstone_Atlas_Pack=Pachet Redstone Atlas
+    Skins_Expansion=Extensie de aspecte
+    Gas_Giants_Expansion=Extensie Giganți gazoși
+    Ice_Giants_Expansion=Extensie Giganți de gheață
+    Cheats_Expansion=Extensie cu coduri
+    Infinite_Area_Expansion=Arie de construire infinită
+    Builder_Bundle=Pachet Constructor
+    Sandbox_Bundle=Pachet Mod Liber
+    Full_Bundle=Pachet complet
+    Upgrade_To_Full_Bundle=Actualizează la pachetul complet
+    Most_Popular_Purchase=Cel mai popular!
+    No_Connection=[Fără conexiune]
+
+    Mac_Full_Version=Versiune completă
+    View_Part_Expansion=Vezi extensia
+
+    Not_All_Parts_Are_Owned_Full_Version=Nu toate piesele sunt deținute
+    Not_All_Parts_Are_Owned_Full_Version=Piesele neținute sunt dezactivate
+    Not_All_Parts_Are_Owned_Full_Version=
+    Not_All_Parts_Are_Owned_Full_Version=Vrei să vezi extensia de piese?
+
+    More_Parts=Vezi extensia de piese
+    More_Skins=Vezi extensia de aspecte
+    Cannot_Use_Cheats_In_Career=Codurile pot fi folosite doar într-o lume în modul liber
+    Get_Infinite_Build_Area_Button=Obține zonă infinită
+    Get_Cheats_Expansion_Button=Obține extensia codurilor
+
+    Buy_Product=Cumpără %product% %price%
+
+    Timed_Sale_Text=%product_name% -%sale_percent%
+    Timed_Sale_Text=%time_left%
+
+    Time_Upgrade_Text=Fă upgrade la %product_name% -%sale_percent%
+    Time_Upgrade_Text=%time_left%
+
+    Purchase_Thanks_Msg=Achiziționat: %product%
+    Purchase_Thanks_Msg=
+    Purchase_Thanks_Msg=Mulțumim pentru sprijin!
+    Purchase_Thanks_Msg=Acum du-te și explorează stelele!
+
+    Owned=%product% (Deținut)
+    Restore_Open=Restaurează achizițiile
+
+# Parts Expansion
+    PartsExpansion_Tanks=O mare varietate de rezervoare de combustibil!
+    PartsExpansion_Engines=Motoare pentru sarcini grele!
+    PartsExpansion_Parts=Piese de toate formele și dimensiunile!
+
+    PartsExpansion_Build=Spațiu mare de construire pentru a-ți aduce
+    PartsExpansion_Build=creațiile la viață!
+
+# Skins Expansion
+    SkinsExpansion_Tanks=Vopsește piesele într-o gamă variată de aspecte!
+    SkinsExpansion_Interstages=Colorează totul, inclusiv interstadiile
+    SkinsExpansion_Nosecones=și conurile aerodinamice
+    SkinsExpansion_Fairings=Și chiar carenajele
+
+# Planets Expansion
+    PlanetsExpansion_Jupiter=Explorează Jupiter și cele patru luni ale sale!
+    PlanetsExpansion_Saturn=Vizitează Saturn, inelele sale spectaculoase și lunile sale diverse!
+    PlanetsExpansion_SaturnMoons=Aterizează în oceanele de metan ale lui Titan și asistă la gheizerele lui Enceladus!
+
+    PlanetsExpansion_Uranus=Descoperă gigantul de gheață Uranus și lunile sale accidentate.
+    PlanetsExpansion_Uranus=Explorează stâncile impunătoare ale Mirandei și câmpiile înghețate ale Ariel!
+
+    PlanetsExpansion_Neptune=Avântă-te spre Neptun, gigantul de gheață îndepărtat, și vizitează satelitul capturat Triton!
+
+    PlanetsExpansion_Pluto=Vizitează Pluto și a sa lună binară, Charon.
+    PlanetsExpansion_Pluto=Aterizează pe peisajele înghețate și pe munții acestor lumi reci și îndepărtate!
+
+# Full bundle
+    FullBundle_Description=Obține toate expansiunile la un preț redus!
+
+    GoogleSignIn=Conectare
+    GoogleSignOut=Deconectare
+    SignInForPurchaseRecovery=Recuperare achiziții
+    CurrentGoogleAcc=Cont: %email%
+    RecoveredPurchases=Achiziții recuperate:
+    PurchaseAddId=Adaugă ID
+    PurchaseAlreadyRegistered=Acest ID de achiziție a fost deja înregistrat.
+    OrderNotFound=Achiziția nu a fost găsită, asigurați-vă că ID-ul este corect.
+
+    OrderNotProcessed=Această achiziție nu a fost procesată corect.
+    OrderNotProcessed=Ar fi putut fi rambursată.
+
+    PurchaseNotConsumed=Această achiziție ar trebui să funcționeze normal și nu poate fi revendicată.
+    PurchaseNotConsumed=Încercați să utilizați opțiunea obișnuită de restaurare.
+
+    RestoredSuccessfully=Această achiziție ar trebui să funcționeze normal și nu poate fi revendicată.
+    RestoredSuccessfully=Încercați să utilizați opțiunea obișnuită de restaurare.
+
+[Sharing]
+    Share_Button=Partajează șablon
+    Upload_Blueprint_PC=Încarcă șablon
+    Download_Blueprint_PC=Descarcă șablon
+    Share_Button_PC=Partajează
+    Download_Confirm=Descarcă
+    URL_Field_TextBox=URL șablon
+    Empty_Upload=Nu se poate încărca un șablon gol
+    Uploading_Message=Se încarcă...
+    Upload_Fail=Încărcarea șablonului a eșuat
+    Copied_URL_To_Clipboard=URL-ul șablonului a fost copiat în clipboard
+    Sharing_Enter_Prompt=Selectează în ce lume vrei să fie încărcat șablonul
+    Must_Create_World_Download_BP=Trebuie să creezi o lume pentru a descărca șabloane
+    Confirm_Download_Button=Descarcă șablon
+    Downloading_Message=Se descarcă...
+    Download_Fail=Descărcarea șablonului a eșuat
+    URL_Invalid=URL-ul șablonului este invalid
+    Sharing_Connect_Fail=Nu s-a putut conecta la serverele de partajare
+
+[Settings Mobile]
+    Music_Name=Muzică
+    Sound_Name=Sunet
+    Screen_Rotation_Name=Rotire ecran
+    FPS_Name=FPS
+    Language_Name=Limbă
+    Menu_Scale=Scală interfață
+    Menu_Opacity=Opacitate interfață
+    Shakes_Name=Tremurul camerei
+    Orbit_Line_Count=Număr linii orbitale
+    Anti_Aliasing=Anti-aliasing
+    Set_Save_Location=Setează locația de salvare
+    Change_Save_Location=Schimbă locația salvării
+    Open_Save_Location=Deschide locația salvării
+
+    Current_Save_Location=Locația curentă de salvare:
+    Current_Save_Location=%path%
+
+[Cheats]
+    Infinite_Build_Area_Name=Zonă de construire infinită
+    Part_Clipping_Name=Suprapunere piese
+    Infinite_Fuel_Name=Combustibil infinit
+    No_Atmospheric_Drag_Name=Fără rezistență atmosferică
+    No_Collision_Damage_Name=Fără daune la coliziuni
+    No_Gravity_Name=Fără gravitație
+    No_Heat_Damage_Name=Fără daune termice
+    No_Burn_Marks_Name=Fără urme de arsură
+    Refill_Fuel_Tanks=Reumple rezervoarele de combustibil
+    Refilled_Tanks=Toate rezervoarele de combustibil au fost reumplute
+    Unlock_Cheats_Button=Deblochează codurile
+
+    Unlock_Cheats_Warning=Activarea codurilor va transforma lumea ta din modul Provocare într-o lume în modul liber.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Această schimbare este ireversibilă.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Ești sigur că vrei să continui?
+
+[Tutorials]
+
+    Tut_Drag_And_Drop=Trage și plasează piese
+    Tut_Drag_And_Drop=pentru a-ți construi racheta
+
+    Tut_Part_Info=Dă clic pentru a vedea
+    Tut_Part_Info=informațiile piesei
+
+    Tut_Use_Part=Dă clic pe motor pentru a-l porni!
+    Tut_Use_Part=(Dă clic pe piese pentru a le folosi)
+
+    Tut_Retry=Modifică racheta
+    Tut_Retry=și reîncearcă lansarea?
+
+    Tut_Ignition=Aprindere!
+
+    Tut_Throttle=Setează maneta
+    Tut_Throttle=la 100%
+
+    Tut_Double_Click=Dă dublu clic pentru a selecta
+    Tut_Double_Click=toate piesele conectate
+
+    Tut_Symmetry_Mode=Mod simetrie
+    Tut_Area_Select=Ține apăsat, apoi trage pentru a selecta o zonă
+
+    Tut_Stages=Treptele îți permit să activezi
+    Tut_Stages=mai multe piese odată
+
+    Tut_Parachute=Folosește parașutele pentru a ateriza
+    Tut_Parachute=echipajul în siguranță
+    Tut_Parachute=la sfârșitul zborului
+
+    Tut_Capsule=Capsulă mică cu
+    Tut_Capsule=un astronaut în interior
+
+    Tut_Separator=Folosește separatoarele pentru a detașa
+    Tut_Separator=treptele când
+    Tut_Separator=rămân fără combustibil
+
+    Tut_Fuel_Tanks=Rezervoare de combustibil
+    Tut_Rocket_Engines=Motoare de rachetă
+    Tut_Example_Rockets=Exemple de rachete
+    Tut_Infinite_Area=Zona infinită poate fi activată prin coduri
+
+    Tut_No_Fuel_Source=Motorul nu are
+    Tut_No_Fuel_Source=sursă de combustibil
+
+[Hub]
+    Funds_Text=Fonduri: %funds%
+    Go_To_Space_Center=Centrul spațial
+    Exit_To_Space_Center=Ieșire către centrul spațial
+    Research_And_Development=Cercetare și Dezvoltare %complete%/%total%
+    Challenges_Info=Provocări: %complete%/%total%
+    Challenges_Button=Provocări: %complete%/%total%
+    Challenges_Title=Provocări:
+
+    Challenges_Completed=<size=55>Provocare finalizată:</size>
+    Challenges_Completed=%challenge%
+
+    This_Is_Challenging_Game=Acesta este un joc provocator care
+    This_Is_Challenging_Game=necesită răbdare și perseverență
+
+    Rocket_Science_Is_Hard=Știința rachetelor e dificilă
+    Dont_Give_Up=Nu renunța, continuă să încerci și vei reuși!
+    New_Part_Unlock_Available=O piesă nouă poate fi deblocată
+    Insufficient_Funds=Fonduri insuficiente
+
+[Build]
+    Build_New_Rocket=Construiește rachetă
+    New=Nou
+    Expand_Last_Rocket=Continuă construcția
+
+    Not_All_Parts_Owned=Nu deții toate piesele
+    Not_All_Parts_Owned=Piesele neținute sunt dezactivate
+    Not_All_Parts_Owned=
+    Not_All_Parts_Owned=Vezi versiunea completă?
+
+    Symmetry_On=Simetrie: Activată
+    Symmetry_Off=Simetrie: Dezactivată
+
+    Interior_View_On=Vizualizare interioară: Activată
+    Interior_View_Off=Vizualizare interioară: Dezactivată
+
+    Launch_Button=Lansare
+    Move_Rocket_Button=Mută racheta
+
+# Clear build area
+    Clear_Warning=Ștergi zona de construcție?
+    Clear_Confirm=Șterge
+    Auto_Detach_Capsule=Detasare automată
+
+# Launch warnings
+    Warnings_Title=ATENȚIE:
+    Missing_Capsule=Racheta ta nu are capsulă sau sondă, fiind astfel incontrolabilă
+    Missing_Parachute=Racheta ta nu are parașută
+    Missing_Heat_Shield=Racheta ta nu are scut termic
+    Missing_Fuel_Popup=Nicio sursă de combustibil
+
+    Too_Heavy=Racheta ta este prea grea pentru a fi lansată
+    Too_Heavy=%mass%
+    Too_Heavy=%thrust%
+
+    Launch_Anyway_Button=Lansează oricum
+
+    Launch_Horizontally_Ask=Lansezi orizontal?
+    Launch_Horizontally_Confirm=Lansează orizontal
+    Launch_Vertically_Confirm=Lansează vertical
+
+# Example rockets
+    Example_Rockets_OpenMenu=Exemple de rachete
+    Basic_Rocket=Rachetă de bază
+    Stages=Rachetă cu două trepte
+    Ideal_Stages=Rachetă cu trei trepte
+    Lander=Modul de aterizare lunar
+
+[Map]
+    Toggle_Map_Button=Hartă
+    Escape=Evadare
+    Encounter=Întâlnire
+    Rendezvous=Întâlnire orbitală
+    Transfer=Fereastră de transfer
+
+[Game]
+    Throttle_On=Pornit
+    Throttle_Off=Oprit
+    Ignition=APRINDERE
+    RCS=RCS
+    Rocket_Has_No_RCS=Racheta ta nu are propulsoare RCS
+
+# Game supports screen rotation, we split into 2 lines in vertical mode
+    Height_Terrain_Vertical=Înălțime (teren):
+    Height_Terrain_Vertical=
+    Height_Terrain_Vertical=%height%
+
+    Height_Vertical=Înălțime:
+    Height_Vertical=
+    Height_Vertical=%height%
+
+    Velocity_Vertical=Viteză:
+    Velocity_Vertical=
+    Velocity_Vertical=%speed%
+
+    Velocity_Relative_Vertical=Viteză (relativă):
+    Velocity_Relative_Vertical=
+    Velocity_Relative_Vertical=%speed%
+
+    Distance_Relative_Vertical=Distanță (relativă):
+    Distance_Relative_Vertical=
+    Distance_Relative_Vertical=%distance%
+
+    Angle_Vertical=Unghi:
+    Angle_Vertical=
+    Angle_Vertical=%angle% / %targetAngle%
+
+    Height_Terrain_Horizontal=Înălțime (teren): %height%
+    Height_Horizontal=Înălțime: %height%
+    Velocity_Horizontal=Viteză: %speed%
+    Velocity_Relative_Horizontal=Viteză (relativă): %speed%
+    Distance_Relative_Horizontal=Distanță (relativă): %distance%
+    Angle_Horizontal=Unghi: %angle% / %targetAngle%
+
+    Relative_Velocity_Arrow=Viteză relativă
+    Relative_Velocity_Arrow=%velocity%
+
+    Side_Velocity_Arrow=Viteză laterală
+    Side_Velocity_Arrow=%velocity%
+
+    Forward_Velocity_Arrow=Distanță
+    Forward_Velocity_Arrow=%distance%
+    Forward_Velocity_Arrow=
+    Forward_Velocity_Arrow=Viteză
+    Forward_Velocity_Arrow=%velocity%
+
+[Failure menu]
+    Failure_Cause=CAUZA EȘECULUI:
+    Failure_Crash_Into_Rocket=S-a ciocnit de o altă rachetă
+    Failure_Crash_Into_The_Ocean=S-a prăbușit în ocean
+    Failure_Burn_Up=S-a ars la reintrare
+
+[Dynamic_Planet_Specific]
+    Failure_Crash_Into_Terrain=S-a prăbușit pe suprafața %planet{1}%
+    LandAndReturn_Title=Aterizare pe %planet{0}%
+    LandAndReturn=Aterizează pe %planet{0}%, apoi întoarce-te în siguranță
+    Survived_Reentry=A reintrat în atmosfera %planet{3}%, temperatura maximă %temperature%
+
+    Reached_Low_Orbit=A ajuns pe orbită joasă în jurul %planet{0}%
+    Reached_High_Orbit=A ajuns pe orbită înaltă în jurul %planet{0}%
+    Descend_Low_Orbit=A coborât pe orbită joasă în jurul %planet{0}%
+    Capture_Low_Orbit=Capturat pe orbită joasă în jurul %planet{0}%
+    Capture_High_Orbit=Capturat pe orbită înaltă în jurul %planet{0}%
+
+    Entered_Lower_Atmosphere=A intrat în atmosfera inferioară %planet{3}%
+    Entered_Upper_Atmosphere=A intrat în atmosfera superioară %planet{3}%
+    Left_Lower_Atmosphere=A ajuns în atmosfera superioară %planet{3}%
+    Left_Upper_Atmosphere=A părăsit atmosfera %planet{3}%
+
+    Landed=A aterizat pe suprafața %planet{1}%
+
+    Landed_At_Landmark=A aterizat pe suprafața %planet{1}%
+    Landed_At_Landmark=<size=55>Locație: %landmark%</size>
+
+    Landed_At_Landmark__Short=A aterizat pe suprafața %planet{1}%
+    Landed_At_Landmark__Short=- %landmark% -
+
+    Crashed_Into_Terrain=S-a prăbușit pe suprafața %planet{1}%
+
+    Entered_SOI=A intrat în sfera de influență %planet{1}%
+    Escaped_SOI=A ieșit din sfera de influență %planet{1}%
+
+    Docked_Suborbital=A andocat pe o traiectorie suborbitală %planet{1}%
+    Docked_Orbit_Low=Andocat pe orbită joasă: %planet{0}%
+    Docked_Orbit_Transfer=Andocat pe o orbită de transfer a %planet{1}%
+    Docked_Orbit_High=Andocat pe orbită înaltă: %planet{0}%
+    Docked_Escape=Andocat pe o traiectorie de scăpare a %planet{1}%
+    Docked_Surface=Andocat pe suprafața %planet{1}%
+
+    Recover_Home=S-a întors în siguranță la %planet{1}%
+
+[End mission menu]
+    Recover_Rocket=Recuperează
+    Destroy_Rocket=Distruge
+    Debris_Recover=Recuperează resturi
+    Debris_Destroy=Distruge resturi
+    Debris_Recover_Title=Recuperezi resturile?
+    Debris_Destroy_Title=Distrugi resturile?
+    View_Mission_Log=Vezi jurnalul de zbor
+
+# Restart menu
+    Restart_Mission_To_Launch_Warning=ATENȚIE:
+    Restart_Mission_To_Launch_Warning=Aceasta va anula tot progresul de la ultima lansare
+
+    Restart_Mission_To_Build_Warning=ATENȚIE:
+    Restart_Mission_To_Build_Warning=Aceasta va anula tot progresul de la ultima lansare
+
+    Restart_Mission_To_Launch=Revenire la lansare
+    Restart_Mission_To_Build=Revenire la construcție
+    Revert_30_Secs=Revenire 30 s
+    Revert_3_Min=Revenire 3 min
+
+# End mission menu
+    End_Challenges_Title=Provocări:
+    End_Logs_Title=Jurnalul misiunii:
+    Continue_To_Log=Continuă
+    Back_To_Challenges=Înapoi
+
+# Clear space junk/debris
+    Clear_Debris_Warning=Șterge resturile?
+    Clear_Debris_Warning=
+    Clear_Debris_Warning=Aceasta va elimina toate rachetele necontrolabile
+
+    Clear_Debris_Confirm=Curăță resturile
+
+# Select menu
+    Navigate_To=Navighează la
+    End_Navigation=Încheie navigarea
+    Focus=Focalizează
+    Unfocus=Oprește focalizarea
+    Track=Urmărește
+    Stop_Tracking=Oprește urmărirea
+    Switch_To=Comută la
+
+[Rocket]
+    Default_Rocket_Name=Rachetă
+    No_Control_Msg=Fără control
+
+[Timewarp]
+    Msg_Timewarp_Speed=Salt temporal %speed%x
+
+    Cannot_Timewarp_Below_Basic=Nu poți face Salt temporal sub %height%
+    Cannot_Timewarp_Below=Nu poți face Salt temporal mai rapid decât %speed%x în timp ce te afli sub %height%
+    Cannot_Timewarp_While_Moving_On_Surface=Nu poți face Salt temporal mai rapid decât %speed%x în timp ce te deplasezi pe suprafață
+    Cannot_Timewarp_While_Moving_Water=Nu poți face Salt temporal mai rapid decât %speed%x în timp ce te deplasezi în apă
+    Cannot_Timewarp_While_Accelerating=Nu poți face Salt temporal mai rapid decât %speed%x în timp ce accelerezi
+    Cannot_Use_Part_While_Timewarping=Nu poți folosi %part% în timp ce faci Salt temporal
+    Cannot_Turn_While_Timewarping=Nu poți vira în timp ce faci Salt temporal
+
+    Timewarp_To_Button=Salt temporal aici
+
+[Units]
+    Thrust_To_Weight_Ratio=Forță de propulsie / Greutate: %value%
+    Mass=Masă: %value%t
+    Density=Densitate: %value%
+    Thrust=Forță de propulsie: %value%t
+    Burn_Time=Timp de ardere: %value%s
+    Efficiency=Eficiență: %value% Isp
+    Mass_Unit=t
+    Meter_Unit=m
+    Km_Unit=km
+    Meter_Per_Second_Unit=m/s
+
+[Timestamps]
+    Second_Short=%value%s
+    Minute_Short=%value%m
+    Hour_Short=%value%h
+    Day_Short=%value%d
+
+[Resource Types]
+    Solid_Fuel=Combustibil solid
+    Liquid_Fuel=Combustibil lichid
+
+[Resource Uses]
+    Resource_Bars_Title=%resource_name%:
+    Info_Resource_Amount=%resource%: %amount%
+    Msg_No_Resource_Source=Nicio sursă de %resource%
+    Msg_No_Resource_Left=Fără %resource%
+
+[Part Categories]
+    Basic_Parts=Piese de bază
+    Six_Wide_Parts=Lățime 6
+    Eight_Wide_Parts=Lățime 8
+    Ten_Wide_Parts=Lățime 10
+    Twelve_Wide_Parts=Lățime 12
+    Engine_Parts=Motoare
+    Aerodynamics_Parts=Aerodinamică
+    Fairings_Parts=Carenaje
+    Structural_Parts=Structurale
+    Other_Parts=Altele
+    Redstone_Atlas=Atlas Redstone
+    Boosters=Propulsoare
+
+[Part Names]
+    Capsule_Name=Capsule
+    Probe_Name=Sonde
+    Parachute_Name=Parașută
+
+    Kolibri_Engine_Name=Motor Kolibri
+    Hawk_Engine_Name=Motor Hawk
+    Valiant_Engine_Name=Motor Valiant
+    Titan_Engine_Name=Motor Titan
+    Frontier_Engine_Name=Motor Frontier
+    Peregrine_Engine_Name=Motor Peregrine
+    Ion_Engine_Name=Motor ionic
+    RCS_Thruster_Name=Propulsor RCS
+
+    Solid_Rocket_Booster=Propulsor cu combustibil solid
+
+    Fuel_Tank_Name=Rezervor de combustibil
+    Separator_Name=Separator de treaptă
+    Side_Separator_Name=Separator lateral
+    Structural_Part_Name=Piesă structurală
+    Landing_Leg_Name=Picior de aterizare
+    Aerodynamic_Nose_Cone_Name=Con aerodinamic
+    Aerodynamic_Fuselage_Name=Fuzelaj aerodinamic
+    Fairing_Name=Carenaj
+    Rover_Wheel_Name=Roată rover
+    Docking_Port_Name=Port de andocare
+    Solar_Panel_Name=Panou solar
+    Battery_Name=Baterie
+    RTG_Name=RTG
+    Heat_Shield_Name=Scut termic
+    Fuel_Pipe_Name=Conductă de combustibil
+    A_7_Engine_Name=Motor A-7
+    Side_Cover_Name=Capac lateral
+    Cover_name=Capac
+    Fuselage_Name=Fuzelaj
+    LR_89_5_Engine_Name=Motor LR-89-5
+    LR_105_5_Engine_Name=Motor LR-105-5
+    Adapter_Name=Adaptor
+    Engine_Base_Name=Bază motor
+    Retro_Pack_Name=Pachet retro
+    LES_Name=Sistem de evacuare la lansare
+
+[Part Descriptions]
+    Capsule_Description=O capsulă mică, care transportă un singur astronaut
+    Probe_Description=O sondă nepilotată, folosită pentru misiuni unidirecționale
+    Parachute_Description=O parașută folosită pentru aterizare
+    Fuel_Tank_Description=Un rezervor de combustibil care conține combustibil lichid și oxigen lichid
+    Separator_Description=Separator vertical, folosit pentru a detașa treptele goale
+    Side_Separator_Description=Separator orizontal, folosit pentru a detașa propulsoarele laterale
+    Landing_Leg_Description=Un picior de aterizare extensibil și retractabil, folosit pentru aterizare pe suprafața lunilor și planetelor
+    Structural_Part_Description=O piesă structurală ușoară și rezistentă
+    Hawk_Engine_Description=Un motor cu tracțiune mare și eficiență mai mică, folosit de obicei în prima treaptă a unei rachete
+    Titan_Engine_Description=Un motor cu tracțiune mare și eficiență mai mică, folosit de obicei în prima treaptă a unei rachete
+    Valiant_Engine_Description=Eficiență ridicată, tracțiune redusă. Folosit în spațiu când tracțiunea mare nu este o prioritate
+    Frontier_Engine_Description=Eficiență ridicată, tracțiune redusă. Folosit în spațiu când tracțiunea mare nu este o prioritate
+    Kolibri_Engine_Description=Un motor foarte mic folosit pentru module de aterizare
+    Ion_Engine_Description=Un motor cu tracțiune redusă și eficiență extrem de mare
+    RCS_Thruster_Description=Un set de mici propulsoare direcționale, folosit pentru andocare
+
+    Booster_Description=Are tracțiune mare, eficiență scăzută
+    Booster_Description=Nu poate fi oprit sau redus după ce este aprins
+
+    Aerodynamic_Nose_Cone_Description=Un con aerodinamic, folosit pentru a îmbunătăți aerodinamica propulsoarelor laterale
+    Aerodynamic_Fuselage_Description=Un fuselaj aerodinamic, folosit pentru a acoperi motoarele
+    Fairing_Description=Un carenaj aerodinamic, folosit pentru a încapsula încărcăturile utile
+    Battery_Description=O baterie folosită pentru a stoca energie electrică
+    Solar_Panel_Description=Un panou solar care generează energie când este extins
+    RTG_Description=Generator termoelectric cu radioizotopi (RTG)
+    Rover_Wheel_Description=Roată pentru rover folosită pentru deplasarea pe suprafața planetelor
+    Docking_Port_Description=Un port de andocare care poate fi folosit pentru a conecta două vehicule
+    Heat_Shield_Description=Un scut termic folosit pentru a supraviețui reintrării atmosferice
+    Fuel_Pipe_Description=Un conduct folosit pentru a transfera combustibil
+
+[Modules]
+    Torque_Module_Torque=Cuplu: %value%kN
+    Separation_Force=Forță de separare: %value%kN
+    Magnet_Force=Forță magnetică: %value%kN
+
+    Max_Heat_Tolerance=Toleranță la căldură: %temperature%
+
+    State_On{0}=Pornit
+    State_Off{0}=Oprit
+
+    Engine_Module_State=Motor %state%
+    Engine_On_Label=Motor pornit
+    Gimbal_On_Label=Gimbal pornit
+
+    Booster_On=Propulsor: pornit
+    Booster_Off=Propulsor: oprit
+    Cannot_Ignite_Covered_Booster=Nu se poate porni un propulsor acoperit
+    Booster_Cannot_Be_Off=Propulsoarele cu combustibil solid nu pot fi oprite după ce au fost aprinse
+
+    Msg_RCS_Module_State=RCS %state%
+
+    Wheel_Module_State=Roată rover %state%
+    Wheel_On_Label=Roată pornită
+
+    Panel_Expanded=Extins
+    Landing_Leg_Expanded=Desfășurat
+
+    Detach_Edges_Label=Detașează marginile
+    Adapt_To_Tanks_Label=Adaptează la rezervoare
+
+    Info_Parachute_Max_Height=Altitudine maximă de deschidere: %height%
+    Msg_Cannot_Deploy_Parachute_In_Vacuum=Nu se poate deschide parașuta în vid
+    Msg_Cannot_Deploy_Parachute_Above=Nu se poate deschide parașuta deasupra %height%
+    Msg_Cannot_Fully_Deploy_Above=Nu se poate desfășura complet parașuta deasupra %height%
+    Msg_Cannot_Deploy_Parachute_While_Faster=Nu se poate deschide parașuta la viteze mai mari decât %velocity%
+    Msg_Cannot_Deploy_Parachute_While_Not_Moving=Nu se poate deschide parașuta când nu te miști
+    Msg_Cannot_Deploy_Parachute_Under_Water=Nu se poate deschide parașuta sub apă
+    Msg_Parachute_Half_Deployed=Parașuta parțial desfășurată
+    Msg_Parachute_Fully_Deployed=Parașuta complet desfășurată
+    Msg_Parachute_Cut=Parașuta tăiată
+
+[Part Pick Categories]
+# Part Categories in Pick Part Menu
+    Part_Pick_Category_Aero=Aero
+    Part_Pick_Category_Parachutes=Parașute
+    Part_Pick_Category_Engines=Motoare
+    Part_Pick_Category_Structural=Structural
+    Part_Pick_Category_Utility=Utilitare
+    Part_Pick_Category_Control=Control
+    Part_Pick_Category_Landing=Aterizare
+    Part_Pick_Category_Electricity=Electricitate
+
+    Part_Pick_Category_Fuel=Rezervoare de
+    Part_Pick_Category_Fuel=combustibil
+
+    Part_Pick_Category_Fairings=Carenaje
+    Part_Pick_Category_Wheels=Roți
+    Part_Pick_Category_Docking=Andocare
+
+    Part_Pick_Category_Heat_Protection=Scuturi
+    Part_Pick_Category_Heat_Protection=termice
+
+    Part_Pick_Category_Staging=Trepte
+    Part_Pick_Category_Mounts=Suporturi
+
+[Planets]
+    Sun{0}=Soare
+    Sun{1}=Soarelui
+    Sun{2}=Soarele
+    Mercury{0}=Mercur
+    Mercury{1}=planetei Mercur
+    Mercury{2}=planeta Mercur
+    Venus{0}=Venus
+    Venus{1}=planetei Venus
+    Venus{2}=planeta Venus
+    Earth{0}=Pământ
+    Earth{1}=planetei Pământ
+    Earth{2}=planeta Pământ
+    Moon{0}=Lună
+    Moon{1}=Lunii
+    Moon{2}=Luna
+    Near_Earth_Asteroid{0}=Asteroid capturat
+    Near_Earth_Asteroid{1}=asteroidului capturat
+    Near_Earth_Asteroid{2}=asteroidul capturat
+    Mars{0}=Marte
+    Mars{1}=planetei Marte
+    Mars{2}=planeta Marte
+    Phobos{0}=Phobos
+    Phobos{1}=satelitului Phobos
+    Phobos{2}=satelitul Phobos
+    Deimos{0}=Deimos
+    Deimos{1}=satelitului Deimos
+    Deimos{2}=satelitul Deimos
+    Ceres{0}=Ceres
+    Ceres{1}=planetei Ceres
+    Ceres{2}=planeta Ceres
+    Jupiter{0}=Jupiter
+    Jupiter{1}=planetei Jupiter
+    Jupiter{2}=planeta Jupiter
+    Europa{0}=Europa
+    Europa{1}=satelitului Europa
+    Europa{2}=satelitul Europa
+    Ganymede{0}=Ganymede
+    Ganymede{1}=satelitului Ganymede
+    Ganymede{2}=satelitul Ganymede
+    Io{0}=Io
+    Io{1}=satelitului Io
+    Io{2}=satelitul Io
+    Callisto{0}=Callisto
+    Callisto{1}=satelitului Callisto
+    Callisto{2}=satelitul Callisto
+    Thebe{0}=Thebe
+    Saturn{0}=Saturn
+    Saturn{1}=planetei Saturn
+    Saturn{2}=planeta Saturn
+    Pan{0}=Pan
+    Pan{1}=satelitului Pan
+    Pan{2}=satelitul Pan
+    Enceladus{0}=Enceladus
+    Enceladus{1}=satelitului Enceladus
+    Enceladus{2}=satelitul Enceladus
+    Iapetus{0}=Iapetus
+    Iapetus{1}=satelitului Iapetus
+    Iapetus{2}=satelitul Iapetus
+    Titan{0}=Titan
+    Titan{1}=satelitului Titan
+    Titan{2}=satelitul Titan
+    Rhea{0}=Rhea
+    Tethys{0}=Tethys
+    Dione{0}=Dione
+    Mimas{0}=Mimas
+    Uranus{0}=Uranus
+    Uranus{1}=planetei Uranus
+    Uranus{2}=planeta Uranus
+    Miranda{0}=Miranda
+    Miranda{1}=satelitului Miranda
+    Miranda{2}=satelitul Miranda
+    Ariel{0}=Ariel
+    Ariel{1}=satelitului Ariel
+    Ariel{2}=satelitul Ariel
+    Titania{0}=Titania
+    Titania{1}=satelitului Titania
+    Titania{2}=satelitul Titania
+    Umbriel{0}=Umbriel
+    Oberon{0}=Oberon
+    Puck{0}=Puck
+    Neptune{0}=Neptun
+    Neptune{1}=planetei Neptun
+    Neptune{2}=planeta Neptun
+    Proteus{0}=Proteus
+    Proteus{1}=satelitului Proteus
+    Proteus{2}=satelitul Proteus
+    Triton{0}=Triton
+    Triton{1}=satelitului Triton
+    Triton{2}=satelitul Triton
+    Naiad{0}=Naiad
+    Pluto{0}=Pluto
+    Pluto{1}=planetei Pluto
+    Pluto{2}=planeta Pluto
+    Charon{0}=Charon
+    Charon{1}=satelitului Charon
+    Charon{2}=satelitul Charon
+    Nix{0}=Nix
+
+[Landmarks]
+    Sea_of_Tranquility=Marea Tranquilității
+    Sea_of_Serenity=Marea Serenității
+    Ocean_of_Storms=Oceanul Furtunilor
+    Copernicus_Crater=Craterul Copernic
+    Tycho_Crater=Craterul Tycho
+
+    Olympus_Mons=Olympus Mons
+    Valles_Marineris=Valles Marineris
+    Gale_Crater=Craterul Gale
+    Hellas_Planitia=Hellas Planitia
+    Arcadia_Planitia=Arcadia Planitia
+    Utopia_Planitia=Utopia Planitia
+    Jezero_Crater=Craterul Jezero
+
+    Stickney_Crater=Craterul Stickney
+
+    Voltaire_Crater=Craterul Voltaire
+    Swift_Crater=Craterul Swift
+
+    Atalanta_Planitia=Atalanta Planitia
+    Lavinia_Planitia=Lavinia Planitia
+
+    Caloris_Planitia=Caloris Planitia
+    Borealis_Planitia=Borealis Planitia
+    Maxwell_Montes=Maxwell Montes
+
+    Laica_Crater=Craterul Laica
+    Kachina_Chasmata=Kachina Chasmata
+
+    Urvara_Crater=Urvara Crater
+    Kerwan_Crater=Kerwan Crater
+
+    Bosphorus_Regio=Bosphorus Regio
+    Colchis_Regio=Colchis Regio
+    Chalybes_Regio=Chalybes Regio
+
+    Conamara_Chaos=Conamara Chaos
+
+    Galileo_Regio=Galileo Regio
+
+    Equatorial_Ridge=Equatorial Ridge
+
+    Verona_Rupes=Verona Rupes
+    Arden_Corona=Arden Corona
+    Elsinore_Corona=Elsinore Corona
+
+    Mommur_Chasma=Mommur Chasma
+
+    Wunda_Crater=Craterul Wunda
+    Vuver_Crater=Craterul Vuver
+    Skynd_Crater=Craterul Skynd
+
+    Telemachus=Telemachus
+    Ithaca_Chasma=Ithaca Chasma
+
+    Bogle_Crater=Craterul Bogle
+    Lob_Crater=Craterul Lob
+    Butz_Crater=Craterul Butz
+
+    Palatine_Chasmata=Canioanele Palatine
+    Evander_Crater=Craterul Evander
+
+    Tirawa_Crater=Craterul Tirawa
+
+    Tiger_Stripes=Tiger Stripes
+
+    Senkyo_Ocean=Senkyo Ocean
+    Fensal_Ocean=Fensal Ocean
+    Shangri_La_Ocean=Shangri La Ocean
+
+    Bona_Chasma=Bona Chasma
+
+    Pharos_Crater=Pharos Crater
+
+    Guttae=Guttae
+
+    Herschel_Crater=Craterul Herschel
+
+    Sputnik_Planitia=Sputnik Planitia
+
+    Serenity_Chasma=Serenity Chasma
+    Mordor_Macula=Mordor Macula
+
+    Metztli_Crater=Crater Metztli
+
+    Zethus_Crater=Crater Zethus
+
+[Challenges]
+    Liftoff_Title=Decolare
+    Liftoff=Decolează și aterizează în siguranță
+
+    Reach10km_Title=Atingi 10 km
+    Reach10km=Atinge 10 km și aterizează în siguranță
+
+    ReachSpace_Title=Ajungi în spațiu
+    ReachSpace=Atinge %height%, apoi supraviețuiește reîntoarcerii în atmosferă și aterizează în siguranță
+
+    Land100kmDownrange_Title=Aterizează la 100 km
+    Land100kmDownrange=Aterizează la cel puțin 100 km de platforma de lansare
+
+    ReachLowEarthOrbit_Title=Orbită joasă a Pământului
+    ReachLowEarthOrbit=Ajunge în orbită joasă a Pământului, apoi aterizează în siguranță
+
+    ReachHighEarthOrbit_Title=Orbită înaltă a Pământului
+    ReachHighEarthOrbit=Ajunge în orbită înaltă a Pământului, apoi aterizează în siguranță
+
+    MoonOrbit_Title=Orbită lunară
+    MoonOrbit=Intră pe orbită joasă în jurul Lunii, apoi revino în siguranță
+
+    MoonTour_Title=Tur lunar
+    MoonTour=Aterizează pe 3 repere diferite, apoi revino în siguranță
+
+    AsteroidImpact_Title=Impact cu asteroidul
+    AsteroidImpact=Prăbușește-te pe suprafața asteroidului capturat la peste 200 m/s
+
+    MarsGrandTour_Title=Tur grandios pe Marte
+    MarsGrandTour=Aterizează pe Marte, Phobos și Deimos într-un singur zbor, apoi revino în siguranță
+
+    VenusLanding_Title=Aterizare pe Venus
+    VenusLanding=Coboară prin atmosfera densă și aterizează pe suprafața planetei Venus
+
+    VenusReturn_Title=Întoarcere de pe Venus
+    VenusReturn=Aterizează pe suprafața planetei Venus, apoi urcă prin atmosfera densă și revino în siguranță
+
+    MercuryLanding_Title=Aterizare pe Mercur
+    MercuryLanding=Aterizează pe suprafața planetei Mercur
+
+    MercuryReturn_Title=Întoarcere de pe Mercur
+    MercuryReturn=Aterizează pe suprafața planetei Mercur, apoi revino în siguranță
+
+[Achievements]
+    Reached_Karman_Line=Ai trecut de linia Kármán, ieșind din atmosferă și ajungând în spațiu
+    Reached_Height=Ai atins altitudinea de %height%
+
+[Mod Loader]
+    Mods_Button=Moduri
+    Mods_Still_Loading=Modurile încă se încarcă. Vă rugăm să așteptați.
+    ModType_Label=Tip mod: %type%
+    Version_Label=Versiune: %version%
+    CodeMod_Name=Mod de cod
+    PartAssetPack_Name=Pachet pentru piese
+    TexturePack_Name=Pachet de texturi
+    SolarSystemPack_Name=Pachet sistem solar
+    CodeModNotAllowedOnMobile=Nu este acceptat: Din cauza restricțiilor privind executarea codului personalizat pe dispozitive mobile, modurile care conțin cod personalizat nu sunt permise
+    Author_Label=Autor: %name%
+    Changes_Warning=Doriți să reporniți jocul acum, astfel încât modificările modurilor să aibă efect?
+    Relaunch=Repornește
+
+    Set_ModsFolder_Question=Selectarea unui folder pentru moduri va muta și fișierele de salvare ale jocului în acel folder.
+    Set_ModsFolder_Question=Datele dvs. vor fi copiate automat în folder.
+
+    Lost_Access_Mods=Accesul la folderul de stocare a fost pierdut.
+    Lost_Access_Mods=Pentru ca salvările să fie din nou accesibile, reutilizați același folder.
+    Lost_Access_Mods=Folderul vechi se afla la: %path%
+
+    Set_ModsFolder_Continue=Continuă
+
+    Set_ModsFolder_Confirm_Copy=Doriți să copiați toate salvările din:
+    Set_ModsFolder_Confirm_Copy=%oldPath%
+    Set_ModsFolder_Confirm_Copy=În:
+    Set_ModsFolder_Confirm_Copy=%newPath%
+    Set_ModsFolder_Confirm_Copy=Aceasta va suprascrie datele de salvare de la noua locație și poate fi distructiv!
+
+[Notifications]
+    Notify_For_New_Releases=Doriți să fiți notificat când apare o actualizare nouă?
+    Notify_Me=Anunță-mă!

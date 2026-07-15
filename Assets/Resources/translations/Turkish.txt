@@ -1,0 +1,1070 @@
+[None]
+    None=None
+    Font=normal
+
+[General]
+    Cancel=İptal
+    Close=Kapat
+
+    On=Açık
+    Off=Kapalı
+
+    Open_Settings_Button=Ayarlar
+    Open_Cheats_Button=Hileler
+    Help=Yardım
+
+    Build_Rocket=Roket Yap
+    Resume_Game=Oyunu Sürdür
+    Return_To_Main_Menu=Ana Menü
+    Exit_To_Main_Menu=Ana Menüye Çık
+
+[Main Menu]
+    Play=Oyna
+
+    Video_Tutorials_OpenButton=Videolu Öğreticiler
+    Video_Orbit=Yörünge Öğreticisi
+    Video_Moon=Ay Öğreticisi
+    Video_Dock=Kenetlenme Öğreticisi
+
+    Development_Preview=Geliştirme Önizlemesi
+    Development_Preview_Explanation=Geliştirme önizlemesi, üzerinde çalıştığımız gelecek güncellemeleri sergiler.
+
+    Mod_Loader_OpenButton=Mod Yükleyici
+    Download_Mods=Modları İndir
+    Open_Mods_Folder=Mod Klasörünü Aç
+
+    Community_OpenButton=Topluluk
+    Community_Youtube=Youtube
+    Community_Discord=Discord
+    Community_Reddit=Reddit
+    Community_Forums=Forumlar
+
+    Credits_OpenButton=Emeği Geçenler
+
+    Credits_Text=<Size=70> Štefo Mai Morojna </size>
+    Credits_Text=Tasarımcı - Programcı - Sanatçı
+    Credits_Text=
+    Credits_Text=<Size=70> Jordi van der Molen </size>
+    Credits_Text=Programcı
+    Credits_Text=
+    Credits_Text=<Size=70> Chris Christo </size>
+    Credits_Text=Programcı
+    Credits_Text=
+    Credits_Text=<Size=70> Josh </size>
+    Credits_Text=Programcı
+    Credits_Text=
+    Credits_Text=<Size=70> Aidan Ginise </size>
+    Credits_Text=Programcı
+    Credits_Text=
+    Credits_Text=<Size=70> Andrey Onischenko </size>
+    Credits_Text=Programcı
+    Credits_Text=
+    Credits_Text=<Size=70> Aris Semertzidis </size>
+    Credits_Text=Programcı
+    Credits_Text=
+    Credits_Text=<Size=70> Davi Vasc </size>
+    Credits_Text=Besteci
+    Credits_Text=
+    Credits_Text=<Size=70> Ashton Mills </size>
+    Credits_Text=Besteci
+
+    First_Time_Playing_Question=Spaceflight Simulator'ı
+    First_Time_Playing_Question=ilk defa mı oynuyorsunuz?
+
+    First_Time_Playing_Yes=İlk Kez Oynuyorum
+    First_Time_Playing_No=Daha Önce Oynadım
+
+    Update_Available=Yeni bir güncelleme mevcut!
+    Update_Available=
+    Update_Available=Şu anki versiyon: %old%
+    Update_Available=En yeni versiyon: %new%
+
+    Update_Confirm=Güncelle
+
+    Rate_Title=Oyunu değerlendirmek veya inceleme yazmak ister misin?
+    Rate_Title=
+    Rate_Title=Oyunun kalitesi bizim için çok önemli, geri bildirimin oyunumuzu geliştirmemize yardımcı olabilir.
+    Rate_Title=
+    Rate_Title=Binlerce incelemeden sonra bile hâlâ çok sayıda incelemeyi okumaya devam ediyoruz!
+
+    Rate_Confirm=Değerlendir
+
+    Exit_Button=Çıkış
+    Close_Game=Oyun kapatılsın mı?
+    Follow_Development=Gelişimi takip et
+
+[Worlds Menu]
+    Create_New_World_Button=Dünya Oluştur
+    World_Delete=Dünya silinsin mi?
+
+# Create menu
+    Create_World_Title=Dünya Adı
+    Default_World_Name=Benim Dünyam
+    Select_Solar_System=Dünyanın güneş sistemini seç
+
+    Select_Solar_System__NotFound=Güneş sistemi bulunamadı:
+    Select_Solar_System__NotFound=%system%
+    Select_Solar_System__NotFound=
+    Select_Solar_System__NotFound=Yeni bir güneş sistemi seç
+
+    Default_Solar_System=Güneş Sistemi (Varsayılan)
+    Custom_Solar_System=%name% (Özel)
+
+# World info
+    World_Mode_Name=Mod: %value%
+    Mode_Sandbox=Serbest Mod
+    Mode_Challenge=Görev
+    Mode_Career=Kariyer
+
+    Allow_Cheats_Name=Hilelere İzin Ver: %value%
+    Allow_Cheats_Label=Hilelere İzin Ver
+
+    Allow_Quicksaves_Name=Hızlı Kaydetmeye İzin Ver: %value%
+    Allow_Quicksaves_Label=Hızlı Kaydetmeye İzin Ver
+
+    World_Difficulty_Name=Zorluk: %value%
+    Difficulty_Easy=Kolay
+    Difficulty_Normal=Normal
+    Difficulty_Hard=Zor
+    Difficulty_Medium=Orta
+    Difficulty_Extreme=Çok Zor
+    Difficulty_Realistic=Gerçekçi
+
+    World_SolarSystem_Name=Güneş Sistemi: %value%
+
+    Last_Played=Son oynama: %value% önce
+    Just_Played=Son oynama: Biraz önce
+    Time_Played=Oyun süresi: %value%
+
+[World Create Menu]
+    World_Create_Title=Dünya Oluştur
+    World_Name_Label=Dünya Adı:
+    Solar_System_Label=Güneş Sistemi:
+    Mode_Label=Mod:
+    Difficulty_Label=Zorluk:
+
+[Teleport Menu]
+    Teleport_Cheat=Işınlanma
+    Teleport_Action=Işınlanma
+    Planet_Select=Gök Cismi:
+    Surface_Teleport_Type=Yüzey
+    Orbit_Teleport_Type=Yörünge
+    Teleport_Longitude=Boylam:
+    Teleport_Height=Yükseklik (%unit%):
+    Teleport_Orbit_Prograde=İleri Yön
+    Teleport_Orbit_Retrograde=Geri Yön
+
+[Saving]
+# Blueprint stuff
+    Blueprints_Menu_Title=Planlar
+    Unnamed_Blueprint=Adsız Plan
+    Save_Blueprint=Planı Kaydet
+    Load_Blueprint=Plan Yükle
+    Cannot_Save_Empty_Build=Boş bir plan kaydedilemez
+
+# Quicksave stuff
+    Quicksaves_Menu_Title=Hızlı Kayıtlar
+    Unnamed_Quicksave=Adsız Hızlı Kayıt
+    Create_Quicksave=Hızlı Kayıt Oluştur
+    Load_Quicksave=Hızlı Kayıt Yükle
+
+# Save and load menus
+    Save=Kaydet
+    Load=Yükle
+    Import=İçe Aktar
+    Delete=Sil
+    Rename=Yeniden Adlandır
+    Create=Oluştur
+    Delete_File_With_Type=%filename% %filetype%'ını Sil
+
+# In progress
+    Saving_In_Progress=Kaydediliyor...
+    Loading_In_Progress=Yükleniyor...
+    Importing_In_Progress=İçe aktarılıyor...
+
+# filetype (injected)
+    Blueprint{0}=Plan
+    Blueprint{1}=plan
+    Blueprint{2}=plan
+    Quicksave{0}=Hızlı Kayıt
+    Quicksave{1}=hızlı kayıt
+    Quicksave{2}=hızlı kayıt
+
+# Ask overwrite menu
+    File_Already_Exists=Bu ada sahip bir %filetype{1}% zaten mevcut
+    Overwrite_File=%filetype{1}% üzerine yaz
+    New_File=Yeni %filetype{1}%
+
+# Load failure
+    Load_Failed=%filepath% kaynağından %filetype{1}% yüklenemedi
+
+[Purchasing]
+    Open_Shop_Menu=Eklentiler
+    Open_Shop_Menu_2=Mağaza Aç
+    Expansions_List_Title=Genişletmeler ve Paketler
+    Bundles_List_Title=Paketler
+    Parts_Expansion=Parça Genişletmesi
+    Expand_View_Button=Görünümü Genişlet
+    Redstone_Atlas_Pack=Redstone Atlas Paketi
+    Skins_Expansion=Kaplama Genişletmesi
+    Gas_Giants_Expansion=Gaz Devleri Genişletmesi
+    Ice_Giants_Expansion=Buz Devleri Genişletmesi
+    Cheats_Expansion=Hileler
+    Infinite_Area_Expansion=Sınırsız İnşa Alanı
+    Builder_Bundle=Yapıcı Paketi
+    Sandbox_Bundle=Serbest Mod Paketi
+    Full_Bundle=Tam Paket
+    Upgrade_To_Full_Bundle=Tam Pakete Yükselt
+    Most_Popular_Purchase=En Popüler!
+    No_Connection=[Bağlantı Yok]
+
+    Mac_Full_Version=Tam Sürüm
+    View_Part_Expansion=Genişletmeyi Görüntüle
+
+    Not_All_Parts_Are_Owned_Full_Version=Tüm parçalara sahip değilsiniz
+    Not_All_Parts_Are_Owned_Full_Version=Sahip olunmayan parçalar devre dışı bırakıldı
+    Not_All_Parts_Are_Owned_Full_Version=
+    Not_All_Parts_Are_Owned_Full_Version=Parça genişletmesini görüntüle?
+
+    More_Parts=Daha Fazla Parça...
+    More_Skins=Daha Fazla Kaplama...
+    Cannot_Use_Cheats_In_Career=Hileler sadece serbest mod dünyasında kullanılabilir
+    Get_Infinite_Build_Area_Button=Sınırsız İnşa Alanı Al
+    Get_Cheats_Expansion_Button=Hileler Genişletmesini Al
+
+    Buy_Product=%product% %price% satın al
+
+    Timed_Sale_Text=%product_name% -%sale_percent%
+    Timed_Sale_Text=%time_left%
+
+    Time_Upgrade_Text=%product_name% sürümüne yükselt -%sale_percent%
+    Time_Upgrade_Text=%time_left%
+
+    Purchase_Thanks_Msg=Satın alındı: %product%
+    Purchase_Thanks_Msg=
+    Purchase_Thanks_Msg=Satın aldığın için teşekkürler
+    Purchase_Thanks_Msg=Şimdi gidip yıldızları keşfet!
+
+    Owned=%product% (Elinde Var)
+    Restore_Open=Geri Yükle
+
+# Parts Expansion
+    PartsExpansion_Tanks=Çok çeşitli yakıt tankları!
+    PartsExpansion_Engines=Ağır yük taşıyan motorlar!
+    PartsExpansion_Parts=Tüm şekillerde ve boyutlarda parçalar!
+
+    PartsExpansion_Build=Eserlerine hayat vermek için
+    PartsExpansion_Build=geniş yapım alanı!
+
+# Skins Expansion
+    SkinsExpansion_Tanks=Parçalarını çok çeşitli kaplamalarla boya!
+    SkinsExpansion_Interstages=Bağlantı tertibatlarından
+    SkinsExpansion_Nosecones=Burun konilerine
+    SkinsExpansion_Fairings=Ve düz kaportalara kadar her şeyi renklendir
+
+# Planets Expansion
+    PlanetsExpansion_Jupiter=Jüpiter'i ve Jüpiter'in dört ayını keşfet!
+    PlanetsExpansion_Saturn=Satürn'ü, muhteşem halkalarını ve çeşitli uydularını ziyaret edin!
+    PlanetsExpansion_SaturnMoons=Titan'ın metan okyanuslarına iniş yapın ve Enceladus'un gayzerlerine tanık olun!
+
+    PlanetsExpansion_Uranus=Buz devi Uranüs'ü ve engebeli uydularını keşfedin.
+    PlanetsExpansion_Uranus=Miranda'nın devasa kayalıklarını ve Ariel'in buzlu ovalarını keşfedin!
+
+    PlanetsExpansion_Neptune=Uzak buz devi Neptün'e doğru yolculuk yapın ve ele geçirilmiş uydusu Triton'u ziyaret edin!
+
+    PlanetsExpansion_Pluto=Plüton'u ve ikili uydusu Charon'u ziyaret edin.
+    PlanetsExpansion_Pluto=Bu uzak soğuk dünyaların buzlu manzaralarına ve dağlarına iniş yapın!
+
+# Full bundle
+    FullBundle_Description=Tüm genişletmeleri indirimli fiyata alın!
+
+    GoogleSignIn=Oturum Aç
+    GoogleSignOut=Oturumu Kapat
+    SignInForPurchaseRecovery=Satın alımları kurtarmak için oturum açın
+    CurrentGoogleAcc=Hesap: %email%
+    RecoveredPurchases=Kurtarılan satın alımlar:
+    PurchaseAddId=Kimlik Ekle
+    PurchaseAlreadyRegistered=Bu satın alma kimliği zaten kayıtlı.
+    OrderNotFound=Satın alma bulunamadı, kimliğin doğru olduğundan emin olun.
+
+    OrderNotProcessed=Bu satın alma düzgün işlenmedi.
+    OrderNotProcessed=İadesi yapılmış olabilir.
+
+    PurchaseNotConsumed=Bu satın alma normal şekilde çalışıyor olmalı ve talep edilemez.
+    PurchaseNotConsumed=Normal geri yükleme seçeneğini kullanmayı deneyin.
+
+    RestoredSuccessfully=Bu satın alma normal şekilde çalışıyor olmalı ve talep edilemez.
+    RestoredSuccessfully=Normal geri yükleme seçeneğini kullanmayı deneyin.
+
+[Sharing]
+    Share_Button=Taslağı Paylaş
+    Upload_Blueprint_PC=Taslak Yükle
+    Download_Blueprint_PC=Taslak İndir
+    Share_Button_PC=Paylaş
+    Download_Confirm=İndir
+    URL_Field_TextBox=Taslak URL
+    Empty_Upload=Boş taslak yüklenemez
+    Uploading_Message=Yükleniyor...
+    Upload_Fail=Taslak yüklenemedi
+    Copied_URL_To_Clipboard=Taslak URL'si panoya kopyalandı
+    Sharing_Enter_Prompt=Taslağın yükleneceği dünyayı seçin
+    Must_Create_World_Download_BP=Taslakları indirmek için bir dünya oluşturmalısınız
+    Confirm_Download_Button=Taslağı İndir
+    Downloading_Message=İndiriliyor...
+    Download_Fail=Taslak indirilemedi
+    URL_Invalid=Geçersiz Taslak URL'si
+    Sharing_Connect_Fail=Paylaşım sunucularına bağlanılamadı
+
+[Settings Mobile]
+    Music_Name=Müzik
+    Sound_Name=Ses
+    Screen_Rotation_Name=Ekran Döndürme
+    FPS_Name=Fps
+    Language_Name=Dil
+    Menu_Scale=Arayüz Ölçeği
+    Menu_Opacity=Arayüz Opaklığı
+    Shakes_Name=Kamera Sarsıntısı
+    Orbit_Line_Count=Yörünge Çizgisi Sayısı
+    Anti_Aliasing=Kenar Yumuşatma
+    Set_Save_Location=Kayıt konumunu ayarla
+    Change_Save_Location=Kayıt konumunu değiştir
+    Open_Save_Location=Kayıt konumunu aç
+
+    Current_Save_Location=Mevcut kayıt konumu:
+    Current_Save_Location=%path%
+
+[Cheats]
+    Infinite_Build_Area_Name=Sonsuz İnşa Alanı
+    Part_Clipping_Name=Parça Kırpma
+    Infinite_Fuel_Name=Sonsuz Yakıt
+    No_Atmospheric_Drag_Name=Atmosferik Sürtünme Yok
+    No_Collision_Damage_Name=Çarpışma Hasarı Yok
+    No_Gravity_Name=Yer Çekimi Yok
+    No_Heat_Damage_Name=Isı Hasarı Yok
+    No_Burn_Marks_Name=Yanık İzi Yok
+    Refill_Fuel_Tanks=Yakıt Tanklarını Doldur
+    Refilled_Tanks=Tüm yakıt tankları dolduruldu
+    Unlock_Cheats_Button=Hilelerin Kilidini Aç
+
+    Unlock_Cheats_Warning=Hileleri etkinleştirmek, Zorluk dünyanızı bir Serbest Mod dünyasına dönüştürecektir.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Bu değişiklik geri alınamaz.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Devam etmek istediğinizden emin misiniz?
+
+[Tutorials]
+
+    Tut_Drag_And_Drop=Roketinizi inşa etmek için
+    Tut_Drag_And_Drop=parçaları sürükleyip bırakın
+
+    Tut_Part_Info=Parça bilgilerini görmek için
+    Tut_Part_Info=tıklayın
+
+    Tut_Use_Part=Motoru açmak için üzerine tıklayın!
+    Tut_Use_Part=(Parçalara tıklayarak kullanın)
+
+    Tut_Retry=Roketi değiştir
+    Tut_Retry=ve fırlatmayı tekrar denemek ister misin?
+
+    Tut_Ignition=Ateşleme!
+    Tut_Throttle=Gazı %100'e ayarla
+
+    Tut_Double_Click=Bağlı tüm parçaları seçmek için
+    Tut_Double_Click=çift tıkla
+
+    Tut_Symmetry_Mode=Simetri modu
+    Tut_Area_Select=Basılı tutup sürükleyerek alanı seçin
+
+    Tut_Stages=Aşamalar aynı anda
+    Tut_Stages=birden fazla parçayı etkinleştirmenizi sağlar
+
+    Tut_Parachute=Paraşütleri kullanarak
+    Tut_Parachute=uçuşunuzun sonunda mürettebatınızı güvenli şekilde iniş ettirin
+
+    Tut_Capsule=İçinde bir astronot olan
+    Tut_Capsule=küçük kapsül
+
+    Tut_Separator=Aşama ayırıcılarını kullanarak
+    Tut_Separator=aşamaları yakıtları bittiğinde ayırın
+
+    Tut_Fuel_Tanks=Yakıt tankları
+    Tut_Rocket_Engines=Roket motorları
+    Tut_Example_Rockets=Örnek roketler
+    Tut_Infinite_Area=Sınırsız alan hilelerde etkinleştirilebilir
+    Tut_No_Fuel_Source=Motorun yakıt kaynağı yok
+
+[Hub]
+    Funds_Text=Fonlar: %funds%
+    Go_To_Space_Center=Uzay Merkezi
+    Exit_To_Space_Center=Uzay Merkezi'ne Çık
+    Research_And_Development=Araştırma ve Geliştirme %complete%/%total%
+    Challenges_Info=Görevler: %complete%/%total%
+    Challenges_Button=Görevler: %complete%/%total%
+    Challenges_Title=Görevler:
+
+    Challenges_Completed=<size=55>Görev tamamlandı:</size>
+    Challenges_Completed=%challenge%
+
+    This_Is_Challenging_Game=Bu, sabır ve azim gerektiren
+    This_Is_Challenging_Game=zorlu bir oyun
+
+    Rocket_Science_Is_Hard=Roket bilimi zordur
+    Dont_Give_Up=Pes etme, denemeye devam et ve başaracaksın!
+    New_Part_Unlock_Available=Yeni parça kilidi kullanılabilir
+    Insufficient_Funds=Yetersiz bakiye
+
+[Build]
+    Build_New_Rocket=Yeni Roket Yap
+    New=Yeni
+    Expand_Last_Rocket=Yapıma Devam Et
+
+    Not_All_Parts_Owned=Tüm parçalara sahip değilsiniz
+    Not_All_Parts_Owned=Sahip olunmayan parçalar devre dışı bırakıldı
+    Not_All_Parts_Owned=
+    Not_All_Parts_Owned=Tam sürümü görüntülemek ister misiniz?
+
+    Symmetry_On=Simetri: Açık
+    Symmetry_Off=Simetri: Kapalı
+
+    Interior_View_On=İç Görünüm: Açık
+    Interior_View_Off=İç Görünüm: Kapalı
+
+    Launch_Button=Fırlat
+    Move_Rocket_Button=Roketi Taşı
+
+# Clear build area
+    Clear_Warning=Temizlensin mi?
+    Clear_Confirm=Temizle
+    Auto_Detach_Capsule=Kapsülü Otomatik Ayır
+
+# Launch warnings
+    Warnings_Title=UYARI:
+    Missing_Capsule=Roketinin kapsülü yok
+    Missing_Parachute=Roketinin paraşütü yok
+    Missing_Heat_Shield=Roketinizde ısı kalkanı yok
+    Missing_Fuel_Popup=Yakıt kaynağı yok
+
+    Too_Heavy=Roketin kalkış yapamayacak kadar ağır
+    Too_Heavy=
+    Too_Heavy=
+    Too_Heavy=Ağırlığı azalt ya da daha güçlü bir motor kullan
+
+    Launch_Anyway_Button=Yine de Fırlat
+
+    Launch_Horizontally_Ask=Yatay fırlatılsın mı?
+    Launch_Horizontally_Confirm=Yatay Fırlat
+    Launch_Vertically_Confirm=Dikey Fırlat
+
+# Example rockets
+    Example_Rockets_OpenMenu=Örnek Roketler
+    Basic_Rocket=Temel Roket
+    Stages=Kademeler
+    Ideal_Stages=İdeal Kademeler
+    Lander=İniş Takımı
+
+[Map]
+    Toggle_Map_Button=Harita
+    Escape=Kaçış
+    Encounter=Karşılaşma
+    Rendezvous=Buluşma
+    Transfer=Transfer Penceresi
+
+[Game]
+    Throttle_On=Açık
+    Throttle_Off=Kapalı
+    Ignition=ATEŞLEME
+    RCS=RCS
+    Rocket_Has_No_RCS=Roketinizin RCS iticileri yok
+
+# Game supports screen rotation, we split into 2 lines in vertical mode
+    Height_Terrain_Vertical=Yükseklik (Arazi):
+    Height_Terrain_Vertical=
+    Height_Terrain_Vertical=%height%
+
+    Height_Vertical=Yükseklik:
+    Height_Vertical=
+    Height_Vertical=%height%
+
+    Velocity_Vertical=Hız:
+    Velocity_Vertical=
+    Velocity_Vertical=%speed%
+
+    Velocity_Relative_Vertical=Hız (Göreli):
+    Velocity_Relative_Vertical=
+    Velocity_Relative_Vertical=%speed%
+
+    Distance_Relative_Vertical=Mesafe (Göreli):
+    Distance_Relative_Vertical=
+    Distance_Relative_Vertical=%distance%
+
+    Angle_Vertical=Açı:
+    Angle_Vertical=
+    Angle_Vertical=%angle% / %targetAngle%
+
+    Height_Terrain_Horizontal=Yükseklik (Arazi): %height%
+    Height_Horizontal=Yükseklik: %height%
+    Velocity_Horizontal=Hız: %speed%
+    Velocity_Relative_Horizontal=Hız (Göreli): %speed%
+    Distance_Relative_Horizontal=Mesafe (Göreli): %distance%
+    Angle_Horizontal=Açı: %angle% / %targetAngle%
+
+    Relative_Velocity_Arrow=Göreli Hız
+    Relative_Velocity_Arrow=%velocity%
+
+    Side_Velocity_Arrow=Yan Hız
+    Side_Velocity_Arrow=%velocity%
+
+    Forward_Velocity_Arrow=Mesafe
+    Forward_Velocity_Arrow=%distance%
+    Forward_Velocity_Arrow=
+    Forward_Velocity_Arrow=Hız
+    Forward_Velocity_Arrow=%velocity%
+
+[Failure menu]
+    Failure_Cause=HATA NEDENİ:
+    Failure_Crash_Into_Rocket=Başka bir rokete çarptı
+    Failure_Crash_Into_The_Ocean=Okyanusa çarptı
+    Failure_Burn_Up=Yeniden girişte yandı
+
+[Dynamic_Planet_Specific]
+    Failure_Crash_Into_Terrain=%planet{1}% yüzeyine çarptı
+    LandAndReturn_Title=%planet{0}% İnişi
+    LandAndReturn=%planet{0}%'ın yüzeyine inin, sonra güvenle geri dönün
+    Survived_Reentry=%planet{3}% atmosferine tekrar girdi, maksimum sıcaklık %temperature%
+
+    Reached_Low_Orbit=Düşük %planet{0}% yörüngesine ulaşıldı
+    Reached_High_Orbit=Yüksek %planet{0}% yörüngesine ulaşıldı
+    Descend_Low_Orbit=Düşük %planet{0}% yörüngesine alçalındı
+    Capture_Low_Orbit=Düşük %planet{0}% yörüngesine yakalanıldı
+    Capture_High_Orbit=Yüksek %planet{0}% yörüngesine yakalanıldı
+
+    Entered_Lower_Atmosphere=%planet{3}% alt atmosferine girildi
+    Entered_Upper_Atmosphere=%planet{3}% üst atmosferine girdi
+    Left_Lower_Atmosphere=%planet{3}% üst atmosferine ulaştı
+    Left_Upper_Atmosphere=%planet{3}% atmosferinden kaçtı
+
+    Landed=%planet{1}% yüzeyine indi
+
+    Landed_At_Landmark=%planet{1}% yüzeyine indi
+    Landed_At_Landmark=<size=55>Konum: %landmark%</size>
+
+    Landed_At_Landmark__Short=%planet{1}% yüzeyine indi
+    Landed_At_Landmark__Short=- %landmark% -
+
+    Crashed_Into_Terrain=%planet{1}% yüzeyine çarptı
+
+    Entered_SOI=%planet{1}% çekim alanına girdi
+    Escaped_SOI=%planet{1}% çekim alanından kaçtı
+
+    Docked_Suborbital=%planet{1}% yörünge altı seyrine kenetlendi
+    Docked_Orbit_Low=Düşük %planet{0}% yörüngesinde kenetlendi
+    Docked_Orbit_Transfer=%planet{1}%'in transfer yörüngesine kenetlendi
+    Docked_Orbit_High=Yüksek %planet{0}% yörüngesinde kenetlendi
+    Docked_Escape=%planet{1}%'in kaçış yörüngesine kenetlendi
+    Docked_Surface=%planet{1}%'in yüzeyine kenetlendi
+
+    Recover_Home=Güvenli bir şekilde %planet{1}%'in bölgesine dönüldü
+
+[End mission menu]
+    Recover_Rocket=Kurtar
+    Destroy_Rocket=Yok Et
+    Debris_Recover=Enkazı Kurtar
+    Debris_Destroy=Enkazı Yok Et
+    Debris_Recover_Title=Enkazı kurtar?
+    Debris_Destroy_Title=Enkazı yok et?
+    View_Mission_Log=Uçuş Günlüğünü Görüntüle
+
+# Restart menu
+    Restart_Mission_To_Launch_Warning=UYARI:
+    Restart_Mission_To_Launch_Warning=Bu, son fırlatmadan bu yana yapılan tüm ilerlemeyi geri alacaktır.
+
+    Restart_Mission_To_Build_Warning=UYARI:
+    Restart_Mission_To_Build_Warning=Bu, son fırlatmadan bu yana yapılan tüm ilerlemeyi geri alacaktır.
+
+    Restart_Mission_To_Launch=Fırlatmaya Dön
+    Restart_Mission_To_Build=Yapıma Dön
+    Revert_30_Secs=30 Saniye Geri Sar
+    Revert_3_Min=3 Dakika Geri Sar
+
+# End mission menu
+    End_Challenges_Title=Zorluklar:
+    End_Logs_Title=Görev Günlüğü:
+    Continue_To_Log=Devam Et
+    Back_To_Challenges=Geri
+
+# Clear space junk/debris
+    Clear_Debris_Warning=Enkazı temizle?
+    Clear_Debris_Warning=
+    Clear_Debris_Warning=Bu, tüm kontrol edilemeyen roketleri kaldıracaktır.
+
+    Clear_Debris_Confirm=Enkazı Temizle
+
+# Select menu
+    Navigate_To=Git
+    End_Navigation=Navigasyonu Bitir
+    Focus=Odaklan
+    Unfocus=Odağı Kaldır
+    Track=Takip Et
+    Stop_Tracking=Takibi Durdur
+    Switch_To=Geçiş Yap
+
+[Rocket]
+    Default_Rocket_Name=Roket
+    No_Control_Msg=Kontrol yok
+
+[Timewarp]
+    Msg_Timewarp_Speed=Zaman hızlandırma %speed%x
+
+    Cannot_Timewarp_Below_Basic=%height% altındayken zaman hızlandırılamaz
+    Cannot_Timewarp_Below=%height% aşağısında zaman sıçraması yapılamaz
+    Cannot_Timewarp_While_Moving_On_Surface=Yüzeyde hareket ederken zaman sıçraması yapılamaz
+    Cannot_Timewarp_While_Moving_Water=Su içinde hareket ederken zamanı %speed%x hızından daha hızlı hızlandıramazsın
+    Cannot_Timewarp_While_Accelerating=Hızlandırma sırasında zaman sıçraması yapılamaz
+    Cannot_Use_Part_While_Timewarping=Zaman sıçraması sırasında %part{1}% kullanılamaz
+    Cannot_Turn_While_Timewarping=Zaman sıçraması sırasında dönülemez
+
+    Timewarp_To_Button=Zamanı Buraya Hızlandır
+
+[Units]
+    Thrust_To_Weight_Ratio=İtiş Gücü / Ağırlık: %value%
+    Mass=Kütle: %value%t
+    Density=Yoğunluk: %value%
+    Thrust=İtiş Gücü: %value%t
+    Burn_Time=Yakma Zamanı: %value%s
+    Efficiency=Verimlilik: %value% Isp
+    Mass_Unit=t
+    Meter_Unit=m
+    Km_Unit=km
+    Meter_Per_Second_Unit=m/s
+
+[Timestamps]
+    Second_Short=%value%sn
+    Minute_Short=%value%dk
+    Hour_Short=%value%sa
+    Day_Short=%value%g
+
+[Resource Types]
+    Solid_Fuel{0}=Katı yakıt
+    Solid_Fuel{1}=katı yakıt
+    Liquid_Fuel{0}=Sıvı yakıt
+    Liquid_Fuel{1}=sıvı yakıt
+
+[Resource Uses]
+    Resource_Bars_Title=%resource_name{0}%:
+    Info_Resource_Amount=%resource{0}%: %amount%
+    Msg_No_Resource_Source=%resource{1}% kaynağı yok
+    Msg_No_Resource_Left=%resource{1}% Bitti
+
+[Part Categories]
+    Basic_Parts=Temel Parçalar
+    Six_Wide_Parts=6 Genişliğinde
+    Eight_Wide_Parts=8 Genişliğinde
+    Ten_Wide_Parts=10 Genişliğinde
+    Twelve_Wide_Parts=12 Genişliğinde
+    Engine_Parts=Motorlar
+    Aerodynamics_Parts=Aerodinamik
+    Fairings_Parts=Kaportalar
+    Structural_Parts=Yapısal
+    Other_Parts=Diğer
+    Redstone_Atlas=Redstone Atlas
+    Boosters=İticiler
+
+[Part Names]
+    Capsule_Name{0}=Kapsül
+    Capsule_Name{1}=kapsül
+    Probe_Name{0}=Sonda
+    Probe_Name{1}=sonda
+    Parachute_Name{0}=Paraşüt
+    Parachute_Name{1}=paraşüt
+
+    Kolibri_Engine_Name{0}=Kolibri Motoru
+    Kolibri_Engine_Name{1}=kolibri motoru
+    Hawk_Engine_Name{0}=Şahin Motoru
+    Hawk_Engine_Name{1}=şahin motoru
+    Valiant_Engine_Name{0}=Cesaret Motoru
+    Valiant_Engine_Name{1}=cesaret motoru
+    Titan_Engine_Name{0}=Titan Motoru
+    Titan_Engine_Name{1}=titan motoru
+    Frontier_Engine_Name{0}=Sınır Motoru
+    Frontier_Engine_Name{1}=sınır motoru
+    Peregrine_Engine_Name=Peregrine Motoru
+    Ion_Engine_Name{0}=İyon Motoru
+    Ion_Engine_Name{1}=iyon motoru
+    RCS_Thruster_Name{0}=RKS İtici
+    RCS_Thruster_Name{1}=rks itici
+
+    Solid_Rocket_Booster=Katı Yakıtlı Roket İtici
+
+    Fuel_Tank_Name{0}=Yakıt Tankı
+    Fuel_Tank_Name{1}=yakıt tankı
+    Separator_Name{0}=Seperatör
+    Separator_Name{1}=seperatör
+    Side_Separator_Name{0}=Yan Seperatör
+    Side_Separator_Name{1}=yan seperatör
+    Structural_Part_Name{0}=Yapısal Parça
+    Structural_Part_Name{1}=yapısal parça
+    Landing_Leg_Name{0}=İniş Ayağı
+    Landing_Leg_Name{1}=iniş ayağı
+    Aerodynamic_Nose_Cone_Name{0}=Aerodinamik Burun Konisi
+    Aerodynamic_Nose_Cone_Name{1}=aerodinamik burun konisi
+    Aerodynamic_Fuselage_Name{0}=Aerodinamik Gövde
+    Aerodynamic_Fuselage_Name{1}=aerodinamik gövde
+    Fairing_Name{0}=Kaporta
+    Fairing_Name{1}=kaporta
+    Rover_Wheel_Name{0}=Arazi Aracı Tekerleği
+    Rover_Wheel_Name{1}=arazi aracı tekerleği
+    Docking_Port_Name{0}=Kenetlenme Portu
+    Docking_Port_Name{1}=kenetlenme portu
+    Solar_Panel_Name{0}=Güneş Paneli
+    Solar_Panel_Name{1}=güneş paneli
+    Battery_Name{0}=Batarya
+    Battery_Name{1}=batarya
+    RTG_Name{0}=RTJ
+    RTG_Name{1}=rtj
+    Heat_Shield_Name=Isı Kalkanı
+    Fuel_Pipe_Name=Yakıt Borusu
+    A_7_Engine_Name=A-7 Motoru
+    Side_Cover_Name=Yan Kapak
+    Cover_name=Kapak
+    Fuselage_Name=Gövde
+    LR_89_5_Engine_Name=LR-89-5 Motoru
+    LR_105_5_Engine_Name=LR-105-5 Motoru
+    Adapter_Name=Adaptör
+    Engine_Base_Name=Motor Tabanı
+    Retro_Pack_Name=Retro Paket
+    LES_Name=Fırlatma Kaçış Sistemi
+
+[Part Descriptions]
+    Capsule_Description=Bir astronot taşıyan küçük bir kapsül
+    Probe_Description=Tek yönlü görevler için kullanılan, insansız bir sonda
+    Parachute_Description=İniş için kullanılan bir paraşüt
+    Fuel_Tank_Description=Sıvı yakıt ve sıvı oksijen taşıyan bir yakıt tankı
+    Separator_Description=Boş kademeleri ayırmak için kullanılan dikey seperatör
+    Side_Separator_Description=Yan ek motorları ayırmak için kullanılan yatay seperatör
+    Landing_Leg_Description=Ayların ve gezegenlerin yüzeyine inmek için kullanılan uzatılabilir ve geri çekilebilir bir ayak
+    Structural_Part_Description=Hafif ve güçlü bir yapısal parça
+    Hawk_Engine_Description=Yüksek itiş gücü sağlar. Normalde bir roketin ilk kademesinde kullanılan düşük verimliliğe sahip bir motor
+    Titan_Engine_Description=Yüksek itiş gücü sağlar. Normalde bir roketin ilk kademesinde kullanılan düşük verimliliğe sahip bir motor
+    Valiant_Engine_Description=Yüksek verimlilik, düşük itiş gücü. Uzayda yüksek itiş gücünün öncelikli olmadığı zamanlarda kullanılır
+    Frontier_Engine_Description=Yüksek verimlilik, düşük itiş gücü. Uzayda yüksek itiş gücünün öncelikli olmadığı zamanlarda kullanılır
+    Kolibri_Engine_Description=İniş takımları için kullanılan çok küçük bir motor
+    Ion_Engine_Description=Son derece yüksek verimliliğe, düşük itiş gücüne sahip bir motor
+    RCS_Thruster_Description=Kenetlenme için kullanılan, küçük, yönelimli bir itici seti
+
+    Booster_Description=Yüksek itme gücüne, düşük verimliliğe sahiptir.
+    Booster_Description=Bir kez ateşlendiğinde kapatılamaz veya gaz verilemez.
+
+    Aerodynamic_Nose_Cone_Description=Yan ek motorların aerodinamiğini geliştirmek için kullanılan aerodinamik burun konisi
+    Aerodynamic_Fuselage_Description=Motorları kaplamak için kullanılan aerodinamik gövde
+    Fairing_Description=Yükleri yerleştirmek için kullanılan aerodinamik bir kaporta
+    Battery_Description=Elektrik enerjisi depolamak için kullanılan bir batarya
+    Solar_Panel_Description=Yerleştirildiğinde enerji üreten bir güneş paneli
+    RTG_Description=Radyoizotop termoelektrik jeneratör ya da kısaca RTJ
+    Rover_Wheel_Description=Gezegenlerin yüzeyinde sürüş yapmak için kullanılan arazi aracı tekerleği
+    Docking_Port_Description=İki aracı birbirine bağlamak için kullanılan bir kenetlenme portu
+    Heat_Shield_Description=Atmosferik yeniden girişte hayatta kalmak için kullanılan ısıya dayanıklı bir kalkan.
+    Fuel_Pipe_Description=Yakıt transferi için kullanılan bir boru.
+
+[Modules]
+    Torque_Module_Torque=Tork: %value%kN
+    Separation_Force=Ayrılma kuvveti: %value%kN
+    Magnet_Force=Mıknatıs kuvveti: %value%kN
+
+    Max_Heat_Tolerance=Isı toleransı: %temperature%
+
+    State_On{0}=Açık
+    State_Off{0}=Kapalı
+
+    Engine_Module_State=Motor %state{0}%
+    Engine_On_Label=Motor açık
+    Gimbal_On_Label=Gimbal açık
+
+    Booster_On=İtici: Açık
+    Booster_Off=İtici: Kapalı
+    Cannot_Ignite_Covered_Booster=Kapalı bir itici ateşlenemez
+    Booster_Cannot_Be_Off=Katı yakıt iticiler, ateşlendikten sonra kapatılamaz
+
+    Msg_RCS_Module_State=RKS %state{0}%
+
+    Wheel_Module_State=Arazi aracı tekerleği %state{0}%
+    Wheel_On_Label=Tekerlek açık
+
+    Panel_Expanded=Genişletilmiş
+    Landing_Leg_Expanded=Konuşlandırılmış
+
+    Detach_Edges_Label=Kenarları ayır
+    Adapt_To_Tanks_Label=Yakıt tanklarına uyum sağla
+
+    Info_Parachute_Max_Height=Maks. konuşlandırma yüksekliği: %height%
+    Msg_Cannot_Deploy_Parachute_In_Vacuum=Uzay boşluğunda paraşüt konuşlandırılamaz
+    Msg_Cannot_Deploy_Parachute_Above=%height% üzerinde paraşüt konuşlandırılamaz
+    Msg_Cannot_Fully_Deploy_Above=%height% üzerinde paraşüt tamamen konuşlandırılamaz
+    Msg_Cannot_Deploy_Parachute_While_Faster=%velocity% üzerinde hızda giderken paraşüt konuşlandırılamaz
+    Msg_Cannot_Deploy_Parachute_While_Not_Moving=Hareket hâlinde değilken paraşüt konuşlandırılamaz
+    Msg_Cannot_Deploy_Parachute_Under_Water=Su altında paraşüt açılamaz
+    Msg_Parachute_Half_Deployed=Paraşüt yarı konuşlandırıldı
+    Msg_Parachute_Fully_Deployed=Paraşüt tamamen konuşlandırıldı
+    Msg_Parachute_Cut=Paraşüt kesildi
+
+[Part Pick Categories]
+# Part Categories in Pick Part Menu
+    Part_Pick_Category_Aero=Aero
+    Part_Pick_Category_Parachutes=Paraşütler
+    Part_Pick_Category_Engines=Motorlar
+    Part_Pick_Category_Structural=Yapısal
+    Part_Pick_Category_Utility=Yardımcı
+    Part_Pick_Category_Control=Kontrol
+    Part_Pick_Category_Landing=İniş
+    Part_Pick_Category_Electricity=Elektrik
+
+    Part_Pick_Category_Fuel=Yakıt
+    Part_Pick_Category_Fuel=Tankları
+
+    Part_Pick_Category_Fairings=Koruyucu Kabuklar
+    Part_Pick_Category_Wheels=Tekerlekler
+    Part_Pick_Category_Docking=Kenetlenme
+
+    Part_Pick_Category_Heat_Protection=Isı
+    Part_Pick_Category_Heat_Protection=Kalkanları
+
+    Part_Pick_Category_Staging=Aşamalama
+    Part_Pick_Category_Mounts=Bağlantılar
+
+[Planets]
+    Sun{0}=Güneş
+    Sun{1}=Güneş'in
+    Sun{2}=Güneş'i
+    Mercury{0}=Merkür
+    Mercury{1}=Merkür'ün
+    Mercury{2}=Merkür'ü
+    Venus{0}=Venüs
+    Venus{1}=Venüs'ün
+    Venus{2}=Venüs'ü
+    Earth{0}=Dünya
+    Earth{1}=Dünya'nın
+    Earth{2}=Dünya'yı
+    Earth{3}=Dünya'nın
+    Moon{0}=Ay
+    Moon{1}=Ay'ın
+    Moon{2}=Ay'ı
+    Near_Earth_Asteroid{0}=Yakalanmış Asteroit
+    Near_Earth_Asteroid{1}=Dünya Yakını Asteroit'in
+    Near_Earth_Asteroid{2}=Dünya Yakını Asteroit'i
+    Mars{0}=Mars
+    Mars{1}=Mars'ın
+    Mars{2}=Mars'ı
+    Phobos{0}=Phobos
+    Phobos{1}=Phobos'un
+    Phobos{2}=Phobos'u
+    Deimos{0}=Deimos
+    Deimos{1}=Deimos'un
+    Deimos{2}=Deimos'u
+    Ceres{0}=Ceres
+    Jupiter{0}=Jüpiter
+    Jupiter{1}=Jüpiter'in
+    Jupiter{2}=Jüpiter'i
+    Jupiter{3}=Jüpiter'in
+    Europa{0}=Europa
+    Europa{1}=Europa'nın
+    Europa{2}=Europa'yı
+    Ganymede{0}=Ganymede
+    Ganymede{1}=Ganymede'in
+    Ganymede{2}=Ganymede'i
+    Io{0}=İo
+    Io{1}=İo'nun
+    Io{2}=İo'yu
+    Callisto{0}=Callisto
+    Callisto{1}=Callisto'nun
+    Callisto{2}=Callisto'yu
+    Thebe{0}=Thebe
+    Saturn{0}=Satürn
+    Pan{0}=Pan
+    Enceladus{0}=Enceladus
+    Iapetus{0}=Iapetus
+    Titan{0}=Titan
+    Rhea{0}=Rhea
+    Tethys{0}=Tethys
+    Dione{0}=Dione
+    Mimas{0}=Mimas
+    Uranus{0}=Uranüs
+    Miranda{0}=Miranda
+    Ariel{0}=Ariel
+    Titania{0}=Titania
+    Umbriel{0}=Umbriel
+    Oberon{0}=Oberon
+    Puck{0}=Puck
+    Neptune{0}=Neptün
+    Proteus{0}=Proteus
+    Triton{0}=Triton
+    Naiad{0}=Naiad
+    Pluto{0}=Plüton
+    Charon{0}=Charon
+    Nix{0}=Nix
+
+[Landmarks]
+    Sea_of_Tranquility=Huzur Denizi
+    Sea_of_Serenity=Sakinlik Denizi
+    Ocean_of_Storms=Fırtınalar Okyanusu
+    Copernicus_Crater=Kopernik Krateri
+    Tycho_Crater=Tycho Krateri
+
+    Olympus_Mons=Olympus Dağı
+    Valles_Marineris=Valles Marineris
+    Gale_Crater=Gale Krateri
+    Hellas_Planitia=Hellas Ovası
+    Arcadia_Planitia=Arcadia Ovası
+    Utopia_Planitia=Utopia Ovası
+    Jezero_Crater=Jezero Krateri
+
+    Stickney_Crater=Stickney Krateri
+
+    Voltaire_Crater=Voltaire Krateri
+    Swift_Crater=Swift Krateri
+
+    Atalanta_Planitia=Atalanta Planitia
+    Lavinia_Planitia=Lavinia Planitia
+
+    Caloris_Planitia=Caloris Planitia
+    Borealis_Planitia=Borealis Planitia
+    Maxwell_Montes=Maxwell Montes
+
+    Laica_Crater=Laica Krateri
+    Kachina_Chasmata=Kachina Chasmata
+
+    Urvara_Crater=Urvara Krateri
+    Kerwan_Crater=Kerwan Krateri
+
+    Bosphorus_Regio=Bosphorus Bölgesi
+    Colchis_Regio=Colchis Bölgesi
+    Chalybes_Regio=Chalybes Bölgesi
+
+    Conamara_Chaos=Conamara Kaosu
+
+    Galileo_Regio=Galileo Bölgesi
+
+    Equatorial_Ridge=Ekvatoral Sırt
+
+    Verona_Rupes=Verona Rupes
+    Arden_Corona=Arden Corona
+    Elsinore_Corona=Elsinore Corona
+
+    Mommur_Chasma=Mommur Chasma
+
+    Wunda_Crater=Wunda Krateri
+    Vuver_Crater=Vuver Krateri
+    Skynd_Crater=Skynd Krateri
+
+    Telemachus=Telemachus
+    Ithaca_Chasma=Ithaca Chasma
+
+    Bogle_Crater=Bogle Krateri
+    Lob_Crater=Lob Krateri
+    Butz_Crater=Butz Krateri
+
+    Palatine_Chasmata=Palatine Kanyonları
+    Evander_Crater=Evander Krateri
+
+    Tirawa_Crater=Tirawa Crater
+
+    Tiger_Stripes=Kaplan Çizgileri
+
+    Senkyo_Ocean=Senkyo Okyanusu
+    Fensal_Ocean=Fensal Okyanusu
+    Shangri_La_Ocean=Shangri La Okyanusu
+
+    Bona_Chasma=Bona Chasma
+
+    Pharos_Crater=Pharos Krateri
+
+    Guttae=Guttae
+
+    Herschel_Crater=Herschel Krateri
+
+    Sputnik_Planitia=Sputnik Planitia
+
+    Serenity_Chasma=Serenity Chasma
+    Mordor_Macula=Mordor Macula
+
+    Metztli_Crater=Metztli Crater
+
+    Zethus_Crater=Zethus Crater
+
+[Challenges]
+    Liftoff_Title=Kalkış
+    Liftoff=Kalkış yap ve güvenle iniş yap
+
+    Reach10km_Title=10km'ye Ulaş
+    Reach10km=10km'ye ulaş ve güvenle iniş yap
+
+    ReachSpace_Title=Uzaya Ulaş
+    ReachSpace=%height%'ye ulaş, sonra atmosfere girişi atlat ve güvenle iniş yap
+
+    Land100kmDownrange_Title=100km İleride İniş Yap
+    Land100kmDownrange=Fırlatma rampasından en az 100km uzağa iniş yap
+
+    ReachLowEarthOrbit_Title=Alçak Dünya Yörüngesine Ulaş
+    ReachLowEarthOrbit=Alçak Dünya yörüngesine ulaş, sonra güvenle iniş yap
+
+    ReachHighEarthOrbit_Title=Yüksek Dünya Yörüngesine Ulaş
+    ReachHighEarthOrbit=Yüksek Dünya yörüngesine ulaş, sonra güvenle iniş yap
+
+    MoonOrbit_Title=Ay Yörüngesi
+    MoonOrbit=Alçak Ay yörüngesine gir, sonra güvenle geri dön
+
+    MoonTour_Title=Ay Turu
+    MoonTour=3 ayrı önemli noktaya iniş yap, sonra güvenle geri dön
+
+    AsteroidImpact_Title=Asteroit Çarpması
+    AsteroidImpact=Yakalanan Asteroit'in yüzeyine 200+ m/s hızla çarp
+
+    MarsGrandTour_Title=Mars Büyük Turu
+    MarsGrandTour=Mars'a, Phobos'a ve Deimos'a tek uçuşta in, sonra güvenle geri dön
+
+    VenusLanding_Title=Venüs İnişi
+    VenusLanding=Kalın atmosferden in ve Venüs'ün yüzeyine iniş yap
+
+    VenusReturn_Title=Venüs Dönüşü
+    VenusReturn=Venüs'ün yüzeyine in, sonra kalın atmosferden yüksel ve güvenle geri dön
+
+    MercuryLanding_Title=Merkür İnişi
+    MercuryLanding=Merkür'ün yüzeyine iniş yap
+
+    MercuryReturn_Title=Merkür Dönüşü
+    MercuryReturn=Merkür'ün yüzeyine in, sonra güvenle geri dön
+
+[Achievements]
+    Reached_Karman_Line=Karman hattını geçtin, atmosferden ayrılarak uzaya ulaştın
+    Reached_Height=%height% irtifaya ulaşıldı
+
+[Mod Loader]
+    Mods_Button=Modlar
+    Mods_Still_Loading=Modların yüklenmesi henüz tamamlanmadı. Lütfen bekleyin.
+    ModType_Label=Mod Türü: %type%
+    Version_Label=Sürüm: %version%
+    CodeMod_Name=Kod Modu
+    PartAssetPack_Name=Parça Varlıkları Paketi
+    TexturePack_Name=Doku Varlıkları Paketi
+    SolarSystemPack_Name=Güneş Sistemi Paketi
+    CodeModNotAllowedOnMobile=DESTEKLENMİYOR: Mobil cihazlardaki özel kod yürütme kısıtlamaları nedeniyle, özel kod içeren modlar desteklenmemektedir
+    Author_Label=Yazar: %name%
+    Changes_Warning=Mod değişikliklerinin etkili olması için oyunu şimdi yeniden başlatmak ister misiniz?
+    Relaunch=Yeniden Başlat
+
+    Set_ModsFolder_Question=Bir mod klasörü seçmek, oyun kayıt verilerini de o klasöre taşıyacaktır.
+    Set_ModsFolder_Question=Verileriniz otomatik olarak klasöre kopyalanacaktır.
+
+    Lost_Access_Mods=Depolama klasörüne erişim kayboldu.
+    Lost_Access_Mods=Kaydedilenlerin erişilebilir olması için aynı klasörü tekrar kullanın.
+    Lost_Access_Mods=Eski klasör şurada bulunuyordu: %path%
+
+    Set_ModsFolder_Continue=Devam et
+
+    Set_ModsFolder_Confirm_Copy=Tüm kayıtlarınızı şuradan kopyalamak istiyor musunuz:
+    Set_ModsFolder_Confirm_Copy=%oldPath%
+    Set_ModsFolder_Confirm_Copy=Şuraya:
+    Set_ModsFolder_Confirm_Copy=%newPath%
+    Set_ModsFolder_Confirm_Copy=Bu, yeni konumdaki kayıt verilerinin üzerine yazacak ve yıkıcı olabilir!
+
+[Notifications]
+    Notify_For_New_Releases=Yeni bir güncelleme çıktığında bildirim almak ister misiniz?
+    Notify_Me=Haberdar et

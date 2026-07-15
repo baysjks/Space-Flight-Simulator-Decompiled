@@ -1,0 +1,119 @@
+{
+	"version":1.5,
+	"BASE_DATA":{
+		"radius":4050.0,
+		"gravity":0.054,
+		"timewarpHeight":2000.0,
+		"velocityArrowsHeight":-1000.0,
+		"mapColor":{
+			"r":0.604,
+			"g":0.604,
+			"b":0.604,
+			"a":1.0
+		},
+		"radiusDifficultyScale":{
+			"normal":1.0,
+			"hard":1.0,
+			"realistic":1.0
+		}
+	},
+	"TERRAIN_DATA":{
+		"TERRAIN_TEXTURE_DATA":{
+			"planetTexture":"Puck",
+			"planetTextureCutout":0.770,
+			"planetTextureDontDistort":true,
+			"surfaceTexture_A":"Dots02",
+			"surfaceTextureSize_A":{
+				"x":24.0,
+				"y":16.0
+			},
+			"surfaceTexture_B":"Neutral",
+			"surfaceTextureSize_B":{
+				"x":24.0,
+				"y":16.0
+			},
+			"terrainTexture_C":"Neutral",
+			"terrainTextureSize_C":{
+				"x":200.0,
+				"y":150.0
+			},
+			"surfaceLayerSize":35.0,
+			"minFade":0.15,
+			"maxFade":0.65,
+			"shadowIntensity":1.5,
+			"shadowHeight":4.0
+		},
+		"terrainFormulaDifficulties":{
+			"normal":[
+				"OUTPUT = AddHeightMap( PuckShape, 25446.90049, 1000)",
+				"OUTPUT = AddHeightMap( Craters, 12723.45025, 75)",
+				"OUTPUT = AddHeightMap( Perlin, 795.2156404, 5)"
+			]
+		},
+		"textureFormula":[
+			
+		],
+		"verticeSize":2.0,
+		"collider":true,
+               
+       "rocks":
+       {
+           "rockType":"Rock Square",
+           "rockDensity":1.0,
+           "minSize":0.5,
+           "maxSize":2.0,
+           "powerCurve":2.2,
+           "maxAngle":40
+       }
+	},
+	"POST_PROCESSING":{
+		"keys":[
+			{
+				"height":1.0,
+				"shadowIntensity":1.75,
+				"starIntensity":1.0,
+				"hueShift":0.0,
+				"saturation":1.0,
+				"contrast":1.0,
+				"red":1.0,
+				"green":1.0,
+				"blue":1.0
+			}
+		]
+	},
+	"ORBIT_DATA":{
+		"parent":"Uranus",
+		"semiMajorAxis":3440160.0,
+		"eccentricity":0.0,
+		"argumentOfPeriapsis":0.0,
+		"direction":1,
+		"multiplierSOI":4
+	},
+	"ACHIEVEMENT_DATA":{
+		"Landed":true,
+		"Takeoff":true,
+		"Atmosphere":true,
+		"Orbit":true,
+		"Crash":true
+	},
+	"LANDMARKS":[
+		{
+			"name":"Bogle Crater",
+			"angle":25.0,
+			"startAngle":20.0,
+			"endAngle":30.0
+		},
+		{
+			"name":"Lob Crater",
+			"angle":335.0,
+			"startAngle":330.0,
+			"endAngle":340.0
+		},
+		{
+			"name":"Butz Crater",
+			"angle":260.0,
+			"startAngle":255.0,
+			"endAngle":265.0
+		}
+	]
+}

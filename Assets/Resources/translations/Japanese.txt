@@ -1,0 +1,1056 @@
+[None]
+    None=None
+    Font=normal
+
+[General]
+    Cancel=キャンセル
+    Close=閉じる
+
+    On=オン
+    Off=オフ
+
+    Open_Settings_Button=設定
+    Open_Cheats_Button=チート
+    Help=ヘルプ
+
+    Build_Rocket=ロケットを作る
+    Resume_Game=ゲームを再開する
+    Return_To_Main_Menu=メインメニュー
+    Exit_To_Main_Menu=メインメニューに戻る
+
+[Main Menu]
+    Play=プレイ
+
+    Video_Tutorials_OpenButton=動画チュートリアル
+    Video_Orbit=軌道チュートリアル
+    Video_Moon=月チュートリアル
+    Video_Dock=ドッキングチュートリアル
+
+    Development_Preview=開発プレビュー
+    Development_Preview_Explanation=開発プレビューでは、現在開発中の今後のアップデートを紹介しています
+
+    Mod_Loader_OpenButton=MODローダー
+    Download_Mods=MODをダウンロード
+    Open_Mods_Folder=MODフォルダを開く
+
+    Community_OpenButton=コミュニティ
+    Community_Youtube=YouTube
+    Community_Discord=Discord
+    Community_Reddit=Reddit
+    Community_Forums=フォーラム
+
+    Credits_OpenButton=クレジット
+
+    Credits_Text=<Size=70> Štefo Mai Morojna </size>
+    Credits_Text=デザイナー・プログラマー・アーティスト
+    Credits_Text=
+    Credits_Text=<Size=70> Jordi van der Molen </size>
+    Credits_Text=プログラマー
+    Credits_Text=
+    Credits_Text=<Size=70> Chris Christo </size>
+    Credits_Text=プログラマー
+    Credits_Text=
+    Credits_Text=<Size=70> Josh </size>
+    Credits_Text=プログラマー
+    Credits_Text=
+    Credits_Text=<Size=70> Aidan Ginise </size>
+    Credits_Text=プログラマー
+    Credits_Text=
+    Credits_Text=<Size=70> Andrey Onischenko </size>
+    Credits_Text=プログラマー
+    Credits_Text=
+    Credits_Text=<Size=70> Aris Semertzidis </size>
+    Credits_Text=プログラマー
+    Credits_Text=
+    Credits_Text=<Size=70> Davi Vasc </size>
+    Credits_Text=作曲家
+    Credits_Text=
+    Credits_Text=<Size=70> Ashton Mills </size>
+    Credits_Text=作曲家
+
+    First_Time_Playing_Question=Spaceflight Simulator は
+    First_Time_Playing_Question=初めてですか？
+
+    First_Time_Playing_Yes=初めての方
+    First_Time_Playing_No=プレイ経験あり
+
+    Update_Available=新しいアップデートがあります！
+    Update_Available=
+    Update_Available=現在のバージョン：%old%
+    Update_Available=最新のバージョン：%new%
+
+    Update_Confirm=アップデート
+
+    Rate_Title=ゲームの評価やレビューを行っていただけませんか？
+    Rate_Title=
+    Rate_Title=私たちはゲームのクオリティについて真剣に考えており、皆様のフィードバックを参考にゲームを改善します
+    Rate_Title=
+    Rate_Title=レビューがどれだけたくさんあっても、読ませていただきます！
+
+    Rate_Confirm=評価する
+
+    Exit_Button=終了
+    Close_Game=ゲームを終了しますか？
+    Follow_Development=開発をフォロー
+
+[Worlds Menu]
+    Create_New_World_Button=ワールドを作成する
+    World_Delete=ワールドを削除しますか？
+
+# Create menu
+    Create_World_Title=ワールド名
+    Default_World_Name=マイワールド
+    Select_Solar_System=ワールドの太陽系を選択
+
+    Select_Solar_System__NotFound=太陽系が見つかりませんでした：
+    Select_Solar_System__NotFound=%system%
+    Select_Solar_System__NotFound=
+    Select_Solar_System__NotFound=新しい太陽系を選択
+
+    Default_Solar_System=太陽系（デフォルト）
+    Custom_Solar_System=%name%（カスタム）
+
+# World info
+    World_Mode_Name=モード: %value%
+    Mode_Sandbox=サンドボックス
+    Mode_Challenge=チャレンジ
+    Mode_Career=キャリア
+
+    Allow_Cheats_Name=チートを許可: %value%
+    Allow_Cheats_Label=チートを許可
+
+    Allow_Quicksaves_Name=クイックセーブを許可: %value%
+    Allow_Quicksaves_Label=クイックセーブを許可
+
+    World_Difficulty_Name=難易度: %value%
+    Difficulty_Easy=簡単
+    Difficulty_Normal=標準
+    Difficulty_Hard=ハード
+    Difficulty_Medium=中級
+    Difficulty_Extreme=極限
+    Difficulty_Realistic=リアル
+
+    World_SolarSystem_Name=太陽系：%value%
+
+    Last_Played=前回のプレイ：%value%前
+    Just_Played=前回のプレイ：少し前
+    Time_Played=プレイ時間：%value%
+
+[World Create Menu]
+    World_Create_Title=ワールド作成
+    World_Name_Label=ワールド名:
+    Solar_System_Label=太陽系:
+    Mode_Label=モード:
+    Difficulty_Label=難易度:
+
+[Teleport Menu]
+    Teleport_Cheat=テレポート
+    Teleport_Action=テレポート
+    Planet_Select=天体:
+    Surface_Teleport_Type=地表
+    Orbit_Teleport_Type=軌道
+    Teleport_Longitude=経度:
+    Teleport_Height=高度 (%unit%):
+    Teleport_Orbit_Prograde=順行
+    Teleport_Orbit_Retrograde=逆行
+
+[Saving]
+# Blueprint stuff
+    Blueprints_Menu_Title=設計図
+    Unnamed_Blueprint=名前がない設計図
+    Save_Blueprint=設計図をセーブする
+    Load_Blueprint=設計図をロードする
+    Cannot_Save_Empty_Build=空白の設計図をセーブすることはできません
+
+# Quicksave stuff
+    Quicksaves_Menu_Title=クイックセーブ
+    Unnamed_Quicksave=名前がないクイックセーブ
+    Create_Quicksave=クイックセーブを作成する
+    Load_Quicksave=クイックセーブをロードする
+
+# Save and load menus
+    Save=セーブ
+    Load=ロード
+    Import=インポート
+    Delete=削除
+    Rename=名前を変える
+    Create=作成
+    Delete_File_With_Type=%filename% %filetype%を削除
+
+# In progress
+    Saving_In_Progress=セーブ中…
+    Loading_In_Progress=ロード中…
+    Importing_In_Progress=インポート中...
+
+# filetype (injected)
+    Blueprint{0}=設計図
+    Blueprint{1}=設計図
+    Blueprint{2}=設計図
+    Quicksave{0}=クイックセーブ
+    Quicksave{1}=クイックセーブ
+    Quicksave{2}=クイックセーブ
+
+# Ask overwrite menu
+    File_Already_Exists=この名前の%filetype{1}%は既に存在しています
+    Overwrite_File=%filetype{1}%を上書きする
+    New_File=新しい%filetype{1}%
+
+# Load failure
+    Load_Failed=%filetype{1}%を%filepath%からロードすることができませんでした
+
+[Purchasing]
+    Open_Shop_Menu=拡張機能
+    Open_Shop_Menu_2=ショップを開く
+    Expansions_List_Title=拡張＆パック
+    Bundles_List_Title=バンドル
+    Parts_Expansion=部品の拡張
+    Expand_View_Button=表示拡大
+    Redstone_Atlas_Pack=レッドストーン・アトラスパック
+    Skins_Expansion=スキンの拡張
+    Gas_Giants_Expansion=ガス巨星拡張パック
+    Ice_Giants_Expansion=氷の巨星拡張パック
+    Cheats_Expansion=チート
+    Infinite_Area_Expansion=無限建造エリア
+    Builder_Bundle=ビルダーバンドル
+    Sandbox_Bundle=サンドボックスバンドル
+    Full_Bundle=フルバンドル
+    Upgrade_To_Full_Bundle=フルバンドルにアップグレード
+    Most_Popular_Purchase=一番人気！
+    No_Connection=[接続なし]
+
+    Mac_Full_Version=フルバージョン
+    View_Part_Expansion=拡張を表示
+
+    Not_All_Parts_Are_Owned_Full_Version=すべてのパーツを所持していません
+    Not_All_Parts_Are_Owned_Full_Version=所持していないパーツは無効化されました
+    Not_All_Parts_Are_Owned_Full_Version=
+    Not_All_Parts_Are_Owned_Full_Version=パーツ拡張を表示しますか？
+
+    More_Parts=さらなる部品…
+    More_Skins=さらなるスキン…
+    Cannot_Use_Cheats_In_Career=チートはサンドボックスモードの世界でのみ使用できます
+    Get_Infinite_Build_Area_Button=無限建築エリアを解放
+    Get_Cheats_Expansion_Button=チート拡張を解放
+
+    Buy_Product=%product% %price%を購入する
+
+    Timed_Sale_Text=%product_name% -%sale_percent%
+    Timed_Sale_Text=%time_left%
+
+    Time_Upgrade_Text=%product_name%にアップグレード -%sale_percent%
+    Time_Upgrade_Text=%time_left%
+
+    Purchase_Thanks_Msg=%product%を購入しました
+    Purchase_Thanks_Msg=
+    Purchase_Thanks_Msg=ご購入いただき、ありがとうございます
+    Purchase_Thanks_Msg=さあ、星々を探検しましょう！
+
+    Owned=%product%（所有）
+    Restore_Open=復元する
+
+# Parts Expansion
+    PartsExpansion_Tanks=多種多様な燃料タンク！
+    PartsExpansion_Engines=重厚なリフトエンジン！
+    PartsExpansion_Parts=あらゆる形状・サイズの部品！
+
+    PartsExpansion_Build=ゆったりとした製造スペース
+    PartsExpansion_Build=あなたの独創性を現実に！
+
+# Skins Expansion
+    SkinsExpansion_Tanks=様々なスキンで部品をペイント！
+    SkinsExpansion_Interstages=中間機体からノーズコーンまでの
+    SkinsExpansion_Nosecones=すべてをカラーリング
+    SkinsExpansion_Fairings=そしてフェアリングも
+
+# Planets Expansion
+    PlanetsExpansion_Jupiter=木星とその4つの衛星を探検しよう！
+    PlanetsExpansion_Saturn=土星、その壮観なリングと多様な衛星を訪れよう！
+    PlanetsExpansion_SaturnMoons=タイタンのメタンの海へ着水し、エンケラドゥスの間欠泉を目撃しよう！
+
+    PlanetsExpansion_Uranus=氷の巨星ウラヌスとその険しい衛星を発見しよう。
+    PlanetsExpansion_Uranus=ミランダのそびえる断崖やアリエルの氷原を探検しよう！
+
+    PlanetsExpansion_Neptune=遠方の氷の巨星海王星へ赴き、捕獲された衛星トリトンを訪れよう！
+
+    PlanetsExpansion_Pluto=冥王星とその伴星カロンを訪れよう。
+    PlanetsExpansion_Pluto=これら遠く冷たい世界の氷の大地や山々に着陸しよう！
+
+# Full bundle
+    FullBundle_Description=すべての拡張を割引価格で手に入れよう！
+
+    GoogleSignIn=サインイン
+    GoogleSignOut=サインアウト
+    SignInForPurchaseRecovery=購入を復元するためサインイン
+    CurrentGoogleAcc=アカウント: %email%
+    RecoveredPurchases=復元された購入履歴:
+    PurchaseAddId=IDを追加
+    PurchaseAlreadyRegistered=この購入IDはすでに登録済みです。
+    OrderNotFound=購入が見つかりませんでした。IDが正しいことを確認してください。
+
+    OrderNotProcessed=この購入は正常に処理されていません。
+    OrderNotProcessed=払い戻しされた可能性があります。
+
+    PurchaseNotConsumed=この購入は正常に機能しているはずで、請求することはできません。
+    PurchaseNotConsumed=通常の復元オプションをお試しください。
+
+    RestoredSuccessfully=この購入は正常に機能しているはずで、請求することはできません。
+    RestoredSuccessfully=通常の復元オプションをお試しください。
+
+[Sharing]
+    Share_Button=設計図を共有
+    Upload_Blueprint_PC=設計図をアップロード
+    Download_Blueprint_PC=設計図をダウンロード
+    Share_Button_PC=共有
+    Download_Confirm=ダウンロード
+    URL_Field_TextBox=設計図URL
+    Empty_Upload=空の設計図はアップロードできません
+    Uploading_Message=アップロード中...
+    Upload_Fail=設計図のアップロードに失敗しました
+    Copied_URL_To_Clipboard=設計図のURLをクリップボードにコピーしました
+    Sharing_Enter_Prompt=設計図をロードするワールドを選択してください
+    Must_Create_World_Download_BP=設計図をダウンロードするにはワールドを作成する必要があります
+    Confirm_Download_Button=設計図をダウンロード
+    Downloading_Message=ダウンロード中...
+    Download_Fail=設計図のダウンロードに失敗しました
+    URL_Invalid=無効な設計図URL
+    Sharing_Connect_Fail=共有サーバーに接続できませんでした
+
+[Settings Mobile]
+    Music_Name=音楽
+    Sound_Name=サウンド
+    Screen_Rotation_Name=画面回転
+    FPS_Name=FPS
+    Language_Name=言語
+    Menu_Scale=インターフェーススケール
+    Menu_Opacity=インターフェース不透明度
+    Shakes_Name=カメラ揺れ
+    Orbit_Line_Count=軌道線数
+    Anti_Aliasing=アンチエイリアシング
+    Set_Save_Location=保存先を設定
+    Change_Save_Location=保存先を変更
+    Open_Save_Location=保存先を開く
+
+    Current_Save_Location=現在の保存先：
+    Current_Save_Location=%path%
+
+[Cheats]
+    Infinite_Build_Area_Name=無限の組み立てエリア
+    Part_Clipping_Name=部品クリッピング
+    Infinite_Fuel_Name=無限燃料
+    No_Atmospheric_Drag_Name=大気抵抗なし
+    No_Collision_Damage_Name=衝突ダメージなし
+    No_Gravity_Name=重力なし
+    No_Heat_Damage_Name=熱ダメージなし
+    No_Burn_Marks_Name=燃焼痕なし
+    Refill_Fuel_Tanks=燃料タンク補充
+    Refilled_Tanks=すべての燃料タンクを補充しました
+    Unlock_Cheats_Button=チートをアンロック
+
+    Unlock_Cheats_Warning=チートを有効にすると、チャレンジワールドがサンドボックスワールドに変換されます。
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=この変更は元に戻せません。
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=続行してもよろしいですか？
+
+[Tutorials]
+
+    Tut_Drag_And_Drop=部品をドラッグ＆ドロップして
+    Tut_Drag_And_Drop=ロケットを組み立てましょう
+
+    Tut_Part_Info=クリックして
+    Tut_Part_Info=部品情報を表示
+
+    Tut_Use_Part=エンジンをクリックして点火しよう！
+    Tut_Use_Part=（パーツはクリックで操作できます）
+
+    Tut_Retry=ロケットを改造して
+    Tut_Retry=再発射しますか？
+
+    Tut_Ignition=点火！
+
+    Tut_Throttle=スロットルを
+    Tut_Throttle=100%に合わせる
+
+    Tut_Double_Click=ダブルクリックで接続された
+    Tut_Double_Click=全パーツを選択
+
+    Tut_Symmetry_Mode=対称モード
+
+    Tut_Area_Select=押し続けてからドラッグで
+    Tut_Area_Select=範囲選択
+
+    Tut_Stages=ステージを使うと
+    Tut_Stages=複数のパーツを同時に作動できます
+
+    Tut_Parachute=フライト終了時にパラシュートを使って
+    Tut_Parachute=乗組員を安全に着地させよう
+
+    Tut_Capsule=小型カプセルで
+    Tut_Capsule=中に宇宙飛行士が1名入っています
+
+    Tut_Separator=ステージ分離器を使って
+    Tut_Separator=燃料切れ時にステージを分離します
+
+    Tut_Fuel_Tanks=燃料タンク
+    Tut_Rocket_Engines=ロケットエンジン
+    Tut_Example_Rockets=ロケットの例
+    Tut_Infinite_Area=チートで無限エリアを有効にできます
+
+    Tut_No_Fuel_Source=エンジンに
+    Tut_No_Fuel_Source=燃料供給源がありません
+
+[Hub]
+    Funds_Text=資金: %funds%
+    Go_To_Space_Center=宇宙センター
+    Exit_To_Space_Center=宇宙センターに戻る
+    Research_And_Development=研究開発 %complete%/%total%
+    Challenges_Info=チャレンジ: %complete%/%total%
+    Challenges_Button=チャレンジ: %complete%/%total%
+    Challenges_Title=チャレンジ:
+
+    Challenges_Completed=<size=55>チャレンジ完了:</size>
+    Challenges_Completed=%challenge%
+
+    This_Is_Challenging_Game=これは忍耐と根気を必要とする
+    This_Is_Challenging_Game=難しいゲームです
+
+    Rocket_Science_Is_Hard=ロケット工学は難しい
+    Dont_Give_Up=諦めずに挑戦し続ければ、きっと成功します！
+    New_Part_Unlock_Available=新しいパーツがアンロック可能です
+    Insufficient_Funds=資金不足
+
+[Build]
+    Build_New_Rocket=新しいロケットを作る
+    New=新規
+    Expand_Last_Rocket=続きを製作
+
+    Not_All_Parts_Owned=すべてのパーツを所持していません
+    Not_All_Parts_Owned=所持していないパーツは無効化されました
+    Not_All_Parts_Owned=
+    Not_All_Parts_Owned=フル版を表示しますか？
+
+    Symmetry_On=左右対称：オン
+    Symmetry_Off=左右対称：オフ
+
+    Interior_View_On=内部ビュー: オン
+    Interior_View_Off=内部ビュー: オフ
+
+    Launch_Button=発射
+    Move_Rocket_Button=ロケットを動かす
+
+# Clear build area
+    Clear_Warning=クリアしますか？
+    Clear_Confirm=クリア
+    Auto_Detach_Capsule=カプセル自動分離
+
+# Launch warnings
+    Warnings_Title=警告:
+    Missing_Capsule=ロケットにカプセルがありません
+    Missing_Parachute=ロケットにパラシュートがありません
+    Missing_Heat_Shield=あなたのロケットには耐熱シールドがありません
+    Missing_Fuel_Popup=燃料源がありません
+
+    Too_Heavy=離陸するにはロケットが重すぎます
+    Too_Heavy=
+    Too_Heavy=
+    Too_Heavy=重量を減らすか、より強力なエンジンを使用してください
+
+    Launch_Anyway_Button=それでも発射する
+
+    Launch_Horizontally_Ask=水平に打ち上げますか？
+    Launch_Horizontally_Confirm=水平打ち上げ
+    Launch_Vertically_Confirm=垂直打ち上げ
+
+# Example rockets
+    Example_Rockets_OpenMenu=ロケットの例
+    Basic_Rocket=普通のロケット
+    Stages=ステージ
+    Ideal_Stages=理想的なステージ
+    Lander=ランダー
+
+[Map]
+    Toggle_Map_Button=地図
+    Escape=脱出
+    Encounter=遭遇
+    Rendezvous=合流
+    Transfer=転送時間
+
+[Game]
+    Throttle_On=オン
+    Throttle_Off=オフ
+    Ignition=点火
+    RCS=RCS
+    Rocket_Has_No_RCS=ロケットにRCSスラスターがありません
+
+# Game supports screen rotation, we split into 2 lines in vertical mode
+    Height_Terrain_Vertical=高さ（地形）：
+    Height_Terrain_Vertical=
+    Height_Terrain_Vertical=%height%
+
+    Height_Vertical=高さ：
+    Height_Vertical=
+    Height_Vertical=%height%
+
+    Velocity_Vertical=速度：
+    Velocity_Vertical=
+    Velocity_Vertical=%speed%
+
+    Velocity_Relative_Vertical=速度 (相対):
+    Velocity_Relative_Vertical=
+    Velocity_Relative_Vertical=%speed%
+
+    Distance_Relative_Vertical=距離 (相対):
+    Distance_Relative_Vertical=
+    Distance_Relative_Vertical=%distance%
+
+    Angle_Vertical=角度：
+    Angle_Vertical=
+    Angle_Vertical=%angle% / %targetAngle%
+
+    Height_Terrain_Horizontal=高さ（地形）：%height%
+    Height_Horizontal=高さ：%height%
+    Velocity_Horizontal=速度：%speed%
+    Velocity_Relative_Horizontal=速度 (相対): %speed%
+    Distance_Relative_Horizontal=距離 (相対): %distance%
+    Angle_Horizontal=角度：%angle% / %targetAngle%
+
+    Relative_Velocity_Arrow=相対速度
+    Relative_Velocity_Arrow=%velocity%
+
+    Side_Velocity_Arrow=横方向速度
+    Side_Velocity_Arrow=%velocity%
+
+    Forward_Velocity_Arrow=距離
+    Forward_Velocity_Arrow=%distance%
+    Forward_Velocity_Arrow=
+    Forward_Velocity_Arrow=速度
+    Forward_Velocity_Arrow=%velocity%
+
+[Failure menu]
+    Failure_Cause=失敗原因:
+    Failure_Crash_Into_Rocket=別のロケットに衝突しました
+    Failure_Crash_Into_The_Ocean=海に墜落しました
+    Failure_Burn_Up=再突入時に燃え尽きました
+
+[Dynamic_Planet_Specific]
+    Failure_Crash_Into_Terrain=%planet{1}%の地表に衝突
+    LandAndReturn_Title=%planet{0}%着陸
+    LandAndReturn=%planet{0}%の地表に着陸し、安全に帰還する
+    Survived_Reentry=%planet{3}%大気圏に再突入、最高温度 %temperature%
+
+    Reached_Low_Orbit=%planet{0}%低軌道に到達
+    Reached_High_Orbit=%planet{0}%高軌道に到達
+    Descend_Low_Orbit=%planet{0}%低軌道へ降下
+    Capture_Low_Orbit=%planet{0}%低軌道に捕捉
+    Capture_High_Orbit=%planet{0}%高軌道に捕捉
+
+    Entered_Lower_Atmosphere=%planet{3}%下層大気圏に突入
+    Entered_Upper_Atmosphere=%planet{3}%の上層大気に突入
+    Left_Lower_Atmosphere=%planet{3}%の上層大気に到達
+    Left_Upper_Atmosphere=%planet{3}%の大気圏を脱出
+
+    Landed=%planet{1}%の表面に着陸
+
+    Landed_At_Landmark=%planet{1}%の表面に着陸
+    Landed_At_Landmark=<size=55>場所: %landmark%</size>
+
+    Landed_At_Landmark__Short=%planet{1}%の表面に着陸
+    Landed_At_Landmark__Short=- %landmark% -
+
+    Crashed_Into_Terrain=%planet{1}%の表面に墜落
+
+    Entered_SOI=%planet{1}%の勢力圏に入った
+    Escaped_SOI=%planet{1}%の勢力圏を脱出
+
+    Docked_Suborbital=%planet{1}%の準軌道にドッキング
+    Docked_Orbit_Low=低%planet{0}%軌道にドッキング
+    Docked_Orbit_Transfer=%planet{1}%の遷移軌道にドッキング
+    Docked_Orbit_High=高%planet{0}%軌道にドッキング
+    Docked_Escape=%planet{1}%の脱出軌道にドッキング
+    Docked_Surface=%planet{1}%の表面にドッキング
+
+    Recover_Home=%planet{1}%へ無事帰還
+
+[End mission menu]
+    Recover_Rocket=回収
+    Destroy_Rocket=破壊
+    Debris_Recover=残骸を回収
+    Debris_Destroy=残骸を破壊
+    Debris_Recover_Title=残骸を回収しますか？
+    Debris_Destroy_Title=残骸を破壊しますか？
+    View_Mission_Log=飛行ログを表示
+
+# Restart menu
+    Restart_Mission_To_Launch_Warning=警告:
+    Restart_Mission_To_Launch_Warning=これは前回の打ち上げ以降のすべての進行状況を元に戻します
+
+    Restart_Mission_To_Build_Warning=警告:
+    Restart_Mission_To_Build_Warning=これは前回の打ち上げ以降のすべての進行状況を元に戻します
+
+    Restart_Mission_To_Launch=打ち上げに戻す
+    Restart_Mission_To_Build=建造に戻す
+    Revert_30_Secs=30秒戻す
+    Revert_3_Min=3分戻す
+
+# End mission menu
+    End_Challenges_Title=チャレンジ:
+    End_Logs_Title=ミッションログ:
+    Continue_To_Log=続行
+    Back_To_Challenges=戻る
+
+# Clear space junk/debris
+    Clear_Debris_Warning=残骸をクリアしますか？
+    Clear_Debris_Warning=
+    Clear_Debris_Warning=これにより、制御不能なすべてのロケットが削除されます
+
+    Clear_Debris_Confirm=残骸をクリア
+
+# Select menu
+    Navigate_To=移動
+    End_Navigation=移動を終了
+    Focus=フォーカス
+    Unfocus=フォーカス解除
+    Track=追跡
+    Stop_Tracking=追跡停止
+    Switch_To=切り替え
+
+[Rocket]
+    Default_Rocket_Name=ロケット
+    No_Control_Msg=制御なし
+
+[Timewarp]
+    Msg_Timewarp_Speed=%speed%倍加速
+
+    Cannot_Timewarp_Below_Basic=%height%以下ではタイムワープできません
+    Cannot_Timewarp_Below=%height%以下ではタイムワープできません
+    Cannot_Timewarp_While_Moving_On_Surface=地表移動中はタイムワープできません
+    Cannot_Timewarp_While_Moving_Water=水中移動中は%speed%倍より速くタイムワープできません
+    Cannot_Timewarp_While_Accelerating=加速中はタイムワープできません
+    Cannot_Use_Part_While_Timewarping=タイムワープ中は%part{1}%を使用できません
+    Cannot_Turn_While_Timewarping=タイムワープ中は旋回できません
+
+    Timewarp_To_Button=ここでタイムワープ
+
+[Units]
+    Thrust_To_Weight_Ratio=推力 / 重量：%value%
+    Mass=質量：%value%トン
+    Density=密度：%value%
+    Thrust=推力：%value%トン
+    Burn_Time=燃焼時間：%value%秒
+    Efficiency=効率：%value% Isp
+    Mass_Unit=t
+    Meter_Unit=m
+    Km_Unit=km
+    Meter_Per_Second_Unit=m/s
+
+[Timestamps]
+    Second_Short=%value%秒
+    Minute_Short=%value%分
+    Hour_Short=%value%時間
+    Day_Short=%value%日
+
+[Resource Types]
+    Solid_Fuel{0}=固体燃料
+    Solid_Fuel{1}=固体燃料
+    Liquid_Fuel{0}=液体燃料
+    Liquid_Fuel{1}=液体燃料
+
+[Resource Uses]
+    Resource_Bars_Title=%resource_name{0}%:
+    Info_Resource_Amount=%resource{0}%： %amount%
+    Msg_No_Resource_Source=%resource{1}%ソースなし
+    Msg_No_Resource_Left=%resource{1}%不足
+
+[Part Categories]
+    Basic_Parts=通常
+    Six_Wide_Parts=6ワイド
+    Eight_Wide_Parts=8ワイド
+    Ten_Wide_Parts=10ワイド
+    Twelve_Wide_Parts=12ワイド
+    Engine_Parts=エンジン
+    Aerodynamics_Parts=空気力学
+    Fairings_Parts=フェアリング
+    Structural_Parts=構造
+    Other_Parts=その他
+    Redstone_Atlas=レッドストーンアトラス
+    Boosters=ブースター
+
+[Part Names]
+    Capsule_Name{0}=カプセル
+    Capsule_Name{1}=カプセル
+    Probe_Name{0}=プローブ
+    Probe_Name{1}=プローブ
+    Parachute_Name{0}=パラシュート
+    Parachute_Name{1}=パラシュート
+
+    Kolibri_Engine_Name{0}=コリブリエンジン
+    Kolibri_Engine_Name{1}=コリブリエンジン
+    Hawk_Engine_Name{0}=ホークエンジン
+    Hawk_Engine_Name{1}=ホークエンジン
+    Valiant_Engine_Name{0}=バリアントエンジン
+    Valiant_Engine_Name{1}=バリアントエンジン
+    Titan_Engine_Name{0}=タイタンエンジン
+    Titan_Engine_Name{1}=タイタンエンジン
+    Frontier_Engine_Name{0}=フロンティアエンジン
+    Frontier_Engine_Name{1}=フロンティアエンジン
+    Peregrine_Engine_Name=ペレグリン エンジン
+    Ion_Engine_Name{0}=イオンエンジン
+    Ion_Engine_Name{1}=イオンエンジン
+    RCS_Thruster_Name{0}=RCSスラスター
+    RCS_Thruster_Name{1}=RCSスラスター
+
+    Solid_Rocket_Booster=固体燃料ロケットブースター
+
+    Fuel_Tank_Name{0}=燃料タンク
+    Fuel_Tank_Name{1}=燃料タンク
+    Separator_Name{0}=セパレーター
+    Separator_Name{1}=セパレーター
+    Side_Separator_Name{0}=サイドセパレーター
+    Side_Separator_Name{1}=サイドセパレーター
+    Structural_Part_Name{0}=構造部品
+    Structural_Part_Name{1}=構造部品
+    Landing_Leg_Name{0}=降着装置
+    Landing_Leg_Name{1}=降着装置
+    Aerodynamic_Nose_Cone_Name{0}=空力ノーズコーン
+    Aerodynamic_Nose_Cone_Name{1}=空力ノーズコーン
+    Aerodynamic_Fuselage_Name{0}=空力胴体
+    Aerodynamic_Fuselage_Name{1}=空力胴体
+    Fairing_Name{0}=フェアリング
+    Fairing_Name{1}=フェアリング
+    Rover_Wheel_Name{0}=ローバーホイール
+    Rover_Wheel_Name{1}=ローバーホイール
+    Docking_Port_Name{0}=ドッキングポート
+    Docking_Port_Name{1}=ドッキングポート
+    Solar_Panel_Name{0}=ソーラーパネル
+    Solar_Panel_Name{1}=ソーラーパネル
+    Battery_Name{0}=バッテリー
+    Battery_Name{1}=バッテリー
+    RTG_Name{0}=RTG
+    RTG_Name{1}=RTG
+    Heat_Shield_Name=耐熱シールド
+    Fuel_Pipe_Name=燃料パイプ
+    A_7_Engine_Name=A-7 エンジン
+    Side_Cover_Name=サイドカバー
+    Cover_name=カバー
+    Fuselage_Name=胴体
+    LR_89_5_Engine_Name=LR-89-5 エンジン
+    LR_105_5_Engine_Name=LR-105-5 エンジン
+    Adapter_Name=アダプター
+    Engine_Base_Name=エンジンベース
+    Retro_Pack_Name=レトロパック
+    LES_Name=打ち上げ脱出システム
+
+[Part Descriptions]
+    Capsule_Description=宇宙飛行士を1人乗せられる小型のカプセル
+    Probe_Description=片道ミッション用の無人プローブ
+    Parachute_Description=着陸用のパラシュート
+    Fuel_Tank_Description=液体燃料と液体酸素を搭載できる燃料タンク
+    Separator_Description=何もないステージを切り離すための縦型セパレーター
+    Side_Separator_Description=サイドブースターを切り離すための横型セパレーター
+    Landing_Leg_Description=衛星や惑星に降り立つための格納・展開可能な降着装置
+    Structural_Part_Description=軽量かつ頑丈な構造部品
+    Hawk_Engine_Description=主にロケットの第1ステージで用いられる高推力の低効率エンジン
+    Titan_Engine_Description=主にロケットの第1ステージで用いられる高推力の低効率エンジン
+    Valiant_Engine_Description=高効率、低推力。高推力が優先されない宇宙空間で用いられる
+    Frontier_Engine_Description=高効率、低推力。高推力が優先されない宇宙空間で用いられる
+    Kolibri_Engine_Description=ランダー用の小型エンジン
+    Ion_Engine_Description=非常に高効率な低推力エンジン
+    RCS_Thruster_Description=ドッキング用の指向性小型スラスター
+
+    Booster_Description=高い推力を持つが、効率は低い
+    Booster_Description=一度点火するとオフにしたりスロットルを調整したりできない
+
+    Aerodynamic_Nose_Cone_Description=サイドブースターの空気力学を改善するための空力ノーズコーン
+    Aerodynamic_Fuselage_Description=エンジンを覆うための空力胴体
+    Fairing_Description=ペイロードを包み込むための空力フェアリング
+    Battery_Description=蓄電用のバッテリー
+    Solar_Panel_Description=展開時に電力を生成するソーラーパネル
+    RTG_Description=放射性同位体熱電気転換器（RTG）
+    Rover_Wheel_Description=惑星の表面を移動するためのローバーホイール
+    Docking_Port_Description=2つの乗物を連結するためのドッキングポート
+    Heat_Shield_Description=大気圏再突入時に機体を保護するための耐熱シールド
+    Fuel_Pipe_Description=燃料を移送するためのパイプ
+
+[Modules]
+    Torque_Module_Torque=トルク：%value%kN
+    Separation_Force=離脱力：%value%kN
+    Magnet_Force=磁力: %value%kN
+
+    Max_Heat_Tolerance=耐熱性: %temperature%
+
+    State_On{0}=オン
+    State_Off{0}=オフ
+
+    Engine_Module_State=エンジン%state{0}%
+    Engine_On_Label=エンジンオン
+    Gimbal_On_Label=ジンバル有効
+
+    Booster_On=ブースター：オン
+    Booster_Off=ブースター：オフ
+    Cannot_Ignite_Covered_Booster=カバーされたブースターは点火できません
+    Booster_Cannot_Be_Off=固体燃料ブースターは一度点火すると停止できません
+
+    Msg_RCS_Module_State=RCS %state{0}%
+
+    Wheel_Module_State=ローバーホイール %state{0}%
+    Wheel_On_Label=ホイールオン
+
+    Panel_Expanded=拡張中
+    Landing_Leg_Expanded=展開中
+
+    Detach_Edges_Label=エッジを分離
+    Adapt_To_Tanks_Label=燃料タンクに適合
+
+    Info_Parachute_Max_Height=最大展開高：%height%
+    Msg_Cannot_Deploy_Parachute_In_Vacuum=真空中ではパラシュートを展開できません
+    Msg_Cannot_Deploy_Parachute_Above=%height%以上ではパラシュートを展開できません
+    Msg_Cannot_Fully_Deploy_Above=%height%以上ではパラシュートを完全に展開できません
+    Msg_Cannot_Deploy_Parachute_While_Faster=%velocity%以上で移動中はパラシュートを展開できません
+    Msg_Cannot_Deploy_Parachute_While_Not_Moving=移動していないときはパラシュートを展開できません
+    Msg_Cannot_Deploy_Parachute_Under_Water=水中ではパラシュートを展開できません
+    Msg_Parachute_Half_Deployed=パラシュート半展開中
+    Msg_Parachute_Fully_Deployed=パラシュート全展開中
+    Msg_Parachute_Cut=パラシュート切断
+
+[Part Pick Categories]
+# Part Categories in Pick Part Menu
+    Part_Pick_Category_Aero=空力
+    Part_Pick_Category_Parachutes=パラシュート
+    Part_Pick_Category_Engines=エンジン
+    Part_Pick_Category_Structural=構造
+    Part_Pick_Category_Utility=ユーティリティ
+    Part_Pick_Category_Control=制御
+    Part_Pick_Category_Landing=着陸
+    Part_Pick_Category_Electricity=電力
+
+    Part_Pick_Category_Fuel=燃料
+    Part_Pick_Category_Fuel=タンク
+
+    Part_Pick_Category_Fairings=フェアリング
+    Part_Pick_Category_Wheels=車輪
+    Part_Pick_Category_Docking=ドッキング
+
+    Part_Pick_Category_Heat_Protection=耐熱
+    Part_Pick_Category_Heat_Protection=シールド
+
+    Part_Pick_Category_Staging=ステージング
+    Part_Pick_Category_Mounts=マウント
+
+[Planets]
+    Sun{0}=太陽
+    Sun{1}=太陽
+    Sun{2}=太陽
+    Mercury{0}=水星
+    Venus{0}=金星
+    Earth{0}=地球
+    Earth{1}=地球
+    Earth{2}=地球
+    Earth{3}=地球
+    Moon{0}=月
+    Moon{1}=月
+    Moon{2}=月
+    Near_Earth_Asteroid{0}=捕獲された小惑星
+    Mars{0}=火星
+    Phobos{0}=フォボス
+    Deimos{0}=ダイモス
+    Ceres{0}=ケレス
+    Jupiter{0}=木星
+    Jupiter{1}=木星
+    Jupiter{2}=木星
+    Jupiter{3}=木星
+    Europa{0}=エウロパ
+    Ganymede{0}=ガニメデ
+    Io{0}=イオ
+    Callisto{0}=カリスト
+    Thebe{0}=テベ
+    Saturn{0}=土星
+    Pan{0}=パン
+    Enceladus{0}=エンケラドゥス
+    Iapetus{0}=イアペトゥス
+    Titan{0}=タイタン
+    Rhea{0}=レア
+    Tethys{0}=テティス
+    Dione{0}=ディオネ
+    Mimas{0}=ミマス
+    Uranus{0}=天王星
+    Miranda{0}=ミランダ
+    Ariel{0}=アリエル
+    Titania{0}=ティターニア
+    Umbriel{0}=ウンブリエル
+    Oberon{0}=オベロン
+    Puck{0}=パック
+    Neptune{0}=海王星
+    Proteus{0}=プロテウス
+    Triton{0}=トリトン
+    Naiad{0}=ナイアド
+    Pluto{0}=冥王星
+    Charon{0}=カロン
+    Nix{0}=ニクス
+
+[Landmarks]
+    Sea_of_Tranquility=静かの海
+    Sea_of_Serenity=晴れの海
+    Ocean_of_Storms=嵐の大洋
+    Copernicus_Crater=コペルニクス・クレーター
+    Tycho_Crater=ティコ・クレーター
+
+    Olympus_Mons=オリンポス山
+    Valles_Marineris=マリネリス峡谷
+    Gale_Crater=ゲール・クレーター
+    Hellas_Planitia=ヘラス平原
+    Arcadia_Planitia=アルカディア平原
+    Utopia_Planitia=ユートピア平原
+    Jezero_Crater=ジェゼロ・クレーター
+
+    Stickney_Crater=スティックニークレーター
+
+    Voltaire_Crater=ヴォルテールクレーター
+    Swift_Crater=スウィフトクレーター
+
+    Atalanta_Planitia=アタランタ平原
+    Lavinia_Planitia=ラビニア平原
+
+    Caloris_Planitia=カロリス平原
+    Borealis_Planitia=ボレアリス平原
+    Maxwell_Montes=マクスウェル山
+
+    Laica_Crater=ライカ・クレーター
+    Kachina_Chasmata=カチナ峡谷
+
+    Urvara_Crater=ウルヴァラ・クレーター
+    Kerwan_Crater=ケルワン・クレーター
+
+    Bosphorus_Regio=ボスポラス地域
+    Colchis_Regio=コルキス地域
+    Chalybes_Regio=カリベス地域
+
+    Conamara_Chaos=コナマラ・カオス
+
+    Galileo_Regio=ガリレオ地域
+
+    Equatorial_Ridge=赤道隆起
+
+    Verona_Rupes=ヴェローナ断崖
+    Arden_Corona=アーデン・コロナ
+    Elsinore_Corona=エルシノア・コロナ
+
+    Mommur_Chasma=モムル・カズマ
+
+    Wunda_Crater=ウンダクレーター
+    Vuver_Crater=ヴーヴァークレーター
+    Skynd_Crater=スキンドクレーター
+
+    Telemachus=テレマコス
+    Ithaca_Chasma=イタカ・カズマ
+
+    Bogle_Crater=ボーグル・クレーター
+    Lob_Crater=ロブ・クレーター
+    Butz_Crater=バッツ・クレーター
+
+    Palatine_Chasmata=パラティン峡谷
+    Evander_Crater=エヴァンダー・クレーター
+
+    Tirawa_Crater=ティラワ・クレーター
+
+    Tiger_Stripes=タイガーストライプ
+
+    Senkyo_Ocean=センキョウ海
+    Fensal_Ocean=フェンサル海
+    Shangri_La_Ocean=シャングリラ海
+
+    Bona_Chasma=ボナ峡谷
+
+    Pharos_Crater=ファロス・クレーター
+
+    Guttae=グッタイ
+
+    Herschel_Crater=ハーシェル・クレーター
+
+    Sputnik_Planitia=スプートニク平原
+
+    Serenity_Chasma=セレニティ峡谷
+    Mordor_Macula=モルドール斑
+
+    Metztli_Crater=メツトリ・クレーター
+
+    Zethus_Crater=ゼトゥス・クレーター
+
+[Challenges]
+    Liftoff_Title=打ち上げ
+    Liftoff=打ち上げて安全に着陸する
+
+    Reach10km_Title=10kmに到達
+    Reach10km=10kmに到達し、安全に着陸する
+
+    ReachSpace_Title=宇宙に到達
+    ReachSpace=%height%に到達し、再突入を生き残り、安全に着陸する
+
+    Land100kmDownrange_Title=100km遠方に着陸
+    Land100kmDownrange=発射台から少なくとも100km離れた場所に着陸する
+
+    ReachLowEarthOrbit_Title=低地球軌道に到達
+    ReachLowEarthOrbit=低地球軌道に到達し、安全に着陸する
+
+    ReachHighEarthOrbit_Title=高地球軌道に到達
+    ReachHighEarthOrbit=高地球軌道に到達し、安全に着陸する
+
+    MoonOrbit_Title=月軌道
+    MoonOrbit=低月軌道に投入し、安全に帰還する
+
+    MoonTour_Title=月周遊
+    MoonTour=3つの異なる地点に着陸し、安全に帰還する
+
+    AsteroidImpact_Title=小惑星衝突
+    AsteroidImpact=捕獲した小惑星の地表に200m/s以上の速度で衝突する
+
+    MarsGrandTour_Title=火星グランドツアー
+    MarsGrandTour=火星、フォボス、ダイモスに一度の飛行で着陸し、安全に帰還する
+
+    VenusLanding_Title=金星着陸
+    VenusLanding=厚い大気を降下し、金星の地表に着陸する
+
+    VenusReturn_Title=金星帰還
+    VenusReturn=金星の地表に着陸し、その後、厚い大気を上昇して安全に帰還する
+
+    MercuryLanding_Title=水星着陸
+    MercuryLanding=水星の地表に着陸する
+
+    MercuryReturn_Title=水星帰還
+    MercuryReturn=水星の地表に着陸し、その後、安全に帰還する
+
+[Achievements]
+    Reached_Karman_Line=カーマン・ラインを通過し、大気を離れて宇宙に到達した
+    Reached_Height=%height%の高度に到達しました
+
+[Mod Loader]
+    Mods_Button=MOD
+    Mods_Still_Loading=MODの読み込みが完了していません。しばらくお待ちください。
+    ModType_Label=MODの種類: %type%
+    Version_Label=バージョン: %version%
+    CodeMod_Name=コードMOD
+    PartAssetPack_Name=部品アセットパック
+    TexturePack_Name=テクスチャアセットパック
+    SolarSystemPack_Name=太陽系パック
+    CodeModNotAllowedOnMobile=非対応: モバイル端末でのカスタムコード実行制限により、カスタムコードを含むMODはサポートされていません。
+    Author_Label=作者: %name%
+    Changes_Warning=MODの変更を適用するため、ゲームを今すぐ再起動しますか？
+    Relaunch=再起動
+
+    Set_ModsFolder_Question=MODフォルダを選択すると、ゲームのセーブデータもそのフォルダに移動されます。
+    Set_ModsFolder_Question=データは自動的にフォルダへコピーされます。
+
+    Lost_Access_Mods=ストレージフォルダへのアクセスが失われました。
+    Lost_Access_Mods=セーブにアクセスするには同じフォルダを再指定してください。
+    Lost_Access_Mods=以前のフォルダの場所: %path%
+
+    Set_ModsFolder_Continue=続行
+
+    Set_ModsFolder_Confirm_Copy=以下からすべてのセーブデータをコピーしますか？
+    Set_ModsFolder_Confirm_Copy=%oldPath%
+    Set_ModsFolder_Confirm_Copy=次の場所へ:
+    Set_ModsFolder_Confirm_Copy=%newPath%
+    Set_ModsFolder_Confirm_Copy=これにより新しい場所のセーブデータが上書きされ、データが失われる可能性があります！
+
+[Notifications]
+    Notify_For_New_Releases=新しいアップデートがリリースされたら通知を受け取りますか？
+    Notify_Me=通知する

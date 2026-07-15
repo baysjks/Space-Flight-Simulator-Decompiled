@@ -1,0 +1,1074 @@
+[None]
+    None=None
+    Font=normal
+
+[General]
+    Cancel=Ακύρωση
+    Close=Κλείσιμο
+
+    On=Ενεργό
+    Off=Ανενεργό
+
+    Open_Settings_Button=Ρυθμίσεις
+    Open_Cheats_Button=Κωδικοί
+    Help=Βοήθεια
+
+    Build_Rocket=Κατασκευή Πύραυλου
+    Resume_Game=Συνέχεια παιχνιδιού
+    Return_To_Main_Menu=Κύριο μενού
+    Exit_To_Main_Menu=Έξοδος στο κύριο μενού
+
+[Main Menu]
+    Play=Παίξε
+
+    Video_Tutorials_OpenButton=Βίντεο οδηγίες
+    Video_Orbit=Οδηγός Τροχιάς
+    Video_Moon=Οδηγός Σελήνης
+    Video_Dock=Οδηγός Σύνδεσης
+
+    Development_Preview=Προεπισκόπηση ανάπτυξης
+    Development_Preview_Explanation=Η προεπισκόπηση ανάπτυξης παρουσιάζει μελλοντικές ενημερώσεις πάνω στις οποίες εργαζόμαστε
+
+    Mod_Loader_OpenButton=Φορτωτής Mod
+    Download_Mods=Λήψη τροποποιήσεων
+    Open_Mods_Folder=Άνοιγμα φακέλου τροποποιήσεων
+
+    Community_OpenButton=Κοινότητα
+    Community_Youtube=YouTube
+    Community_Discord=Discord
+    Community_Reddit=Reddit
+    Community_Forums=Φόρουμ
+
+    Credits_OpenButton=Συντελεστές
+
+    Credits_Text=<Size=70> Štefo Mai Morojna </size>
+    Credits_Text=Σχεδιαστής - Προγραμματιστής - Καλλιτέχνης
+    Credits_Text=
+    Credits_Text=<Size=70> Jordi van der Molen </size>
+    Credits_Text=Προγραμματιστής
+    Credits_Text=
+    Credits_Text=<Size=70> Chris Christo </size>
+    Credits_Text=Προγραμματιστής
+    Credits_Text=
+    Credits_Text=<Size=70> Josh </size>
+    Credits_Text=Προγραμματιστής
+    Credits_Text=
+    Credits_Text=<Size=70> Aidan Ginise </size>
+    Credits_Text=Προγραμματιστής
+    Credits_Text=
+    Credits_Text=<Size=70> Andrey Onischenko </size>
+    Credits_Text=Προγραμματιστής
+    Credits_Text=
+    Credits_Text=<Size=70> Aris Semertzidis </size>
+    Credits_Text=Προγραμματιστής
+    Credits_Text=
+    Credits_Text=<Size=70> Davi Vasc </size>
+    Credits_Text=Συνθέτης
+    Credits_Text=
+    Credits_Text=<Size=70> Ashton Mills </size>
+    Credits_Text=Συνθέτης
+
+    First_Time_Playing_Question=Παίζετε για πρώτη φορά
+    First_Time_Playing_Question=το Spaceflight Simulator?
+
+    First_Time_Playing_Yes=Πρώτη φορά
+    First_Time_Playing_No=Έχω παίξει
+
+    Update_Available=Διαθέσιμη νέα ενημέρωση!
+    Update_Available=
+    Update_Available=Τρέχουσα έκδοση: %old%
+    Update_Available=Νεότερη έκδοση: %new%
+
+    Update_Confirm=Ενημέρωση
+
+    Rate_Title=Θα θέλατε να αξιολογήσετε ή να σχολιάσετε το παιχνίδι;
+    Rate_Title=
+    Rate_Title=Μας ενδιαφέρει βαθιά η ποιότητα του παιχνιδιού μας, τα σχόλιά σας μας βοηθούν να το βελτιώσουμε
+    Rate_Title=
+    Rate_Title=Ακόμα και μετά από χιλιάδες κριτικές, συνεχίζουμε να διαβάζουμε πολλές από αυτές!
+
+    Rate_Confirm=Αξιολόγησε
+
+    Exit_Button=Έξοδος
+    Close_Game=Να κλείσει το παιχνίδι;
+    Follow_Development=Ακολούθησε την ανάπτυξη
+
+[Worlds Menu]
+    Create_New_World_Button=Δημιουργία νέου κόσμου
+    World_Delete=Διαγραφή κόσμου;
+
+# Create menu
+    Create_World_Title=Όνομα κόσμου
+    Default_World_Name=Ο κόσμος μου
+    Select_Solar_System=Επιλέξτε το ηλιακό σύστημα του κόσμου
+
+    Select_Solar_System__NotFound=Δεν βρέθηκε το ηλιακό σύστημα:
+    Select_Solar_System__NotFound=%system%
+    Select_Solar_System__NotFound=
+    Select_Solar_System__NotFound=Επιλέξτε ένα νέο ηλιακό σύστημα
+
+    Default_Solar_System=Ηλιακό Σύστημα (Προεπιλογή)
+    Custom_Solar_System=%name% (Προσαρμοσμένο)
+
+# World info
+    World_Mode_Name=Λειτουργία: %value%
+    Mode_Sandbox=Ελεύθερη λειτουργία
+    Mode_Challenge=Πρόκληση
+    Mode_Career=Καριέρα
+
+    Allow_Cheats_Name=Επιτρέπονται κωδικοί: %value%
+    Allow_Cheats_Label=Επιτρέπονται κωδικοί
+
+    Allow_Quicksaves_Name=Επιτρέπονται γρήγορες αποθηκεύσεις: %value%
+    Allow_Quicksaves_Label=Γρήγορες αποθηκεύσεις
+
+    World_Difficulty_Name=Δυσκολία: %value%
+    Difficulty_Easy=Εύκολο
+    Difficulty_Normal=Κανονικό
+    Difficulty_Hard=Δύσκολο
+    Difficulty_Medium=Μέτριο
+    Difficulty_Extreme=Ακραίο
+    Difficulty_Realistic=Ρεαλιστικό
+
+    World_SolarSystem_Name=Ηλιακό Σύστημα: %value%
+
+    Last_Played=Τελευταία φορά: πριν %value%
+    Just_Played=Τελευταία φορά: πριν λίγο
+    Time_Played=Χρόνος παιχνιδιού: %value%
+
+[World Create Menu]
+    World_Create_Title=Δημιουργία κόσμου
+    World_Name_Label=Όνομα κόσμου:
+    Solar_System_Label=Ηλιακό Σύστημα:
+    Mode_Label=Λειτουργία:
+    Difficulty_Label=Δυσκολία:
+
+[Teleport Menu]
+    Teleport_Cheat=Τηλεμεταφορά
+    Teleport_Action=Τηλεμεταφορά
+    Planet_Select=Ουράνιο Σώμα:
+    Surface_Teleport_Type=Επιφάνεια
+    Orbit_Teleport_Type=Τροχιά
+    Teleport_Longitude=Μήκος:
+    Teleport_Height=Ύψος (%unit%):
+    Teleport_Orbit_Prograde=Προπορεία
+    Teleport_Orbit_Retrograde=Αντίθετη
+
+[Saving]
+# Blueprint stuff
+    Blueprints_Menu_Title=Σχέδια
+    Unnamed_Blueprint=Ανώνυμο σχέδιο
+    Save_Blueprint=Αποθήκευση σχεδίου
+    Load_Blueprint=Φόρτωση σχεδίου
+    Cannot_Save_Empty_Build=Δεν είναι δυνατή η αποθήκευση κενού σχεδίου
+
+# Quicksave stuff
+    Quicksaves_Menu_Title=Γρήγορες αποθηκεύσεις
+    Unnamed_Quicksave=Ανώνυμη γρήγορη αποθήκευση
+    Create_Quicksave=Δημιουργία αποθήκευσης
+    Load_Quicksave=Φόρτωση αποθήκευσης
+
+# Save and load menus
+    Save=Αποθήκευση
+    Load=Φόρτωση
+    Import=Εισαγωγή
+    Delete=Διαγραφή
+    Rename=Μετονομασία
+    Create=Δημιουργία
+    Delete_File_With_Type=Διαγραφή %filename% %filetype%
+
+# In progress
+    Saving_In_Progress=Αποθήκευση...
+    Loading_In_Progress=Φόρτωση...
+    Importing_In_Progress=Εισαγωγή...
+
+# filetype (injected)
+    Blueprint=Σχέδιο
+    Quicksave=Γρήγορη αποθήκευση
+
+# Ask overwrite menu
+    File_Already_Exists=Ένα %filetype% με αυτό το όνομα υπάρχει ήδη
+    Overwrite_File=Αντικατάσταση %filetype%
+    New_File=Νέο %filetype%
+
+# Load failure
+    Load_Failed=Δεν ήταν δυνατή η φόρτωση %filetype% από %filepath%
+
+[Purchasing]
+    Open_Shop_Menu=Επεκτάσεις
+    Open_Shop_Menu_2=Κατάστημα
+    Expansions_List_Title=Επεκτάσεις & Πακέτα
+    Bundles_List_Title=Πακέτα
+    Parts_Expansion=Επέκταση Εξαρτημάτων
+    Expand_View_Button=Επέκταση προβολής
+    Redstone_Atlas_Pack=Πακέτο Redstone Atlas
+    Skins_Expansion=Επέκταση Εμφανίσεων
+    Gas_Giants_Expansion=Επέκταση Αερίων Γιγάντων
+    Ice_Giants_Expansion=Επέκταση Παγωμένων Γιγάντων
+    Cheats_Expansion=Επέκταση Κωδικών
+    Infinite_Area_Expansion=Άπειρη περιοχή κατασκευής
+    Builder_Bundle=Πακέτο Κατασκευαστή
+    Sandbox_Bundle=Πακέτο Ελεύθερης λειτουργίας
+    Full_Bundle=Πλήρες Πακέτο
+    Upgrade_To_Full_Bundle=Αναβάθμιση σε Πλήρες Πακέτο
+    Most_Popular_Purchase=Πιο δημοφιλές!
+    No_Connection=[Χωρίς σύνδεση]
+
+    Mac_Full_Version=Πλήρης Έκδοση
+    View_Part_Expansion=Προβολή επέκτασης
+
+    Not_All_Parts_Are_Owned_Full_Version=Δεν έχετε όλα τα εξαρτήματα
+    Not_All_Parts_Are_Owned_Full_Version=Τα μη κατεχόμενα εξαρτήματα απενεργοποιήθηκαν
+    Not_All_Parts_Are_Owned_Full_Version=
+    Not_All_Parts_Are_Owned_Full_Version=Να δείτε την επέκταση εξαρτημάτων;
+
+    More_Parts=Δείτε επέκταση εξαρτημάτων
+    More_Skins=Δείτε επέκταση εμφανίσεων
+    Cannot_Use_Cheats_In_Career=Οι κωδικοί μπορούν να χρησιμοποιηθούν μόνο σε έναν κόσμο σε ελεύθερη λειτουργία
+    Get_Infinite_Build_Area_Button=Αποκτήστε Άπειρη Περιοχή Κατασκευής
+    Get_Cheats_Expansion_Button=Αποκτήστε την επέκταση κωδικών
+
+    Buy_Product=Αγοράστε %product% %price%
+
+    Timed_Sale_Text=%product_name% -%sale_percent%
+    Timed_Sale_Text=%time_left%
+
+    Time_Upgrade_Text=Αναβάθμιση σε %product_name% -%sale_percent%
+    Time_Upgrade_Text=%time_left%
+
+    Purchase_Thanks_Msg=Αγοράστηκε: %product%
+    Purchase_Thanks_Msg=
+    Purchase_Thanks_Msg=Ευχαριστούμε για την υποστήριξή σας!
+    Purchase_Thanks_Msg=Προχωρήστε και εξερευνήστε τα αστέρια!
+
+    Owned=%product% (Κατέχεται)
+    Restore_Open=Επαναφορά αγορών
+
+# Parts Expansion
+    PartsExpansion_Tanks=Μεγάλη ποικιλία δεξαμενών καυσίμου!
+    PartsExpansion_Engines=Κινητήρες για βαριές μεταφορές!
+    PartsExpansion_Parts=Εξαρτήματα κάθε σχήματος και μεγέθους!
+
+    PartsExpansion_Build=Μεγάλος χώρος κατασκευής για να ζωντανέψουν
+    PartsExpansion_Build=οι δημιουργίες σας!
+
+# Skins Expansion
+    SkinsExpansion_Tanks=Βάψτε τα εξαρτήματά σας με μεγάλη ποικιλία εμφανίσεων!
+    SkinsExpansion_Interstages=Χρωματίστε τα πάντα, από τα ενδιάμεσα τμήματα
+    SkinsExpansion_Nosecones=Μέχρι τους κώνους
+    SkinsExpansion_Fairings=Και ακόμη τα καλύμματα φορτίου
+
+# Planets Expansion
+    PlanetsExpansion_Jupiter=Εξερευνήστε τον Δία και τους τέσσερις δορυφόρους του!
+    PlanetsExpansion_Saturn=Επισκεφθείτε τον Κρόνο, τους θεαματικούς δακτυλίους του και τα ποικίλα φεγγάρια του!
+    PlanetsExpansion_SaturnMoons=Προσθαλάσσωση στους ωκεανούς μεθανίου του Τιτάνα και παρατηρήστε τους θερμοπίδακες του Εγκέλαδου!
+
+    PlanetsExpansion_Uranus=Ανακαλύψτε τον παγωμένο γίγαντα Ουρανό και τα τραχιά φεγγάρια του.
+    PlanetsExpansion_Uranus=Εξερευνήστε τους πανύψηλους γκρεμούς της Μιράντας και τις παγωμένες πεδιάδες της Άριελ!
+
+    PlanetsExpansion_Neptune=Εξερευνήστε τον Ποσειδώνα, τον μακρινό παγωμένο γίγαντα και επισκεφθείτε το αιχμάλωτο φεγγάρι Τρίτωνα!
+
+    PlanetsExpansion_Pluto=Επισκεφθείτε τον Πλούτωνα και το δυαδικό φεγγάρι του, τον Χάροντα.
+    PlanetsExpansion_Pluto=Προσγειωθείτε στα παγωμένα τοπία και τα βουνά αυτών των μακρινών, ψυχρών κόσμων!
+
+# Full bundle
+    FullBundle_Description=Αποκτήστε όλες τις επεκτάσεις σε μειωμένη τιμή!
+
+    GoogleSignIn=Σύνδεση
+    GoogleSignOut=Αποσύνδεση
+    SignInForPurchaseRecovery=Συνδεθείτε για ανάκτηση αγορών
+    CurrentGoogleAcc=Λογαριασμός: %email%
+    RecoveredPurchases=Ανακτημένες αγορές:
+    PurchaseAddId=Προσθήκη ID
+    PurchaseAlreadyRegistered=Αυτό το αναγνωριστικό αγοράς έχει ήδη καταχωρηθεί.
+    OrderNotFound=Η αγορά δεν βρέθηκε, βεβαιωθείτε ότι το αναγνωριστικό είναι σωστό.
+
+    OrderNotProcessed=Αυτή η αγορά δεν έχει υποβληθεί σε επεξεργασία σωστά.
+    OrderNotProcessed=Θα μπορούσε να έχει επιστραφεί.
+
+    PurchaseNotConsumed=Αυτή η αγορά θα πρέπει να λειτουργεί κανονικά και δεν μπορεί να διεκδικηθεί.
+    PurchaseNotConsumed=Δοκιμάστε να χρησιμοποιήσετε την κανονική επιλογή επαναφοράς.
+
+    RestoredSuccessfully=Αυτή η αγορά θα πρέπει να λειτουργεί κανονικά και δεν μπορεί να διεκδικηθεί.
+    RestoredSuccessfully=Δοκιμάστε να χρησιμοποιήσετε την κανονική επιλογή επαναφοράς.
+
+[Sharing]
+    Share_Button=Κοινή χρήση σχεδίου
+    Upload_Blueprint_PC=Ανέβασμα Σχεδίου
+    Download_Blueprint_PC=Λήψη Σχεδίου
+    Share_Button_PC=Κοινή χρήση
+    Download_Confirm=Λήψη
+    URL_Field_TextBox=URL σχεδίου
+    Empty_Upload=Δεν μπορείτε να ανεβάσετε κενό σχέδιο
+    Uploading_Message=Ανέβασμα...
+    Upload_Fail=Απέτυχε το ανέβασμα του σχεδίου
+    Copied_URL_To_Clipboard=Αντιγράφηκε το URL του σχεδίου στο πρόχειρο
+    Sharing_Enter_Prompt=Επιλέξτε σε ποιον κόσμο θέλετε να φορτωθεί το σχέδιο
+    Must_Create_World_Download_BP=Πρέπει να δημιουργήσετε έναν κόσμο για να κατεβάσετε σχέδια
+    Confirm_Download_Button=Λήψη Σχεδίου
+    Downloading_Message=Κατέβασμα...
+    Download_Fail=Απέτυχε το κατέβασμα του σχεδίου
+    URL_Invalid=Μη έγκυρο URL σχεδίου
+    Sharing_Connect_Fail=Δεν ήταν δυνατή η σύνδεση με τους διακομιστές κοινής χρήσης
+
+[Settings Mobile]
+    Music_Name=Μουσική
+    Sound_Name=Ήχος
+    Screen_Rotation_Name=Περιστροφή οθόνης
+    FPS_Name=FPS
+    Language_Name=Γλώσσα
+    Menu_Scale=Κλίμακα διεπαφής
+    Menu_Opacity=Διαφάνεια διεπαφής
+    Shakes_Name=Κούνημα κάμερας
+    Orbit_Line_Count=Αριθμός γραμμών τροχιάς
+    Anti_Aliasing=Anti-Aliasing
+    Set_Save_Location=Ορισμός φακέλου αποθήκευσης
+    Change_Save_Location=Ορισμός φακέλου αποθήκευσης
+    Open_Save_Location=Άνοιγμα φακέλου αποθήκευσης
+
+    Current_Save_Location=Τρέχουσα τοποθεσία αποθήκευσης:
+    Current_Save_Location=%path%
+
+[Cheats]
+    Infinite_Build_Area_Name=Άπειρη περιοχή κατασκευής
+    Part_Clipping_Name=Επικάλυψη εξαρτημάτων
+    Infinite_Fuel_Name=Άπειρο καύσιμο
+    No_Atmospheric_Drag_Name=Χωρίς αεροδυναμική αντίσταση
+    No_Collision_Damage_Name=Χωρίς ζημιά από συγκρούσεις
+    No_Gravity_Name=Χωρίς βαρύτητα
+    No_Heat_Damage_Name=Χωρίς ζημιά από θερμότητα
+    No_Burn_Marks_Name=Χωρίς σημάδια καψίματος
+    Refill_Fuel_Tanks=Γέμισμα δεξαμενών καυσίμου
+    Refilled_Tanks=Όλες οι δεξαμενές καυσίμου γέμισαν
+    Unlock_Cheats_Button=Ξεκλείδωμα Κωδικών
+
+    Unlock_Cheats_Warning=Η ενεργοποίηση των κωδικών θα μετατρέψει τον κόσμο Πρόκλησης σε κόσμο Ελεύθερης λειτουργίας.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Αυτή η αλλαγή είναι μη αναστρέψιμη.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Είστε σίγουροι ότι θέλετε να συνεχίσετε;
+
+[Tutorials]
+
+    Tut_Drag_And_Drop=Σύρε και άφησε εξαρτήματα
+    Tut_Drag_And_Drop=για να φτιάξεις τον πύραυλό σου
+
+    Tut_Part_Info=Κλικ για προβολή
+    Tut_Part_Info=πληροφοριών εξαρτήματος
+
+    Tut_Use_Part=Κάνε κλικ στον κινητήρα για να τον ανάψεις!
+    Tut_Use_Part=(Κάνε κλικ στα εξαρτήματα για να τα χρησιμοποιήσεις)
+
+    Tut_Retry=Τροποποιήστε τον πύραυλο
+    Tut_Retry=και δοκιμάστε ξανά την εκτόξευση;
+
+    Tut_Ignition=Ανάφλεξη!
+
+    Tut_Throttle=Ρύθμισε το γκάζι
+    Tut_Throttle=στο 100%
+
+    Tut_Double_Click=Διπλό κλικ για επιλογή
+    Tut_Double_Click=όλων των συνδεδεμένων εξαρτημάτων
+
+    Tut_Symmetry_Mode=Λειτουργία συμμετρίας
+    Tut_Area_Select=Κράτησε πατημένο και σύρε για επιλογή περιοχής
+
+    Tut_Stages=Τα στάδια σου επιτρέπουν να ενεργοποιείς
+    Tut_Stages=πολλαπλά εξαρτήματα ταυτόχρονα
+
+    Tut_Parachute=Χρησιμοποίησε αλεξίπτωτα για να προσγειώσεις
+    Tut_Parachute=το πλήρωμά σου με ασφάλεια
+    Tut_Parachute=στο τέλος της πτήσης
+
+    Tut_Capsule=Μικρή κάψουλα με
+    Tut_Capsule=έναν αστροναύτη μέσα
+
+    Tut_Separator=Χρησιμοποίησε διαχωριστές για
+    Tut_Separator=να αποσπάς τα στάδια όταν
+    Tut_Separator=τελειώνει το καύσιμο
+
+    Tut_Fuel_Tanks=Δεξαμενές καυσίμου
+    Tut_Rocket_Engines=Πυραυλικοί κινητήρες
+    Tut_Example_Rockets=Παραδείγματα πυραύλων
+    Tut_Infinite_Area=Η άπειρη περιοχή μπορεί να ενεργοποιηθεί με κωδικούς
+
+    Tut_No_Fuel_Source=Ο κινητήρας δεν έχει
+    Tut_No_Fuel_Source=πηγή καυσίμου
+
+[Hub]
+    Funds_Text=Χρήματα: %funds%
+    Go_To_Space_Center=Διαστημικό Κέντρο
+    Exit_To_Space_Center=Έξοδος στο Διαστημικό Κέντρο
+    Research_And_Development=Έρευνα & Ανάπτυξη %complete%/%total%
+    Challenges_Info=Προκλήσεις: %complete%/%total%
+    Challenges_Button=Προκλήσεις: %complete%/%total%
+    Challenges_Title=Προκλήσεις:
+
+    Challenges_Completed=<size=55>Πρόκληση ολοκληρώθηκε:</size>
+    Challenges_Completed=%challenge%
+
+    This_Is_Challenging_Game=Αυτό είναι ένα απαιτητικό παιχνίδι που
+    This_Is_Challenging_Game=απαιτεί υπομονή και επιμονή
+
+    Rocket_Science_Is_Hard=Η επιστήμη των πυραύλων είναι δύσκολη
+    Dont_Give_Up=Μην τα παρατάς, συνέχισε να προσπαθείς και θα τα καταφέρεις!
+    New_Part_Unlock_Available=Υπάρχει νέο ξεκλείδωμα εξαρτήματος
+    Insufficient_Funds=Ανεπαρκή κεφάλαια
+
+[Build]
+    Build_New_Rocket=Νέος Πύραυλος
+    New=Νέο
+    Expand_Last_Rocket=Συνέχιση κατασκευής
+
+    Not_All_Parts_Owned=Δεν έχετε όλα τα εξαρτήματα
+    Not_All_Parts_Owned=Τα μη διαθέσιμα εξαρτήματα απενεργοποιήθηκαν
+    Not_All_Parts_Owned=
+    Not_All_Parts_Owned=Θέλετε να δείτε την πλήρη έκδοση;
+
+    Symmetry_On=Συμμετρία: Ενεργή
+    Symmetry_Off=Συμμετρία: Ανενεργή
+
+    Interior_View_On=Εσωτερική όψη: Ενεργή
+    Interior_View_Off=Εσωτερική όψη: Ανενεργή
+
+    Launch_Button=Εκτόξευση
+    Move_Rocket_Button=Μετακίνηση Πύραυλου
+
+# Clear build area
+    Clear_Warning=Να καθαριστεί η περιοχή κατασκευής;
+    Clear_Confirm=Καθαρισμός
+    Auto_Detach_Capsule=Αυτόματη αποσύνδεση Κάψουλας
+
+# Launch warnings
+    Warnings_Title=ΠΡΟΕΙΔΟΠΟΙΗΣΗ:
+    Missing_Capsule=Ο πύραυλός σας δεν έχει κάψουλα ή εξερευνητικό σκάφος, οπότε είναι ανεξέλεγκτος
+    Missing_Parachute=Ο πύραυλός σας δεν έχει αλεξίπτωτο
+    Missing_Heat_Shield=Ο πύραυλός σας δεν έχει θερμική ασπίδα
+    Missing_Fuel_Popup=Καμία πηγή καυσίμου
+
+    Too_Heavy=Ο πύραυλός σας είναι πολύ βαρύς για εκτόξευση
+    Too_Heavy=%mass%
+    Too_Heavy=%thrust%
+
+    Launch_Anyway_Button=Εκτόξευση ούτως ή άλλως
+
+    Launch_Horizontally_Ask=Να εκτοξευτεί οριζόντια;
+    Launch_Horizontally_Confirm=Εκτόξευση οριζόντια
+    Launch_Vertically_Confirm=Εκτόξευση κάθετα
+
+# Example rockets
+    Example_Rockets_OpenMenu=Παραδείγματα Πυραύλων
+    Basic_Rocket=Βασικός Πύραυλος
+    Stages=Πύραυλος δύο σταδίων
+    Ideal_Stages=Πύραυλος τριών σταδίων
+    Lander=Σεληνιακό σκάφος προσγείωσης
+
+[Map]
+    Toggle_Map_Button=Χάρτης
+    Escape=Διαφυγή
+    Encounter=Προσέγγιση
+    Rendezvous=Συνάντηση
+    Transfer=Παράθυρο μεταφοράς
+
+[Game]
+    Throttle_On=Ενεργό
+    Throttle_Off=Ανενεργό
+    Ignition=ΑΝΑΦΛΕΞΗ
+    RCS=RCS
+    Rocket_Has_No_RCS=Ο πύραυλός σας δεν έχει προωθητήρες RCS
+
+# Game supports screen rotation, we split into 2 lines in vertical mode
+    Height_Terrain_Vertical=Ύψος (Έδαφος):
+    Height_Terrain_Vertical=
+    Height_Terrain_Vertical=%height%
+
+    Height_Vertical=Ύψος:
+    Height_Vertical=
+    Height_Vertical=%height%
+
+    Velocity_Vertical=Ταχύτητα:
+    Velocity_Vertical=
+    Velocity_Vertical=%speed%
+
+    Velocity_Relative_Vertical=Ταχύτητα (Σχετική):
+    Velocity_Relative_Vertical=
+    Velocity_Relative_Vertical=%speed%
+
+    Distance_Relative_Vertical=Απόσταση (Σχετική):
+    Distance_Relative_Vertical=
+    Distance_Relative_Vertical=%distance%
+
+    Angle_Vertical=Γωνία:
+    Angle_Vertical=
+    Angle_Vertical=%angle% / %targetAngle%
+
+    Height_Terrain_Horizontal=Ύψος (Έδαφος): %height%
+    Height_Horizontal=Ύψος: %height%
+    Velocity_Horizontal=Ταχύτητα: %speed%
+    Velocity_Relative_Horizontal=Ταχύτητα (Σχετική): %speed%
+    Distance_Relative_Horizontal=Απόσταση (Σχετική): %distance%
+    Angle_Horizontal=Γωνία: %angle% / %targetAngle%
+
+    Relative_Velocity_Arrow=Σχετική Ταχύτητα
+    Relative_Velocity_Arrow=%velocity%
+
+    Side_Velocity_Arrow=Πλάγια ταχύτητα
+    Side_Velocity_Arrow=%velocity%
+
+    Forward_Velocity_Arrow=Απόσταση
+    Forward_Velocity_Arrow=%distance%
+    Forward_Velocity_Arrow=
+    Forward_Velocity_Arrow=Ταχύτητα
+    Forward_Velocity_Arrow=%velocity%
+
+[Failure menu]
+    Failure_Cause=ΑΙΤΙΑ ΑΠΟΤΥΧΙΑΣ:
+    Failure_Crash_Into_Rocket=Συγκρούστηκε με άλλον πύραυλο
+    Failure_Crash_Into_The_Ocean=Συγκρούστηκε με τον ωκεανό
+    Failure_Burn_Up=Κατακάηκε κατά την επανείσοδο
+
+[Dynamic_Planet_Specific]
+    Failure_Crash_Into_Terrain=Συντρίφθηκε στην επιφάνεια %planet{1}%
+    LandAndReturn_Title=Προσγείωση %planet{0}%
+    LandAndReturn=Προσγειωθείτε στην επιφάνεια %planet{0}%, μετά επιστρέψτε με ασφάλεια
+    Survived_Reentry=Επανείσοδος στην ατμόσφαιρα %planet{3}%, μέγιστη θερμοκρασία %temperature%
+
+    Reached_Low_Orbit=Επιτεύχθηκε χαμηλή τροχιά γύρω από %planet{0}%
+    Reached_High_Orbit=Επιτεύχθηκε υψηλή τροχιά γύρω από %planet{0}%
+    Descend_Low_Orbit=Κατέβηκε σε χαμηλή τροχιά γύρω από %planet{0}%
+    Capture_Low_Orbit=Συνελήφθη σε χαμηλή τροχιά γύρω από %planet{0}%
+    Capture_High_Orbit=Συνελήφθη σε υψηλή τροχιά γύρω από %planet{0}%
+
+    Entered_Lower_Atmosphere=Εισήλθε στην κατώτερη ατμόσφαιρα %planet{3}%
+    Entered_Upper_Atmosphere=Εισήλθε στην ανώτερη ατμόσφαιρα %planet{3}%
+    Left_Lower_Atmosphere=Έφτασε στην ανώτερη ατμόσφαιρα %planet{3}%
+    Left_Upper_Atmosphere=Διέφυγε από την ατμόσφαιρα %planet{3}%
+
+    Landed=Προσγειώθηκε στην επιφάνεια %planet{1}%
+
+    Landed_At_Landmark=Προσγειώθηκε στην επιφάνεια %planet{1}%
+    Landed_At_Landmark=<size=55>Τοποθεσία: %landmark%</size>
+
+    Landed_At_Landmark__Short=Προσγειώθηκε στην επιφάνεια %planet{1}%
+    Landed_At_Landmark__Short=- %landmark% -
+
+    Crashed_Into_Terrain=Συντρίφθηκε στην επιφάνεια %planet{1}%
+
+    Entered_SOI=Εισήλθε στη σφαίρα επιρροής %planet{1}%
+    Escaped_SOI=Διέφυγε από τη σφαίρα επιρροής %planet{1}%
+
+    Docked_Suborbital=Αγκυροβόλησε σε υποτροχιακή τροχιά %planet{1}%
+    Docked_Orbit_Low=Ελλιμενισμένο σε χαμηλή τροχιά %planet{0}%
+    Docked_Orbit_Transfer=Ελλιμενισμένο σε τροχιά μεταφοράς %planet{1}%
+    Docked_Orbit_High=Ελλιμενισμένο σε υψηλή τροχιά %planet{0}%
+    Docked_Escape=Ελλιμενισμένο σε τροχιά διαφυγής %planet{1}%
+    Docked_Surface=Ελλιμενισμένο στην επιφάνεια %planet{1}%
+
+    Recover_Home=Επέστρεψε με ασφάλεια %planet{1}%
+
+[End mission menu]
+    Recover_Rocket=Ανάκτηση
+    Destroy_Rocket=Καταστροφή
+    Debris_Recover=Ανάκτηση συντριμμάτων
+    Debris_Destroy=Καταστροφή συντριμμάτων
+    Debris_Recover_Title=Να ανακτηθούν τα συντρίμματα;
+    Debris_Destroy_Title=Να καταστραφούν τα συντρίμματα;
+    View_Mission_Log=Προβολή αρχείου πτήσης
+
+# Restart menu
+    Restart_Mission_To_Launch_Warning=ΠΡΟΣΟΧΗ:
+    Restart_Mission_To_Launch_Warning=Αυτό θα αναιρέσει όλη την πρόοδο από την τελευταία εκτόξευση
+
+    Restart_Mission_To_Build_Warning=ΠΡΟΣΟΧΗ:
+    Restart_Mission_To_Build_Warning=Αυτό θα αναιρέσει όλη την πρόοδο από την τελευταία εκτόξευση
+
+    Restart_Mission_To_Launch=Επαναφορά στην εκτόξευση
+    Restart_Mission_To_Build=Επαναφορά στην κατασκευή
+    Revert_30_Secs=Επαναφορά 30 δευτ.
+    Revert_3_Min=Επαναφορά 3 λεπ.
+
+# End mission menu
+    End_Challenges_Title=Προκλήσεις:
+    End_Logs_Title=Αρχείο αποστολής:
+    Continue_To_Log=Συνέχεια
+    Back_To_Challenges=Πίσω
+
+# Clear space junk/debris
+    Clear_Debris_Warning=Να καθαριστούν τα συντρίμματα;
+    Clear_Debris_Warning=
+    Clear_Debris_Warning=Αυτό θα αφαιρέσει όλους τους μη ελεγχόμενους πύραυλους
+
+    Clear_Debris_Confirm=Καθαρισμός συντριμμάτων
+
+# Select menu
+    Navigate_To=Πλοήγηση εδώ
+    End_Navigation=Τερματισμός πλοήγησης
+    Focus=Εστίαση
+    Unfocus=Αποεστίαση
+    Track=Παρακολούθηση
+    Stop_Tracking=Διακοπή παρακολούθησης
+    Switch_To=Εναλλαγή εδώ
+
+[Rocket]
+    Default_Rocket_Name=Πύραυλος
+    No_Control_Msg=Χωρίς έλεγχο
+
+[Timewarp]
+    Msg_Timewarp_Speed=Χρονική επιτάχυνση %speed%x
+
+    Cannot_Timewarp_Below_Basic=Δεν είναι δυνατή η χρονική επιτάχυνση κάτω από %height%
+    Cannot_Timewarp_Below=Δεν είναι δυνατή η χρονική επιτάχυνση πάνω από %speed%x ενώ είστε κάτω από %height%
+    Cannot_Timewarp_While_Moving_On_Surface=Δεν είναι δυνατή η χρονική επιτάχυνση πάνω από %speed%x ενώ κινείστε στην επιφάνεια
+    Cannot_Timewarp_While_Moving_Water=Δεν είναι δυνατή η χρονική επιτάχυνση πάνω από %speed%x ενώ κινείστε στο νερό
+    Cannot_Timewarp_While_Accelerating=Δεν είναι δυνατή η χρονική επιτάχυνση πάνω από %speed%x ενώ επιταχύνετε
+    Cannot_Use_Part_While_Timewarping=Δεν μπορείτε να χρησιμοποιήσετε %part% κατά τη χρονική επιτάχυνση
+    Cannot_Turn_While_Timewarping=Δεν μπορείτε να στρίψετε κατά τη χρονική επιτάχυνση
+
+    Timewarp_To_Button=Χρονική επιτάχυνση εδώ
+
+[Units]
+    Thrust_To_Weight_Ratio=Ώση/Βάρος: %value%
+    Mass=Μάζα: %value%t
+    Density=Πυκνότητα: %value%
+    Thrust=Ώση: %value%t
+    Burn_Time=Χρόνος καύσης: %value%s
+    Efficiency=Απόδοση: %value% Isp
+    Mass_Unit=t
+    Meter_Unit=m
+    Km_Unit=km
+    Meter_Per_Second_Unit=m/s
+
+[Timestamps]
+    Second_Short=%value%s
+    Minute_Short=%value%m
+    Hour_Short=%value%h
+    Day_Short=%value%d
+
+[Resource Types]
+    Solid_Fuel=Στερεό καύσιμο
+    Liquid_Fuel=Υγρό καύσιμο
+
+[Resource Uses]
+    Resource_Bars_Title=%resource_name%:
+    Info_Resource_Amount=%resource%: %amount%
+    Msg_No_Resource_Source=Καμία πηγή %resource%
+    Msg_No_Resource_Left=Δεν υπάρχει πλέον %resource%
+
+[Part Categories]
+    Basic_Parts=Βασικά
+    Six_Wide_Parts=Πλάτος 6
+    Eight_Wide_Parts=Πλάτος 8
+    Ten_Wide_Parts=Πλάτος 10
+    Twelve_Wide_Parts=Πλάτος 12
+    Engine_Parts=Κινητήρες
+    Aerodynamics_Parts=Αεροδυναμικά
+    Fairings_Parts=Καλύμματα φορτίου
+    Structural_Parts=Δομικά
+    Other_Parts=Άλλα
+    Redstone_Atlas=Άτλας Redstone
+    Boosters=Ενισχυτικοί προωθητήρες
+
+[Part Names]
+    Capsule_Name=Κάψουλα
+    Probe_Name=Εξερευνητικό σκάφος
+    Parachute_Name=Αλεξίπτωτο
+
+    Kolibri_Engine_Name=Κινητήρας Kolibri
+    Hawk_Engine_Name=Κινητήρας Hawk
+    Valiant_Engine_Name=Κινητήρας Valiant
+    Titan_Engine_Name=Κινητήρας Titan
+    Frontier_Engine_Name=Κινητήρας Frontier
+    Peregrine_Engine_Name=Κινητήρας Peregrine
+    Ion_Engine_Name=Ιονικός κινητήρας
+    RCS_Thruster_Name=RCS προωθητήρας
+
+    Solid_Rocket_Booster=Στερεός ενισχυτικός προωθητήρας
+
+    Fuel_Tank_Name=Δεξαμενή καυσίμου
+    Separator_Name=Διαχωριστής σταδίων
+    Side_Separator_Name=Πλευρικός διαχωριστής
+    Structural_Part_Name=Δομικό εξάρτημα
+    Landing_Leg_Name=Σκέλος προσγείωσης
+    Aerodynamic_Nose_Cone_Name=Αεροδυναμικός Κώνος
+    Aerodynamic_Fuselage_Name=Αεροδυναμικό Περίβλημα
+    Fairing_Name=Κάλυμμα Φορτίου
+    Rover_Wheel_Name=Τροχός Ρόβερ
+    Docking_Port_Name=Θύρα Σύνδεσης
+    Solar_Panel_Name=Ηλιακό πάνελ
+    Battery_Name=Μπαταρία
+    RTG_Name=RTG
+    Heat_Shield_Name=Θερμική Ασπίδα
+    Fuel_Pipe_Name=Σωλήνας Καυσίμου
+    A_7_Engine_Name=Κινητήρας A-7
+    Side_Cover_Name=Πλευρικό κάλυμμα
+    Cover_name=Κάλυμμα
+    Fuselage_Name=Άτρακτος
+    LR_89_5_Engine_Name=Κινητήρας LR-89-5
+    LR_105_5_Engine_Name=Κινητήρας LR-105-5
+    Adapter_Name=Προσαρμογέας
+    Engine_Base_Name=Βάση κινητήρα
+    Retro_Pack_Name=Retro Πακέτο
+    LES_Name=Σύστημα διαφυγής εκτόξευσης
+
+[Part Descriptions]
+    Capsule_Description=Μικρή κάψουλα που χωρά έναν αστροναύτη
+    Probe_Description=Μη επανδρωμένο εξερευνητικό σκάφος για αποστολές χωρίς επιστροφή
+    Parachute_Description=Αλεξίπτωτο για προσγείωση
+    Fuel_Tank_Description=Δεξαμενή που περιέχει υγρό καύσιμο και υγρό οξυγόνο
+    Separator_Description=Κατακόρυφος διαχωριστής, χρησιμοποιείται για την αποσύνδεση άδειων σταδίων
+    Side_Separator_Description=Οριζόντιος διαχωριστής, χρησιμοποιείται για την αποσύνδεση πλευρικών ενισχυτών
+    Landing_Leg_Description=Επεκτεινόμενο και αναδιπλούμενο σκέλος, χρησιμοποιείται για προσγείωση στην επιφάνεια φεγγαριών και πλανητών
+    Structural_Part_Description=Ελαφρύ και ανθεκτικό δομικό εξάρτημα
+    Hawk_Engine_Description=Κινητήρας υψηλής ώσης και χαμηλότερης απόδοσης, συνήθως χρησιμοποιείται στο πρώτο στάδιο ενός πυραύλου
+    Titan_Engine_Description=Κινητήρας υψηλής ώσης και χαμηλότερης απόδοσης, συνήθως χρησιμοποιείται στο πρώτο στάδιο ενός πυραύλου
+    Valiant_Engine_Description=Υψηλής απόδοσης, χαμηλής ώσης. Χρησιμοποιείται στο διάστημα όταν η υψηλή ώση δεν είναι προτεραιότητα
+    Frontier_Engine_Description=Υψηλής απόδοσης, χαμηλής ώσης. Χρησιμοποιείται στο διάστημα όταν η υψηλή ώση δεν είναι προτεραιότητα
+    Kolibri_Engine_Description=Μικρός κινητήρας για σκάφη προσεδάφισης
+    Ion_Engine_Description=Κινητήρας χαμηλής ώσης με απίστευτα υψηλή αποδοτικότητα
+    RCS_Thruster_Description=Σύνολο μικρών κατευθυνόμενων προωθητήρων, χρησιμοποιείται για σύνδεση
+
+    Booster_Description=Έχει υψηλή ώση, χαμηλή απόδοση
+    Booster_Description=Δεν μπορεί να απενεργοποιηθεί ή να ρυθμιστεί το γκάζι μετά την ανάφλεξη
+
+    Aerodynamic_Nose_Cone_Description=Αεροδυναμικός κώνος, χρησιμοποιείται για τη βελτίωση της αεροδυναμικής των πλευρικών ενισχυτών
+    Aerodynamic_Fuselage_Description=Αεροδυναμικό περίβλημα, χρησιμοποιείται για την κάλυψη κινητήρων
+    Fairing_Description=Αεροδυναμικό κάλυμμα φορτίου, χρησιμοποιείται για να περιβάλει το ωφέλιμο φορτίο
+    Battery_Description=Μπαταρία για αποθήκευση ηλεκτρικής ενέργειας
+    Solar_Panel_Description=Ηλιακό πάνελ που παράγει ενέργεια όταν αναπτύσσεται
+    RTG_Description=Ραδιοϊσοτοπικός θερμοηλεκτρικός γεννήτορας (RTG)
+    Rover_Wheel_Description=Τροχός ρόβερ για κίνηση στην επιφάνεια πλανητών
+    Docking_Port_Description=Θύρα σύνδεσης που χρησιμοποιείται για τη σύνδεση δύο οχημάτων
+    Heat_Shield_Description=Θερμοανθεκτική ασπίδα που χρησιμοποιείται για επιβίωση στην επανείσοδο στην ατμόσφαιρα
+    Fuel_Pipe_Description=Σωλήνας που χρησιμοποιείται για τη μεταφορά καυσίμου
+
+[Modules]
+    Torque_Module_Torque=Ροπή: %value%kN
+    Separation_Force=Δύναμη διαχωρισμού: %value%kN
+    Magnet_Force=Μαγνητική δύναμη: %value%kN
+
+    Max_Heat_Tolerance=Αντοχή στη θερμότητα: %temperature%
+
+    State_On{0}=Ενεργό
+    State_Off{0}=Ανενεργό
+
+    Engine_Module_State=Κινητήρας %state%
+    Engine_On_Label=Κινητήρας ενεργός
+    Gimbal_On_Label=Gimbal ενεργό
+
+    Booster_On=Ενισχυτικός προωθητήρας: Ενεργός
+    Booster_Off=Ενισχυτικός προωθητήρας: Απενεργός
+    Cannot_Ignite_Covered_Booster=Δεν είναι δυνατή η ανάφλεξη καλυμμένου ενισχυτικού προωθητήρα
+    Booster_Cannot_Be_Off=Οι ενισχυτικοί προωθητήρες στερεού καυσίμου δεν μπορούν να απενεργοποιηθούν αφού αναφλεγούν
+
+    Msg_RCS_Module_State=RCS %state%
+
+    Wheel_Module_State=Τροχός Ρόβερ %state%
+    Wheel_On_Label=Τροχός ενεργός
+
+    Panel_Expanded=Αναπτυγμένο
+    Landing_Leg_Expanded=Αναπτυγμένο
+
+    Detach_Edges_Label=Αποσύνδεση άκρων
+    Adapt_To_Tanks_Label=Προσαρμογή σε δεξαμενές
+
+    Info_Parachute_Max_Height=Μέγιστο ύψος ανάπτυξης: %height%
+    Msg_Cannot_Deploy_Parachute_In_Vacuum=Δεν είναι δυνατή η ανάπτυξη αλεξίπτωτου στο κενό
+    Msg_Cannot_Deploy_Parachute_Above=Δεν μπορείτε να αναπτύξετε αλεξίπτωτο πάνω από %height%
+    Msg_Cannot_Fully_Deploy_Above=Δεν μπορείτε να αναπτύξετε πλήρως το αλεξίπτωτο πάνω από %height%
+    Msg_Cannot_Deploy_Parachute_While_Faster=Δεν μπορείτε να αναπτύξετε αλεξίπτωτο όταν η ταχύτητα είναι πάνω από %velocity%
+    Msg_Cannot_Deploy_Parachute_While_Not_Moving=Δεν μπορείτε να αναπτύξετε αλεξίπτωτο ενώ δεν κινείστε
+    Msg_Cannot_Deploy_Parachute_Under_Water=Δεν μπορείτε να αναπτύξετε αλεξίπτωτο υπό το νερό
+    Msg_Parachute_Half_Deployed=Αλεξίπτωτο μερικώς αναπτυγμένο
+    Msg_Parachute_Fully_Deployed=Αλεξίπτωτο πλήρως αναπτυγμένο
+    Msg_Parachute_Cut=Αλεξίπτωτο κομμένο
+
+[Part Pick Categories]
+# Part Categories in Pick Part Menu
+    Part_Pick_Category_Aero=Αεροδυναμικά
+    Part_Pick_Category_Parachutes=Αλεξίπτωτα
+    Part_Pick_Category_Engines=Κινητήρες
+    Part_Pick_Category_Structural=Δομικά
+    Part_Pick_Category_Utility=Βοηθητικά
+    Part_Pick_Category_Control=Έλεγχος
+    Part_Pick_Category_Landing=Προσγείωση
+    Part_Pick_Category_Electricity=Ηλεκτρικά
+
+    Part_Pick_Category_Fuel=Δεξαμενές
+    Part_Pick_Category_Fuel=καυσίμου
+
+    Part_Pick_Category_Fairings=Καλύμματα φορτίου
+    Part_Pick_Category_Wheels=Τροχοί
+    Part_Pick_Category_Docking=Σύνδεση
+
+    Part_Pick_Category_Heat_Protection=Θερμικές
+    Part_Pick_Category_Heat_Protection=Ασπίδες
+
+    Part_Pick_Category_Staging=Στάδια
+    Part_Pick_Category_Mounts=Βάσεις
+
+[Planets]
+    Sun{0}=Ήλιος
+    Sun{1}=του Ήλιου
+    Sun{2}=τον Ήλιο
+    Mercury{0}=Ερμής
+    Mercury{1}=του Ερμή
+    Mercury{2}=τον Ερμή
+    Venus{0}=Αφροδίτη
+    Venus{1}=της Αφροδίτης
+    Venus{2}=την Αφροδίτη
+    Earth{0}=Γη
+    Earth{1}=της Γης
+    Earth{2}=τη Γη
+    Moon{0}=Σελήνη
+    Moon{1}=της Σελήνης
+    Moon{2}=τη Σελήνη
+    Near_Earth_Asteroid{0}=Συλληφθείς Αστεροειδής
+    Near_Earth_Asteroid{1}=του Συλληφθέντος Αστεροειδούς
+    Near_Earth_Asteroid{2}=τον Συλληφθέντα Αστεροειδή
+    Mars{0}=Άρης
+    Mars{1}=του Άρη
+    Mars{2}=τον Άρη
+    Phobos{0}=Φόβος
+    Phobos{1}=του Φόβου
+    Phobos{2}=τον Φόβο
+    Deimos{0}=Δείμος
+    Deimos{1}=του Δείμου
+    Deimos{2}=τον Δείμο
+    Ceres{0}=Κέρες
+    Ceres{1}=της Κέρες
+    Ceres{2}=την Κέρες
+    Jupiter{0}=Δίας
+    Jupiter{1}=του Δία
+    Jupiter{2}=τον Δία
+    Europa{0}=Ευρώπη
+    Europa{1}=της Ευρώπης
+    Europa{2}=την Ευρώπη
+    Ganymede{0}=Γανυμήδης
+    Ganymede{1}=του Γανυμήδη
+    Ganymede{2}=τον Γανυμήδη
+    Io{0}=Ιώ
+    Io{1}=της Ιούς
+    Io{2}=την Ιώ
+    Callisto{0}=Καλλιστώ
+    Callisto{1}=της Καλλιστώ
+    Callisto{2}=την Καλλιστώ
+    Thebe{0}=Thebe
+    Saturn{0}=Κρόνος
+    Saturn{1}=του Κρόνου
+    Saturn{2}=τον Κρόνο
+    Pan{0}=Παν
+    Pan{1}=του Πανός
+    Pan{2}=τον Παν
+    Enceladus{0}=Εγκέλαδος
+    Enceladus{1}=του Εγκέλαδου
+    Enceladus{2}=τον Εγκέλαδο
+    Iapetus{0}=Ιαπετός
+    Iapetus{1}=του Ιαπετού
+    Iapetus{2}=τον Ιαπετό
+    Titan{0}=Τιτάν
+    Titan{1}=του Τιτάνα
+    Titan{2}=τον Τιτάνα
+    Rhea{0}=Ρέα
+    Tethys{0}=Τηθύς
+    Dione{0}=Διώνη
+    Mimas{0}=Μίμας
+    Uranus{0}=Ουρανός
+    Uranus{1}=του Ουρανού
+    Uranus{2}=τον Ουρανό
+    Miranda{0}=Μιράντα
+    Miranda{1}=της Μιράντας
+    Miranda{2}=την Μιράντα
+    Ariel{0}=Άριελ
+    Ariel{1}=της Άριελ
+    Ariel{2}=την Άριελ
+    Titania{0}=Τιτάνια
+    Titania{1}=της Τιτάνιας
+    Titania{2}=την Τιτάνια
+    Umbriel{0}=Ουμβριήλ
+    Oberon{0}=Όμπερον
+    Puck{0}=Puck
+    Neptune{0}=Ποσειδώνας
+    Neptune{1}=του Ποσειδώνα
+    Neptune{2}=τον Ποσειδώνα
+    Proteus{0}=Προτέας
+    Proteus{1}=του Προτέα
+    Proteus{2}=τον Προτέα
+    Triton{0}=Τρίτων
+    Triton{1}=του Τρίτωνα
+    Triton{2}=τον Τρίτωνα
+    Naiad{0}=Ναϊάδα
+    Pluto{0}=Πλούτωνας
+    Pluto{1}=του Πλούτωνα
+    Pluto{2}=τον Πλούτωνα
+    Charon{0}=Χάρων
+    Charon{1}=του Χάρωνος
+    Charon{2}=τον Χάρων
+    Nix{0}=Nix
+
+[Landmarks]
+    Sea_of_Tranquility=Θάλασσα της Ηρεμίας
+    Sea_of_Serenity=Θάλασσα της Γαλήνης
+    Ocean_of_Storms=Ωκεανός των Καταιγίδων
+    Copernicus_Crater=Κρατήρας Copernicus
+    Tycho_Crater=Κρατήρας Tycho
+
+    Olympus_Mons=Όλυμπος (Olympus Mons)
+    Valles_Marineris=Βάλλες Μαρινέρις
+    Gale_Crater=Κρατήρας Gale
+    Hellas_Planitia=Έλλας Πλανιτία
+    Arcadia_Planitia=Αρκαδία Πλανιτία
+    Utopia_Planitia=Ουτοπία Πλανιτία
+    Jezero_Crater=Κρατήρας Jezero
+
+    Stickney_Crater=Κρατήρας Stickney
+
+    Voltaire_Crater=Κρατήρας Voltaire
+    Swift_Crater=Κρατήρας Swift
+
+    Atalanta_Planitia=Αταλάντα Πλανιτία
+    Lavinia_Planitia=Πεδιάδα Λαβίνια
+
+    Caloris_Planitia=Πεδιάδα Καλόρις
+    Borealis_Planitia=Πεδιάδα Βορεάλης
+    Maxwell_Montes=Όρη Μάξγουελ
+
+    Laica_Crater=Κρατήρας Laica
+    Kachina_Chasmata=Χάσματα Kachina
+
+    Urvara_Crater=Κρατήρας Urvara
+    Kerwan_Crater=Κρατήρας Kerwan
+
+    Bosphorus_Regio=Περιοχή Βοσπόρου
+    Colchis_Regio=Περιοχή Κολχίδας
+    Chalybes_Regio=Περιοχή Χαλύβων
+
+    Conamara_Chaos=Χάος Conamara
+
+    Galileo_Regio=Περιοχή Galileo
+
+    Equatorial_Ridge=Ισημερινή ράχη
+
+    Verona_Rupes=Rupes Verona
+    Arden_Corona=Κορώνα Arden
+    Elsinore_Corona=Κορώνα Elsinore
+
+    Mommur_Chasma=Χάσμα Μόμουρ
+
+    Wunda_Crater=Κρατήρας Wunda
+    Vuver_Crater=Κρατήρας Vuver
+    Skynd_Crater=Κρατήρας Skynd
+
+    Telemachus=Τηλέμαχος
+    Ithaca_Chasma=Χάσμα Ιθάκης
+
+    Bogle_Crater=Κρατήρας Bogle
+    Lob_Crater=Κρατήρας Lob
+    Butz_Crater=Κρατήρας Butz
+
+    Palatine_Chasmata=Χάσματα Παλατίνης
+    Evander_Crater=Κρατήρας Έβαντερ
+
+    Tirawa_Crater=Κρατήρας Τιράβα
+
+    Tiger_Stripes=Ρίγες τίγρης
+
+    Senkyo_Ocean=Ωκεανός Senkyo
+    Fensal_Ocean=Ωκεανός Fensal
+    Shangri_La_Ocean=Ωκεανός Shangri La
+
+    Bona_Chasma=Χάσμα Bona
+
+    Pharos_Crater=Κρατήρας Pharos
+
+    Guttae=Guttae
+
+    Herschel_Crater=Κρατήρας Χέρσελ
+
+    Sputnik_Planitia=Πεδιάδα Sputnik
+
+    Serenity_Chasma=Χάσμα Serenity
+    Mordor_Macula=Κηλίδα Mordor
+
+    Metztli_Crater=Metztli Crater
+
+    Zethus_Crater=Zethus Crater
+
+[Challenges]
+    Liftoff_Title=Απογείωση
+    Liftoff=Απογείωση και προσγείωση με ασφάλεια
+
+    Reach10km_Title=Φτάσε 10 χλμ
+    Reach10km=Φτάσε σε ύψος 10 χλμ και προσγειώσου με ασφάλεια
+
+    ReachSpace_Title=Φτάσε στο Διάστημα
+    ReachSpace=Φτάσε σε ύψος %height%, μετά επιβιώσε στην επανείσοδο και προσγειώσου με ασφάλεια
+
+    Land100kmDownrange_Title=Προσγείωση 100 χλμ
+    Land100kmDownrange=Προσγειώσου τουλάχιστον 100 χλμ μακριά από την εξέδρα εκτόξευσης
+
+    ReachLowEarthOrbit_Title=Χαμηλή τροχιά Γης
+    ReachLowEarthOrbit=Φτάστε σε χαμηλή τροχιά Γης και προσγειωθείτε με ασφάλεια
+
+    ReachHighEarthOrbit_Title=Υψηλή τροχιά Γης
+    ReachHighEarthOrbit=Φτάστε σε υψηλή τροχιά Γης και προσγειωθείτε με ασφάλεια
+
+    MoonOrbit_Title=Τροχιά Σελήνης
+    MoonOrbit=Εισέλθετε σε χαμηλή τροχιά γύρω από τη Σελήνη και επιστρέψτε με ασφάλεια
+
+    MoonTour_Title=Γύρος Σελήνης
+    MoonTour=Προσγειωθείτε σε 3 διαφορετικές τοποθεσίες και επιστρέψτε με ασφάλεια
+
+    AsteroidImpact_Title=Σύγκρουση με αστεροειδή
+    AsteroidImpact=Συγκρουστείτε με την επιφάνεια του αιχμαλωτισμένου αστεροειδούς με ταχύτητα πάνω από 200 m/s
+
+    MarsGrandTour_Title=Μεγάλη περιοδεία Άρη
+    MarsGrandTour=Προσγειωθείτε στον Άρη, στον Φόβο και στον Δείμο σε μία πτήση και επιστρέψτε με ασφάλεια
+
+    VenusLanding_Title=Προσγείωση στην Αφροδίτη
+    VenusLanding=Κατεβείτε μέσω της πυκνής ατμόσφαιρας και προσγειωθείτε στην επιφάνεια της Αφροδίτης
+
+    VenusReturn_Title=Επιστροφή από την Αφροδίτη
+    VenusReturn=Προσγειωθείτε στην επιφάνεια της Αφροδίτης, ανεβείτε μέσω της πυκνής ατμόσφαιρας και επιστρέψτε με ασφάλεια
+
+    MercuryLanding_Title=Προσγείωση στον Ερμή
+    MercuryLanding=Προσγειωθείτε στην επιφάνεια του Ερμή
+
+    MercuryReturn_Title=Επιστροφή από τον Ερμή
+    MercuryReturn=Προσγειωθείτε στην επιφάνεια του Ερμή και επιστρέψτε με ασφάλεια
+
+[Achievements]
+    Reached_Karman_Line=Διασχίσατε τη γραμμή Κάρμαν, βγήκατε από την ατμόσφαιρα και φτάσατε στο διάστημα
+    Reached_Height=Φτάσατε σε ύψος %height%
+
+[Mod Loader]
+    Mods_Button=Τροποποιήσεις
+    Mods_Still_Loading=Η φόρτωση των τροποποιήσεων δεν έχει ολοκληρωθεί ακόμα. Παρακαλώ περιμένετε.
+    ModType_Label=Τύπος τροποποίησης: %type%
+    Version_Label=Έκδοση: %version%
+    CodeMod_Name=Τροποποίηση κώδικα
+    PartAssetPack_Name=Πακέτο εξαρτημάτων
+    TexturePack_Name=Πακέτο υφών
+    SolarSystemPack_Name=Πακέτο Ηλιακού Συστήματος
+    CodeModNotAllowedOnMobile=ΔΕΝ ΥΠΟΣΤΗΡΙΖΕΤΑΙ: Λόγω περιορισμών εκτέλεσης προσαρμοσμένου κώδικα σε κινητές συσκευές, οι τροποποιήσεις με προσαρμοσμένο κώδικα δεν υποστηρίζονται
+    Author_Label=Συγγραφέας: %name%
+    Changes_Warning=Θέλετε να επανεκκινήσετε το παιχνίδι τώρα ώστε οι αλλαγές στις τροποποιήσεις να τεθούν σε ισχύ;
+    Relaunch=Επανεκκίνηση
+
+    Set_ModsFolder_Question=Η επιλογή ενός φακέλου τροποποιήσεων θα μετακινήσει επίσης τα δεδομένα αποθήκευσης του παιχνιδιού σε αυτόν τον φάκελο.
+    Set_ModsFolder_Question=Τα δεδομένα σας θα αντιγραφούν αυτόματα στον φάκελο.
+
+    Lost_Access_Mods=Η πρόσβαση στον φάκελο αποθήκευσης έχει χαθεί.
+    Lost_Access_Mods=Χρησιμοποιήστε ξανά τον ίδιο φάκελο για να είναι προσβάσιμες οι αποθηκεύσεις.
+    Lost_Access_Mods=Ο παλιός φάκελος ήταν: %path%
+
+    Set_ModsFolder_Continue=Συνέχεια
+
+    Set_ModsFolder_Confirm_Copy=Θέλετε να αντιγράψετε όλες τις αποθηκεύσεις σας από:
+    Set_ModsFolder_Confirm_Copy=%oldPath%
+    Set_ModsFolder_Confirm_Copy=Προς:
+    Set_ModsFolder_Confirm_Copy=%newPath%
+    Set_ModsFolder_Confirm_Copy=Αυτό θα αντικαταστήσει τα δεδομένα αποθήκευσης στη νέα τοποθεσία και μπορεί να είναι καταστροφικό!
+
+[Notifications]
+    Notify_For_New_Releases=Θέλετε να ειδοποιηθείτε όταν κυκλοφορήσει νέα ενημέρωση;
+    Notify_Me=Ειδοποιήστε με!

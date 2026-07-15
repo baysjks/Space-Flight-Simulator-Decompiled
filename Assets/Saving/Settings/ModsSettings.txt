@@ -1,0 +1,8 @@
+{
+  "modsActive": {
+    "0xNim.ModInstaller.Mod": true
+  },
+  "assetPacksActive": {},
+  "texturePacksActive": {},
+  "solarSystemsActive": {}
+}

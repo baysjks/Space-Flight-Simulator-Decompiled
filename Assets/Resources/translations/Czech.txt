@@ -1,0 +1,1069 @@
+[None]
+    None=None
+    Font=normal
+
+[General]
+    Cancel=Zrušit
+    Close=Zavřít
+
+    On=Zapnuto
+    Off=Vypnuto
+
+    Open_Settings_Button=Nastavení
+    Open_Cheats_Button=Cheaty
+    Help=Nápověda
+
+    Build_Rocket=Sestavit raketu
+    Resume_Game=Pokračovat
+    Return_To_Main_Menu=Hlavní menu
+    Exit_To_Main_Menu=Opustit do menu
+
+[Main Menu]
+    Play=Hrát
+
+    Video_Tutorials_OpenButton=Video návody
+    Video_Orbit=Video - Oběžná dráha
+    Video_Moon=Video - Měsíc
+    Video_Dock=Video - Dokování
+
+    Development_Preview=Vývojový náhled
+    Development_Preview_Explanation=Vývojový náhled představuje budoucí aktualizace, na kterých pracujeme
+
+    Mod_Loader_OpenButton=Správce modů
+    Download_Mods=Stáhnout mody
+    Open_Mods_Folder=Otevřít složku modů
+
+    Community_OpenButton=Komunita
+    Community_Youtube=YouTube
+    Community_Discord=Discord
+    Community_Reddit=Reddit
+    Community_Forums=Fóra
+
+    Credits_OpenButton=Kredity
+
+    Credits_Text=<Size=70> Štefo Mai Morojna </size>
+    Credits_Text=Designér - Programátor - Umělec
+    Credits_Text=
+    Credits_Text=<Size=70> Jordi van der Molen </size>
+    Credits_Text=Programátor
+    Credits_Text=
+    Credits_Text=<Size=70> Chris Christo </size>
+    Credits_Text=Programátor
+    Credits_Text=
+    Credits_Text=<Size=70> Josh </size>
+    Credits_Text=Programátor
+    Credits_Text=
+    Credits_Text=<Size=70> Aidan Ginise </size>
+    Credits_Text=Programátor
+    Credits_Text=
+    Credits_Text=<Size=70> Andrey Onischenko </size>
+    Credits_Text=Programátor
+    Credits_Text=
+    Credits_Text=<Size=70> Aris Semertzidis </size>
+    Credits_Text=Programátor
+    Credits_Text=
+    Credits_Text=<Size=70> Davi Vasc </size>
+    Credits_Text=Skladatel
+    Credits_Text=
+    Credits_Text=<Size=70> Ashton Mills </size>
+    Credits_Text=Skladatel
+
+    First_Time_Playing_Question=Hrajete poprvé
+    First_Time_Playing_Question=Spaceflight Simulator?
+
+    First_Time_Playing_Yes=Poprvé
+    First_Time_Playing_No=Už hráno
+
+    Update_Available=Je k dispozici nová aktualizace!
+    Update_Available=
+    Update_Available=Aktuální verze: %old%
+    Update_Available=Nejnovější verze: %new%
+
+    Update_Confirm=Aktualizovat
+
+    Rate_Title=Chtěli byste ohodnotit nebo napsat recenzi hry?
+    Rate_Title=
+    Rate_Title=Velmi nám záleží na kvalitě naší hry, vaše zpětná vazba nám pomáhá ji zlepšovat
+    Rate_Title=
+    Rate_Title=I po tisících recenzí jich stále hodně čteme!
+
+    Rate_Confirm=Ohodnotit
+
+    Exit_Button=Ukončit
+    Close_Game=Ukončit hru?
+    Follow_Development=Sledujte vývoj
+
+[Worlds Menu]
+    Create_New_World_Button=Vytvořit nový svět
+    World_Delete=Smazat svět?
+
+# Create menu
+    Create_World_Title=Název světa
+    Default_World_Name=Můj svět
+    Select_Solar_System=Vyberte sluneční soustavu
+
+    Select_Solar_System__NotFound=Sluneční soustava nebyla nalezena:
+    Select_Solar_System__NotFound=%system%
+    Select_Solar_System__NotFound=
+    Select_Solar_System__NotFound=Vyberte novou sluneční soustavu
+
+    Default_Solar_System=Sluneční soustava (výchozí)
+    Custom_Solar_System=%name% (vlastní)
+
+# World info
+    World_Mode_Name=Režim: %value%
+    Mode_Sandbox=Pískoviště
+    Mode_Challenge=Výzva
+    Mode_Career=Kariéra
+
+    Allow_Cheats_Name=Povolit cheaty: %value%
+    Allow_Cheats_Label=Povolit cheaty
+
+    Allow_Quicksaves_Name=Povolit rychlé ukládání: %value%
+    Allow_Quicksaves_Label=Povolit rychlé ukládání
+
+    World_Difficulty_Name=Obtížnost: %value%
+    Difficulty_Easy=Snadná
+    Difficulty_Normal=Normální
+    Difficulty_Hard=Těžká
+    Difficulty_Medium=Střední
+    Difficulty_Extreme=Extrémní
+    Difficulty_Realistic=Realistický
+
+    World_SolarSystem_Name=Sluneční soustava: %value%
+
+    Last_Played=Naposledy hráno: před %value%
+    Just_Played=Naposledy hráno: před chvílí
+    Time_Played=Doba hraní: %value%
+
+[World Create Menu]
+    World_Create_Title=Vytvořit svět
+    World_Name_Label=Název světa:
+    Solar_System_Label=Sluneční soustava:
+    Mode_Label=Režim:
+    Difficulty_Label=Obtížnost:
+
+[Teleport Menu]
+    Teleport_Cheat=Teleportace
+    Teleport_Action=Teleportovat
+    Planet_Select=Nebeské těleso:
+    Surface_Teleport_Type=Povrch
+    Orbit_Teleport_Type=Oběžná dráha
+    Teleport_Longitude=Zeměpisná délka:
+    Teleport_Height=Výška (%unit%):
+    Teleport_Orbit_Prograde=Progradní
+    Teleport_Orbit_Retrograde=Retrográdní
+
+[Saving]
+# Blueprint stuff
+    Blueprints_Menu_Title=Plány
+    Unnamed_Blueprint=Nepojmenovaný plán
+    Save_Blueprint=Uložit plán
+    Load_Blueprint=Načíst plán
+    Cannot_Save_Empty_Build=Nelze uložit prázdný plán
+
+# Quicksave stuff
+    Quicksaves_Menu_Title=Rychlá uložení
+    Unnamed_Quicksave=Nepojmenované rychlé uložení
+    Create_Quicksave=Vytvořit rychlé uložení
+    Load_Quicksave=Načíst rychlé uložení
+
+# Save and load menus
+    Save=Uložit
+    Load=Načíst
+    Import=Importovat
+    Delete=Smazat
+    Rename=Přejmenovat
+    Create=Vytvořit
+    Delete_File_With_Type=Smazat %filename% %filetype%
+
+# In progress
+    Saving_In_Progress=Ukládání...
+    Loading_In_Progress=Načítání...
+    Importing_In_Progress=Importování...
+
+# filetype (injected)
+    Blueprint=Plán
+    Quicksave=Rychlé uložení
+
+# Ask overwrite menu
+    File_Already_Exists=%filetype% s tímto názvem již existuje
+    Overwrite_File=Přepsat %filetype%
+    New_File=Nový %filetype%
+
+# Load failure
+    Load_Failed=Nepodařilo se načíst %filetype% z %filepath%
+
+[Purchasing]
+    Open_Shop_Menu=Rozšíření
+    Open_Shop_Menu_2=Otevřít obchod
+    Expansions_List_Title=Rozšíření a balíčky
+    Bundles_List_Title=Balíčky
+    Parts_Expansion=Rozšíření součástí
+    Expand_View_Button=Rozbalit zobrazení
+    Redstone_Atlas_Pack=Redstone Atlas
+    Skins_Expansion=Rozšíření vzhledů
+    Gas_Giants_Expansion=Plynní obři
+    Ice_Giants_Expansion=Ledoví obři
+    Cheats_Expansion=Cheaty
+    Infinite_Area_Expansion=Nekonečná plocha
+    Builder_Bundle=Stavební balíček
+    Sandbox_Bundle=Balíček pískoviště
+    Full_Bundle=Kompletní balíček
+    Upgrade_To_Full_Bundle=Přejít na plný balíček
+    Most_Popular_Purchase=Nejoblíbenější!
+    No_Connection=[Žádné připojení]
+
+    Mac_Full_Version=Plná verze
+    View_Part_Expansion=Zobrazit rozšíření
+
+    Not_All_Parts_Are_Owned_Full_Version=Not all parts are owned
+    Not_All_Parts_Are_Owned_Full_Version=Disabled not owned parts
+    Not_All_Parts_Are_Owned_Full_Version=
+    Not_All_Parts_Are_Owned_Full_Version=View parts expansion?
+
+    More_Parts=Zobrazit rozšíření součástí
+    More_Skins=Zobrazit rozšíření vzhledů
+    Cannot_Use_Cheats_In_Career=Cheaty lze používat pouze ve světě v režimu pískoviště
+    Get_Infinite_Build_Area_Button=Získat nekonečnou stavěcí plochu
+    Get_Cheats_Expansion_Button=Získat rozšíření cheatů
+
+    Buy_Product=Koupit %product% za %price%
+
+    Timed_Sale_Text=%product_name% -%sale_percent%
+    Timed_Sale_Text=%time_left%
+
+    Time_Upgrade_Text=Upgradovat na %product_name% -%sale_percent%
+    Time_Upgrade_Text=%time_left%
+
+    Purchase_Thanks_Msg=Zakoupeno: %product%
+    Purchase_Thanks_Msg=
+    Purchase_Thanks_Msg=Děkujeme za vaši podporu!
+    Purchase_Thanks_Msg=Teď vyrazte objevovat hvězdy!
+
+    Owned=%product% (Vlastněno)
+    Restore_Open=Obnovit nákupy
+
+# Parts Expansion
+    PartsExpansion_Tanks=Široká škála palivových nádrží!
+    PartsExpansion_Engines=Výkonné raketové motory pro těžký náklad!
+    PartsExpansion_Parts=Součásti všech tvarů a velikostí!
+
+    PartsExpansion_Build=Velký prostor pro stavbu, aby vaše
+    PartsExpansion_Build=výtvory ožily!
+
+# Skins Expansion
+    SkinsExpansion_Tanks=Obarvěte své součásti v rozmanitých vzhledech!
+    SkinsExpansion_Interstages=Obarvěte vše od mezistupňů
+    SkinsExpansion_Nosecones=Až po nosové kužely
+    SkinsExpansion_Fairings=A dokonce i aerodynamické kryty
+
+# Planets Expansion
+    PlanetsExpansion_Jupiter=Prozkoumejte Jupiter a jeho čtyři měsíce!
+    PlanetsExpansion_Saturn=Navštivte Saturn, jeho působivé prstence a rozmanité měsíce!
+    PlanetsExpansion_SaturnMoons=Přistání v metanových oceánech Titanu a pozorujte gejzíry Enceladu!
+
+    PlanetsExpansion_Uranus=Objevte ledového obra Uran a jeho drsné měsíce.
+    PlanetsExpansion_Uranus=Prozkoumejte strmé útesy Mirandy a ledové pláně Ariela!
+
+    PlanetsExpansion_Neptune=Vydejte se k Neptunu, vzdálenému ledovému obra, a navštivte zachycený měsíc Triton!
+
+    PlanetsExpansion_Pluto=Navštivte Pluto a jeho binární měsíc Charon.
+    PlanetsExpansion_Pluto=Přistávejte na ledových krajinách a horách těchto vzdálených chladných světů!
+
+# Full bundle
+    FullBundle_Description=Získejte všechny rozšíření za zvýhodněnou cenu!
+
+    GoogleSignIn=Přihlásit se
+    GoogleSignOut=Odhlásit se
+    SignInForPurchaseRecovery=Přihlásit se pro vyzvednutí nákupů
+    CurrentGoogleAcc=Účet: %email%
+    RecoveredPurchases=Vyzvednuté nákupy:
+    PurchaseAddId=Přidat ID
+    PurchaseAlreadyRegistered=Toto ID nákupu již bylo zaregistrováno.
+    OrderNotFound=Nákup nebyl nalezen, ujistěte se, že je ID správné.
+
+    OrderNotProcessed=Tento nákup nebyl správně zpracován.
+    OrderNotProcessed=Mohlo dojít k jeho vrácení.
+
+    PurchaseNotConsumed=Tento nákup by měl fungovat normálně a nelze jej nárokovat.
+    PurchaseNotConsumed=Zkuste použít běžnou možnost obnovení.
+
+    RestoredSuccessfully=Tento nákup by měl fungovat normálně a nelze jej nárokovat.
+    RestoredSuccessfully=Zkuste použít běžnou možnost obnovení.
+
+[Sharing]
+    Share_Button=Sdílet plán
+    Upload_Blueprint_PC=Nahrát plán
+    Download_Blueprint_PC=Stáhnout plán
+    Share_Button_PC=Sdílet
+    Download_Confirm=Stáhnout
+    URL_Field_TextBox=URL plánu
+    Empty_Upload=Nelze nahrát prázdný plán
+    Uploading_Message=Nahrávání...
+    Upload_Fail=Nahrání plánu selhalo
+    Copied_URL_To_Clipboard=URL plánu zkopírována do schránky
+    Sharing_Enter_Prompt=Vyberte svět, do kterého chcete plán načíst
+    Must_Create_World_Download_BP=Musíte vytvořit svět, abyste mohli stahovat plány
+    Confirm_Download_Button=Stáhnout plán
+    Downloading_Message=Stahování...
+    Download_Fail=Stažení plánu selhalo
+    URL_Invalid=Neplatná URL plánu
+    Sharing_Connect_Fail=Nepodařilo se připojit k serverům sdílení
+
+[Settings Mobile]
+    Music_Name=Hudba
+    Sound_Name=Zvuk
+    Screen_Rotation_Name=Rotace obrazovky
+    FPS_Name=Snímky/s
+    Language_Name=Jazyk
+    Menu_Scale=Měřítko rozhraní
+    Menu_Opacity=Průhlednost rozhraní
+    Shakes_Name=Chvění kamery
+    Orbit_Line_Count=Počet čar oběžné dráhy
+    Anti_Aliasing=Vyhlazování
+    Set_Save_Location=Nastavit místo uložení
+    Change_Save_Location=Změnit umístění ukládání
+    Open_Save_Location=Otevřít umístění ukládání
+
+    Current_Save_Location=Aktuální umístění ukládání:
+    Current_Save_Location=%path%
+
+[Cheats]
+    Infinite_Build_Area_Name=Nekonečná oblast stavby
+    Part_Clipping_Name=Prolínání součástí
+    Infinite_Fuel_Name=Neomezené palivo
+    No_Atmospheric_Drag_Name=Bez atmosférického odporu
+    No_Collision_Damage_Name=Bez poškození při kolizích
+    No_Gravity_Name=Bez gravitace
+    No_Heat_Damage_Name=Bez poškození teplem
+    No_Burn_Marks_Name=Bez spálených stop
+    Refill_Fuel_Tanks=Doplnit palivové nádrže
+    Refilled_Tanks=Doplněny všechny palivové nádrže
+    Unlock_Cheats_Button=Odemknout cheaty
+
+    Unlock_Cheats_Warning=Povolením cheatů se váš svět v režimu Výzvy převede na svět v Režimu pískoviště.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Tato změna je nevratná.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Opravdu chcete pokračovat?
+
+[Tutorials]
+
+    Tut_Drag_And_Drop=Přetáhněte součásti
+    Tut_Drag_And_Drop=pro sestavení rakety
+
+    Tut_Part_Info=Klikněte pro zobrazení
+    Tut_Part_Info=informací o součásti
+
+    Tut_Use_Part=Klikněte na raketový motor pro jeho zapnutí!
+    Tut_Use_Part=(Klikněte na součásti pro jejich použití)
+
+    Tut_Retry=Upravte raketu
+    Tut_Retry=a zopakovat start?
+
+    Tut_Ignition=Zážeh!
+
+    Tut_Throttle=Nastavte plyn
+    Tut_Throttle=na 100%
+
+    Tut_Double_Click=Dvakrát klikněte pro výběr
+    Tut_Double_Click=všech připojených součástí
+
+    Tut_Symmetry_Mode=Režim symetrie
+    Tut_Area_Select=Podržte a přetáhněte pro výběr oblasti
+
+    Tut_Stages=Stupně vám umožňují aktivovat
+    Tut_Stages=více součástí najednou
+
+    Tut_Parachute=Použijte padáky k bezpečnému přistání
+    Tut_Parachute=vaší posádky na konci letu
+
+    Tut_Capsule=Malá kapsle s
+    Tut_Capsule=jedním astronautem uvnitř
+
+    Tut_Separator=Použijte oddělovače
+    Tut_Separator=k oddělení stupňů, když jim dojde palivo
+
+    Tut_Fuel_Tanks=Palivové nádrže
+    Tut_Rocket_Engines=Raketové motory
+    Tut_Example_Rockets=Ukázkové rakety
+    Tut_Infinite_Area=Nekonečná oblast lze povolit v cheatech
+
+    Tut_No_Fuel_Source=Raketový motor nemá
+    Tut_No_Fuel_Source=zdroj paliva
+
+[Hub]
+    Funds_Text=Prostředky: %funds%
+    Go_To_Space_Center=Vesmírné centrum
+    Exit_To_Space_Center=Opustit do vesmírného centra
+    Research_And_Development=Výzkum a vývoj %complete%/%total%
+    Challenges_Info=Výzvy: %complete%/%total%
+    Challenges_Button=Výzvy: %complete%/%total%
+    Challenges_Title=Výzvy:
+
+    Challenges_Completed=<size=55>Výzva splněna:</size>
+    Challenges_Completed=%challenge%
+
+    This_Is_Challenging_Game=Tato hra je náročná a
+    This_Is_Challenging_Game=vyžaduje trpělivost a vytrvalost
+
+    Rocket_Science_Is_Hard=Raketová věda je těžká
+    Dont_Give_Up=Nevzdávejte se, zkuste to dál a uspějete!
+    New_Part_Unlock_Available=Dostupné odemknutí nové součásti
+    Insufficient_Funds=Nedostatečné prostředky
+
+[Build]
+    Build_New_Rocket=Sestavit raketu
+    New=Nové
+    Expand_Last_Rocket=Pokračovat ve stavbě
+
+    Not_All_Parts_Owned=Nevlastníte všechny součásti
+    Not_All_Parts_Owned=Nevlastněné součásti jsou zakázány
+    Not_All_Parts_Owned=
+    Not_All_Parts_Owned=Zobrazit plnou verzi?
+
+    Symmetry_On=Symetrie: Zapnuto
+    Symmetry_Off=Symetrie: Vypnuto
+
+    Interior_View_On=Vnitřní pohled: Zapnuto
+    Interior_View_Off=Vnitřní pohled: Vypnuto
+
+    Launch_Button=Start
+    Move_Rocket_Button=Přesunout raketu
+
+# Clear build area
+    Clear_Warning=Vymazat oblast stavby?
+    Clear_Confirm=Vymazat
+    Auto_Detach_Capsule=Automatické odpojení kapsle
+
+# Launch warnings
+    Warnings_Title=UPOZORNĚNÍ:
+    Missing_Capsule=Vaše raketa nemá kapsli ani sondu, takže ji nelze ovládat
+    Missing_Parachute=Vaše raketa nemá padák
+    Missing_Heat_Shield=Vaše raketa nemá tepelný štít
+    Missing_Fuel_Popup=Žádný zdroj paliva
+
+    Too_Heavy=Vaše raketa je příliš těžká k vypuštění
+    Too_Heavy=%mass%
+    Too_Heavy=%thrust%
+
+    Launch_Anyway_Button=Startovat i tak
+
+    Launch_Horizontally_Ask=Startovat horizontálně?
+    Launch_Horizontally_Confirm=Startovat horizontálně
+    Launch_Vertically_Confirm=Startovat vertikálně
+
+# Example rockets
+    Example_Rockets_OpenMenu=Ukázkové rakety
+    Basic_Rocket=Základní raketa
+    Stages=Dvoustupňová raketa
+    Ideal_Stages=Třístupňová raketa
+    Lander=Měsíční přistávací modul
+
+[Map]
+    Toggle_Map_Button=Mapa
+    Escape=Zpět
+    Encounter=Přiblížení
+    Rendezvous=Sblížení
+    Transfer=Okno přenosu
+
+[Game]
+    Throttle_On=Zapnuto
+    Throttle_Off=Vypnuto
+    Ignition=ZAPÁLENÍ
+    RCS=RCS
+    Rocket_Has_No_RCS=Vaše raketa nemá RCS trysky
+
+# Game supports screen rotation, we split into 2 lines in vertical mode
+    Height_Terrain_Vertical=Výška (terénu):
+    Height_Terrain_Vertical=
+    Height_Terrain_Vertical=%height%
+
+    Height_Vertical=Výška:
+    Height_Vertical=
+    Height_Vertical=%height%
+
+    Velocity_Vertical=Rychlost:
+    Velocity_Vertical=
+    Velocity_Vertical=%speed%
+
+    Velocity_Relative_Vertical=Rychlost (relativní):
+    Velocity_Relative_Vertical=
+    Velocity_Relative_Vertical=%speed%
+
+    Distance_Relative_Vertical=Vzdálenost (relativní):
+    Distance_Relative_Vertical=
+    Distance_Relative_Vertical=%distance%
+
+    Angle_Vertical=Úhel:
+    Angle_Vertical=
+    Angle_Vertical=%angle% / %targetAngle%
+
+    Height_Terrain_Horizontal=Výška (terén): %height%
+    Height_Horizontal=Výška: %height%
+    Velocity_Horizontal=Rychlost: %speed%
+    Velocity_Relative_Horizontal=Rychlost (rel.): %speed%
+    Distance_Relative_Horizontal=Vzdálenost (rel.): %distance%
+    Angle_Horizontal=Úhel: %angle% / %targetAngle%
+
+    Relative_Velocity_Arrow=Relativní rychlost
+    Relative_Velocity_Arrow=%velocity%
+
+    Side_Velocity_Arrow=Boční rychlost
+    Side_Velocity_Arrow=%velocity%
+
+    Forward_Velocity_Arrow=Vzdálenost
+    Forward_Velocity_Arrow=%distance%
+    Forward_Velocity_Arrow=
+    Forward_Velocity_Arrow=Rychlost
+    Forward_Velocity_Arrow=%velocity%
+
+[Failure menu]
+    Failure_Cause=PŘÍČINA SELHÁNÍ:
+    Failure_Crash_Into_Rocket=Srazil se s jinou raketou
+    Failure_Crash_Into_The_Ocean=Spadl do oceánu
+    Failure_Burn_Up=Shořel při znovuvstupu
+
+[Dynamic_Planet_Specific]
+    Failure_Crash_Into_Terrain=Narazil do povrchu %planet{1}%
+    LandAndReturn_Title=Přistání na %planet{0}%
+    LandAndReturn=Přistát na povrch %planet{0}% a pak se bezpečně vrátit
+    Survived_Reentry=Přežil návrat do atmosféry %planet{3}%, maximální teplota %temperature%
+
+    Reached_Low_Orbit=Dosáhl nízké oběžné dráhy %planet{0}%
+    Reached_High_Orbit=Dosáhl vysoké oběžné dráhy %planet{0}%
+    Descend_Low_Orbit=Sestoupil na nízkou oběžnou dráhu %planet{0}%
+    Capture_Low_Orbit=Zachycen na nízké oběžné dráze %planet{0}%
+    Capture_High_Orbit=Zachycen na vysoké oběžné dráze %planet{0}%
+
+    Entered_Lower_Atmosphere=Vstoupil do nižší atmosféry %planet{3}%
+    Entered_Upper_Atmosphere=Vstoupeno do horní atmosféry %planet{3}%
+    Left_Lower_Atmosphere=Dosaženo horní atmosféry %planet{3}%
+    Left_Upper_Atmosphere=Uniknuto z atmosféry %planet{3}%
+
+    Landed=Přistálo na povrchu %planet{1}%
+
+    Landed_At_Landmark=Přistálo na povrchu %planet{1}%
+    Landed_At_Landmark=<size=55>Místo: %landmark%</size>
+
+    Landed_At_Landmark__Short=Přistálo na povrchu %planet{1}%
+    Landed_At_Landmark__Short=- %landmark% -
+
+    Crashed_Into_Terrain=Zřítilo se na povrch %planet{1}%
+
+    Entered_SOI=Vstoupilo do sféry vlivu %planet{1}%
+    Escaped_SOI=Opustilo sféru vlivu %planet{1}%
+
+    Docked_Suborbital=Dokováno na suborbitální dráze %planet{1}%
+    Docked_Orbit_Low=Dokováno na nízké oběžné dráze %planet{0}%
+    Docked_Orbit_Transfer=Dokováno na přechodové oběžné dráze %planet{1}%
+    Docked_Orbit_High=Dokováno na vysoké oběžné dráze %planet{0}%
+    Docked_Escape=Dokováno na únikové trajektorii %planet{1}%
+    Docked_Surface=Dokováno na povrchu %planet{1}%
+
+    Recover_Home=Bezpečně vráceno na %planet{1}%
+
+[End mission menu]
+    Recover_Rocket=Vyzvednout
+    Destroy_Rocket=Zničit
+    Debris_Recover=Vyzvednout trosky
+    Debris_Destroy=Zničit trosky
+    Debris_Recover_Title=Vyzvednout trosky?
+    Debris_Destroy_Title=Zničit trosky?
+    View_Mission_Log=Zobrazit záznam letu
+
+# Restart menu
+    Restart_Mission_To_Launch_Warning=UPOZORNĚNÍ:
+    Restart_Mission_To_Launch_Warning=Tímto se vrátí veškerý postup od posledního startu
+
+    Restart_Mission_To_Build_Warning=UPOZORNĚNÍ:
+    Restart_Mission_To_Build_Warning=Tímto se vrátí veškerý postup od posledního startu
+
+    Restart_Mission_To_Launch=Vrátit ke startu
+    Restart_Mission_To_Build=Vrátit do stavby
+    Revert_30_Secs=Vrátit o 30 s
+    Revert_3_Min=Vrátit o 3 min
+
+# End mission menu
+    End_Challenges_Title=Výzvy:
+    End_Logs_Title=Záznam mise:
+    Continue_To_Log=Pokračovat
+    Back_To_Challenges=Zpět
+
+# Clear space junk/debris
+    Clear_Debris_Warning=Vyčistit trosky?\n\nTímto odstraníte všechny nekontrolovatelné rakety
+    Clear_Debris_Confirm=Vyčistit trosky
+
+# Select menu
+    Navigate_To=Navigovat na
+    End_Navigation=Ukončit navigaci
+    Focus=Zaostřit
+    Unfocus=Zrušit zaostření
+    Track=Sledovat
+    Stop_Tracking=Přestat sledovat
+    Switch_To=Přepnout na
+
+[Rocket]
+    Default_Rocket_Name=Raketa
+    No_Control_Msg=Bez ovládání
+
+[Timewarp]
+    Msg_Timewarp_Speed=Zrychlení času %speed%x
+
+    Cannot_Timewarp_Below_Basic=Nelze zrychlit čas pod %height%
+    Cannot_Timewarp_Below=Nelze zrychlit čas na více než %speed%x, pokud jste pod %height%
+    Cannot_Timewarp_While_Moving_On_Surface=Nelze zrychlit čas nad %speed%x při pohybu po povrchu
+    Cannot_Timewarp_While_Moving_Water=Nelze zrychlit čas nad %speed%x při pohybu ve vodě
+    Cannot_Timewarp_While_Accelerating=Nelze zrychlit čas nad %speed%x během zrychlení
+    Cannot_Use_Part_While_Timewarping=Nelze použít %part% při zrychlení času
+    Cannot_Turn_While_Timewarping=Nelze otáčet během zrychlení času
+
+    Timewarp_To_Button=Zrychlit zde
+
+[Units]
+    Thrust_To_Weight_Ratio=Tah / Hmotnost: %value%
+    Mass=Hmotnost: %value%t
+    Density=Hustota: %value%
+    Thrust=Tah: %value%t
+    Burn_Time=Doba hoření: %value%s
+    Efficiency=Účinnost: %value% Isp
+    Mass_Unit=t
+    Meter_Unit=m
+    Km_Unit=km
+    Meter_Per_Second_Unit=m/s
+
+[Timestamps]
+    Second_Short=%value%s
+    Minute_Short=%value%m
+    Hour_Short=%value%h
+    Day_Short=%value%d
+
+[Resource Types]
+    Solid_Fuel=Tuhé palivo
+    Liquid_Fuel=Tekuté palivo
+
+[Resource Uses]
+    Resource_Bars_Title=%resource_name%:
+    Info_Resource_Amount=%resource%: %amount%
+    Msg_No_Resource_Source=Žádný zdroj %resource%
+    Msg_No_Resource_Left=%resource% vyčerpáno
+
+[Part Categories]
+    Basic_Parts=Základní
+    Six_Wide_Parts=6 široké
+    Eight_Wide_Parts=8 široké
+    Ten_Wide_Parts=10 široké
+    Twelve_Wide_Parts=12 široké
+    Engine_Parts=Raketové motory
+    Aerodynamics_Parts=Aerodynamika
+    Fairings_Parts=Aerodynamické kryty
+    Structural_Parts=Konstrukční
+    Other_Parts=Ostatní
+    Redstone_Atlas=Redstone Atlas
+    Boosters=Urýchlovače
+
+[Part Names]
+    Capsule_Name=Kapsle
+    Probe_Name=Sonda
+    Parachute_Name=Padák
+
+    Kolibri_Engine_Name=Kolibri Raketový motor
+    Hawk_Engine_Name=Hawk Raketový motor
+    Valiant_Engine_Name=Valiant Raketový motor
+    Titan_Engine_Name=Titan Raketový motor
+    Frontier_Engine_Name=Frontier Raketový motor
+    Peregrine_Engine_Name=Raketový motor Peregrine
+    Ion_Engine_Name=Ionový motor
+    RCS_Thruster_Name=RCS tryska
+
+    Solid_Rocket_Booster=Pevný raketový urychlovač
+
+    Fuel_Tank_Name=Palivová nádrž
+    Separator_Name=Oddělovač stupňů
+    Side_Separator_Name=Boční oddělovač
+    Structural_Part_Name=Konstrukční díl
+    Landing_Leg_Name=Přistávací noha
+    Aerodynamic_Nose_Cone_Name=Aerodynamický nosový kužel
+    Aerodynamic_Fuselage_Name=Aerodynamický trup
+    Fairing_Name=Aerodynamický kryt
+    Rover_Wheel_Name=Kolo roveru
+    Docking_Port_Name=Dokovací port
+    Solar_Panel_Name=Solární panel
+    Battery_Name=Baterie
+    RTG_Name=RTG
+    Heat_Shield_Name=Tepelný štít
+    Fuel_Pipe_Name=Palivová trubka
+    A_7_Engine_Name=Raketový motor A-7
+    Side_Cover_Name=Boční kryt
+    Cover_name=Kryt
+    Fuselage_Name=Trup
+    LR_89_5_Engine_Name=Raketový motor LR-89-5
+    LR_105_5_Engine_Name=Raketový motor LR-105-5
+    Adapter_Name=Adaptér
+    Engine_Base_Name=Základna motoru
+    Retro_Pack_Name=Retro balíček
+    LES_Name=Systém nouzového úniku při startu
+
+[Part Descriptions]
+    Capsule_Description=Malá kapsle pro jednoho astronauta
+    Probe_Description=Bezosádková sonda používaná pro jednosměrné mise
+    Parachute_Description=Padák používaný při přistání
+    Fuel_Tank_Description=Palivová nádrž pro kapalné palivo a kapalný kyslík
+    Separator_Description=Vertikální oddělovač používaný k odpojení prázdných stupňů
+    Side_Separator_Description=Horizontální oddělovač používaný k odpojení bočních urychlovačů
+    Landing_Leg_Description=Vysouvací a zasouvací přistávací noha pro přistání na povrchu měsíců a planet
+    Structural_Part_Description=Lehká a pevná konstrukční součást
+    Hawk_Engine_Description=Raketový motor s vysokým tahem a nižší účinností, obvykle používaný v prvním stupni rakety
+    Titan_Engine_Description=Raketový motor s vysokým tahem a nižší účinností, obvykle používaný v prvním stupni rakety
+    Valiant_Engine_Description=Raketový motor s vysokou účinností a nízkým tahem. Používá se ve vesmíru, když vysoký tah není prioritou
+    Frontier_Engine_Description=Raketový motor s vysokou účinností a nízkým tahem. Používá se ve vesmíru, když vysoký tah není prioritou
+    Kolibri_Engine_Description=Drobný motor určený pro přistávací moduly
+    Ion_Engine_Description=Iontový motor s nízkým tahem a mimořádně vysokou účinností
+    RCS_Thruster_Description=Sada malých směrových trysek používaná při dokování
+
+    Booster_Description=Má vysoký tah, nízkou účinnost
+    Booster_Description=Po zapálení nelze vypnout ani regulovat tah
+
+    Aerodynamic_Nose_Cone_Description=Aerodynamický nosový kužel používaný ke zlepšení aerodynamiky bočních urychlovačů
+    Aerodynamic_Fuselage_Description=Aerodynamický kryt používaný k zakrytí motorů
+    Fairing_Description=Aerodynamický kryt používaný k uzavření užitečného nákladu
+    Battery_Description=Baterie sloužící k ukládání elektrické energie
+    Solar_Panel_Description=Solární panel, který generuje energii po vysunutí
+    RTG_Description=Radioizotopový termoelektrický generátor (RTG)
+    Rover_Wheel_Description=Kolo roveru pro pohyb po povrchu planet
+    Docking_Port_Description=Dokovací port používaný ke spojení dvou vozidel
+    Heat_Shield_Description=Tepelný štít používaný k přežití při znovuvstupu do atmosféry
+    Fuel_Pipe_Description=Potrubí pro přenos paliva
+
+[Modules]
+    Torque_Module_Torque=Točivý moment: %value%kN
+    Separation_Force=Síla oddělení: %value%kN
+    Magnet_Force=Magnetická síla: %value%kN
+
+    Max_Heat_Tolerance=Tepelná odolnost: %temperature%
+
+    State_On{0}=Zapnuto
+    State_Off{0}=Vypnuto
+
+    Engine_Module_State=Raketový motor %state%
+    Engine_On_Label=Motor zapnutý
+    Gimbal_On_Label=Gimbal zapnutý
+
+    Booster_On=Urýchlovač: Zapnuto
+    Booster_Off=Urýchlovač: Vypnuto
+    Cannot_Ignite_Covered_Booster=Nelze zažehnout zakrytý urychlovač
+    Booster_Cannot_Be_Off=Urýchlovače na pevné palivo nelze po zažehnutí vypnout
+
+    Msg_RCS_Module_State=RCS %state%
+
+    Wheel_Module_State=Kolo roveru %state%
+    Wheel_On_Label=Kolo zapnuto
+
+    Panel_Expanded=Rozloženo
+    Landing_Leg_Expanded=Vysunuto
+
+    Detach_Edges_Label=Oddělit hrany
+    Adapt_To_Tanks_Label=Přizpůsobit palivovým nádržím
+
+    Info_Parachute_Max_Height=Max. výška rozvinutí: %height%
+    Msg_Cannot_Deploy_Parachute_In_Vacuum=Nelze nasadit padák ve vakuu
+    Msg_Cannot_Deploy_Parachute_Above=Nelze nasadit padák nad %height%
+    Msg_Cannot_Fully_Deploy_Above=Nelze zcela rozvinout padák nad %height%
+    Msg_Cannot_Deploy_Parachute_While_Faster=Nelze nasadit padák při rychlosti vyšší než %velocity%
+    Msg_Cannot_Deploy_Parachute_While_Not_Moving=Nelze nasadit padák, když se nepohybujete
+    Msg_Cannot_Deploy_Parachute_Under_Water=Nelze nasadit padák pod vodou
+    Msg_Parachute_Half_Deployed=Padák částečně rozvinut
+    Msg_Parachute_Fully_Deployed=Padák plně rozvinut
+    Msg_Parachute_Cut=Padák odhozen
+
+[Part Pick Categories]
+# Part Categories in Pick Part Menu
+    Part_Pick_Category_Aero=Aero
+    Part_Pick_Category_Parachutes=Padáky
+    Part_Pick_Category_Engines=Raketové motory
+    Part_Pick_Category_Structural=Konstrukční
+    Part_Pick_Category_Utility=Užitečné
+    Part_Pick_Category_Control=Ovládání
+    Part_Pick_Category_Landing=Přistání
+    Part_Pick_Category_Electricity=Elektrika
+
+    Part_Pick_Category_Fuel=Palivové
+    Part_Pick_Category_Fuel=nádrže
+
+    Part_Pick_Category_Fairings=Aerodynamické kryty
+    Part_Pick_Category_Wheels=Kola
+    Part_Pick_Category_Docking=Dokování
+
+    Part_Pick_Category_Heat_Protection=Tepelné
+    Part_Pick_Category_Heat_Protection=štíty
+
+    Part_Pick_Category_Staging=Stupně
+    Part_Pick_Category_Mounts=Držáky
+
+[Planets]
+    Sun{0}=Slunce
+    Sun{1}=Slunce
+    Sun{2}=Slunci
+    Mercury{0}=Merkur
+    Mercury{1}=Merkura
+    Mercury{2}=Merkuru
+    Venus{0}=Venuše
+    Venus{1}=Venuše
+    Venus{2}=Venuši
+    Earth{0}=Země
+    Earth{1}=Země
+    Earth{2}=Zemi
+    Moon{0}=Měsíc
+    Moon{1}=Měsíce
+    Moon{2}=Měsíci
+    Near_Earth_Asteroid{0}=Zachycený asteroid
+    Near_Earth_Asteroid{1}=Zachyceného asteroidu
+    Near_Earth_Asteroid{2}=Zachyceném asteroidu
+    Mars{0}=Mars
+    Mars{1}=Marsu
+    Mars{2}=Marsu
+    Phobos{0}=Phobos
+    Phobos{1}=Phobosu
+    Phobos{2}=Phobosu
+    Deimos{0}=Deimos
+    Deimos{1}=Deimosu
+    Deimos{2}=Deimosu
+    Ceres{0}=Ceres
+    Ceres{1}=Ceresu
+    Ceres{2}=Ceresu
+    Jupiter{0}=Jupiter
+    Jupiter{1}=Jupitera
+    Jupiter{2}=Jupiteru
+    Europa{0}=Europa
+    Europa{1}=Europy
+    Europa{2}=Europě
+    Ganymede{0}=Ganymed
+    Ganymede{1}=Ganymeda
+    Ganymede{2}=Ganymedu
+    Io{0}=Io
+    Io{1}=Io
+    Io{2}=Io
+    Callisto{0}=Kallisto
+    Callisto{1}=Kallista
+    Callisto{2}=Kallistu
+    Thebe{0}=Thebe
+    Saturn{0}=Saturn
+    Saturn{1}=Saturnu
+    Saturn{2}=Saturnu
+    Pan{0}=Pan
+    Pan{1}=Panu
+    Pan{2}=Panu
+    Enceladus{0}=Enceladus
+    Enceladus{1}=Enceladu
+    Enceladus{2}=Enceladu
+    Iapetus{0}=Iapetus
+    Iapetus{1}=Iapetu
+    Iapetus{2}=Iapetu
+    Titan{0}=Titan
+    Titan{1}=Titanu
+    Titan{2}=Titanu
+    Rhea{0}=Rhea
+    Tethys{0}=Tethys
+    Dione{0}=Dione
+    Mimas{0}=Mimas
+    Uranus{0}=Uran
+    Uranus{1}=Uranu
+    Uranus{2}=Uranu
+    Miranda{0}=Miranda
+    Miranda{1}=Mirandy
+    Miranda{2}=Mirandě
+    Ariel{0}=Ariel
+    Ariel{1}=Ariela
+    Ariel{2}=Arielu
+    Titania{0}=Titania
+    Titania{1}=Titanie
+    Titania{2}=Titanii
+    Umbriel{0}=Umbriel
+    Oberon{0}=Oberon
+    Puck{0}=Puck
+    Neptune{0}=Neptun
+    Neptune{1}=Neptunu
+    Neptune{2}=Neptunu
+    Proteus{0}=Proteus
+    Proteus{1}=Protea
+    Proteus{2}=Proteovi
+    Triton{0}=Triton
+    Triton{1}=Tritonu
+    Triton{2}=Tritonu
+    Naiad{0}=Naiad
+    Pluto{0}=Pluto
+    Pluto{1}=Pluta
+    Pluto{2}=Plutu
+    Charon{0}=Charon
+    Charon{1}=Charonu
+    Charon{2}=Charonu
+    Nix{0}=Nix
+
+[Landmarks]
+    Sea_of_Tranquility=Moře klidu
+    Sea_of_Serenity=Moře jasnosti
+    Ocean_of_Storms=Oceán bouří
+    Copernicus_Crater=Kráter Copernicus
+    Tycho_Crater=Kráter Tycho
+
+    Olympus_Mons=Olympus Mons
+    Valles_Marineris=Valles Marineris
+    Gale_Crater=Kráter Gale
+    Hellas_Planitia=Hellas Planitia
+    Arcadia_Planitia=Arcadia Planitia
+    Utopia_Planitia=Utopia Planitia
+    Jezero_Crater=Kráter Jezero
+
+    Stickney_Crater=Kráter Stickney
+
+    Voltaire_Crater=Kráter Voltaire
+    Swift_Crater=Kráter Swift
+
+    Atalanta_Planitia=Atalanta Planitia
+    Lavinia_Planitia=Lavinia Planitia
+
+    Caloris_Planitia=Caloris Planitia
+    Borealis_Planitia=Borealis Planitia
+    Maxwell_Montes=Maxwell Montes
+
+    Laica_Crater=Kráter Laica
+    Kachina_Chasmata=Kachina Chasmata
+
+    Urvara_Crater=Urvara Crater
+    Kerwan_Crater=Kerwan Crater
+
+    Bosphorus_Regio=Bosphorus Regio
+    Colchis_Regio=Colchis Regio
+    Chalybes_Regio=Chalybes Regio
+
+    Conamara_Chaos=Conamara Chaos
+
+    Galileo_Regio=Galileo Regio
+
+    Equatorial_Ridge=Equatorial Ridge
+
+    Verona_Rupes=Verona Rupes
+    Arden_Corona=Arden Corona
+    Elsinore_Corona=Elsinore Corona
+
+    Mommur_Chasma=Mommur Chasma
+
+    Wunda_Crater=Kráter Wunda
+    Vuver_Crater=Kráter Vuver
+    Skynd_Crater=Kráter Skynd
+
+    Telemachus=Telemachus
+    Ithaca_Chasma=Ithaca Chasma
+
+    Bogle_Crater=Kráter Bogle
+    Lob_Crater=Kráter Lob
+    Butz_Crater=Kráter Butz
+
+    Palatine_Chasmata=Palatinovy kaňony
+    Evander_Crater=Kráter Evander
+
+    Tirawa_Crater=Kráter Tirawa
+
+    Tiger_Stripes=Tiger Stripes
+
+    Senkyo_Ocean=Senkyo Ocean
+    Fensal_Ocean=Fensal Ocean
+    Shangri_La_Ocean=Shangri La Ocean
+
+    Bona_Chasma=Bona Chasma
+
+    Pharos_Crater=Pharos Crater
+
+    Guttae=Guttae
+
+    Herschel_Crater=kráter Herschel
+
+    Sputnik_Planitia=Sputnik Planitia
+
+    Serenity_Chasma=Serenity Chasma
+    Mordor_Macula=Mordor Macula
+
+    Metztli_Crater=Kráter Metztli
+
+    Zethus_Crater=Kráter Zethus
+
+[Challenges]
+    Liftoff_Title=Vzlet
+    Liftoff=Vzlet a bezpečné přistání
+
+    Reach10km_Title=Dosáhnout 10 km
+    Reach10km=Dosáhnout 10 km a bezpečně přistát
+
+    ReachSpace_Title=Dosáhnout vesmíru
+    ReachSpace=Dosáhnout %height%, poté přežít návrat do atmosféry a bezpečně přistát
+
+    Land100kmDownrange_Title=Přistát 100 km
+    Land100kmDownrange=Přistát nejméně 100 km od odpalovací rampy
+
+    ReachLowEarthOrbit_Title=Dosažení nízké oběžné dráhy Země
+    ReachLowEarthOrbit=Dostaňte se na nízkou oběžnou dráhu Země a poté bezpečně přistaňte
+
+    ReachHighEarthOrbit_Title=Dosažení vysoké oběžné dráhy Země
+    ReachHighEarthOrbit=Dostaňte se na vysokou oběžnou dráhu Země a poté bezpečně přistaňte
+
+    MoonOrbit_Title=Měsíční oběžná dráha
+    MoonOrbit=Vstupte na nízkou oběžnou dráhu Měsíce a poté se bezpečně vraťte
+
+    MoonTour_Title=Měsíční okruh
+    MoonTour=Přistaňte na 3 různých lokalitách Měsíce a poté se bezpečně vraťte
+
+    AsteroidImpact_Title=Náraz do asteroidu
+    AsteroidImpact=Nabourejte do povrchu zachyceného asteroidu rychlostí přes 200 m/s
+
+    MarsGrandTour_Title=Velké marsovské putování
+    MarsGrandTour=Přistaňte na Marsu, Fobovi a Deimóse v jednom letu a poté se bezpečně vraťte
+
+    VenusLanding_Title=Přistání na Venuši
+    VenusLanding=Sestupte skrz hustou atmosféru a přistaňte na povrchu Venuše
+
+    VenusReturn_Title=Návrat z Venuše
+    VenusReturn=Přistaňte na povrchu Venuše, poté vystoupejte skrz hustou atmosféru a bezpečně se vraťte
+
+    MercuryLanding_Title=Přistání na Merkuru
+    MercuryLanding=Přistaňte na povrchu Merkuru
+
+    MercuryReturn_Title=Návrat z Merkuru
+    MercuryReturn=Přistaňte na povrchu Merkuru a poté se bezpečně vraťte
+
+[Achievements]
+    Reached_Karman_Line=Překročili jste Kármánovu hranici, opustili atmosféru a vstoupili do vesmíru
+    Reached_Height=Dosáhli jste výšky %height%
+
+[Mod Loader]
+    Mods_Button=Mody
+    Mods_Still_Loading=Načítání modů ještě není dokončeno. Počkejte prosím.
+    ModType_Label=Typ modu: %type%
+    Version_Label=Verze: %version%
+    CodeMod_Name=Kódový mod
+    PartAssetPack_Name=Balíček součástí
+    TexturePack_Name=Balíček textur
+    SolarSystemPack_Name=Balíček sluneční soustavy
+    CodeModNotAllowedOnMobile=NEPODPOROVÁNO: Kvůli omezením při spouštění vlastního kódu na mobilních zařízeních nejsou modifikace s vlastním kódem podporovány
+    Author_Label=Autor: %name%
+    Changes_Warning=Chcete nyní restartovat hru, aby se změny v modifikacích projevily?
+    Relaunch=Restartovat
+
+    Set_ModsFolder_Question=Výběrem složky s modifikacemi se také přesunou soubory uložených her do této složky.
+    Set_ModsFolder_Question=Vaše data budou do té složky automaticky zkopírována.
+
+    Lost_Access_Mods=Přístup ke složce úložiště byl ztracen.
+    Lost_Access_Mods=Pro opětovný přístup k uloženým souborům použijte stejnou složku.
+    Lost_Access_Mods=Původní složka byla: %path%
+
+    Set_ModsFolder_Continue=Pokračovat
+
+    Set_ModsFolder_Confirm_Copy=Chcete zkopírovat všechna svá uložená data z:
+    Set_ModsFolder_Confirm_Copy=%oldPath%
+    Set_ModsFolder_Confirm_Copy=Do:
+    Set_ModsFolder_Confirm_Copy=%newPath%
+    Set_ModsFolder_Confirm_Copy=Tímto se přepíší data na novém místě a může to vést ke ztrátě dat!
+
+[Notifications]
+    Notify_For_New_Releases=Chcete být upozorněni, až vyjde nová aktualizace?
+    Notify_Me=Upozornit mě

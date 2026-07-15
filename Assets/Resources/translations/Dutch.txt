@@ -1,0 +1,1078 @@
+[None]
+    None=None
+    Font=normal
+
+[General]
+    Cancel=Annuleren
+    Close=Sluiten
+
+    On=Aan
+    Off=Uit
+
+    Open_Settings_Button=Instellingen
+    Open_Cheats_Button=Cheats
+    Help=Help
+
+    Build_Rocket=Raket bouwen
+    Resume_Game=Spel hervatten
+    Return_To_Main_Menu=Hoofdmenu
+    Exit_To_Main_Menu=Terug naar hoofdmenu
+
+[Main Menu]
+    Play=Spelen
+
+    Video_Tutorials_OpenButton=Videotutorials
+    Video_Orbit=Baantutorial
+    Video_Moon=Maantutorial
+    Video_Dock=Dockingtutorial
+
+    Development_Preview=Ontwikkelingspreview
+    Development_Preview_Explanation=De ontwikkelingspreview toont toekomstige updates waaraan we werken
+
+    Mod_Loader_OpenButton=Mod Loader
+    Download_Mods=Mods downloaden
+    Open_Mods_Folder=Mods-map openen
+
+    Community_OpenButton=Community
+    Community_Youtube=YouTube
+    Community_Discord=Discord
+    Community_Reddit=Reddit
+    Community_Forums=Forums
+
+    Credits_OpenButton=Credits
+
+    Credits_Text=<Size=70> Štefo Mai Morojna </size>
+    Credits_Text=Ontwerper - Programmeur - Artiest
+    Credits_Text=
+    Credits_Text=<Size=70> Jordi van der Molen </size>
+    Credits_Text=Programmeur
+    Credits_Text=
+    Credits_Text=<Size=70> Chris Christo </size>
+    Credits_Text=Programmeur
+    Credits_Text=
+    Credits_Text=<Size=70> Josh </size>
+    Credits_Text=Programmeur
+    Credits_Text=
+    Credits_Text=<Size=70> Aidan Ginise </size>
+    Credits_Text=Programmeur
+    Credits_Text=
+    Credits_Text=<Size=70> Andrey Onischenko </size>
+    Credits_Text=Programmeur
+    Credits_Text=
+    Credits_Text=<Size=70> Aris Semertzidis </size>
+    Credits_Text=Programmeur
+    Credits_Text=
+    Credits_Text=<Size=70> Davi Vasc </size>
+    Credits_Text=Componist
+    Credits_Text=
+    Credits_Text=<Size=70> Ashton Mills </size>
+    Credits_Text=Componist
+
+    First_Time_Playing_Question=Speel je Spaceflight Simulator
+    First_Time_Playing_Question=voor het eerst?
+
+    First_Time_Playing_Yes=Eerste keer spelen
+    First_Time_Playing_No=Eerder gespeeld
+
+    Update_Available=Er is een nieuwe update beschikbaar!
+    Update_Available=
+    Update_Available=Huidige versie: %old%
+    Update_Available=Nieuwste versie: %new%
+
+    Update_Confirm=Updaten
+
+    Rate_Title=Wil je het spel beoordelen of een recensie geven?
+    Rate_Title=
+    Rate_Title=We vinden de kwaliteit van ons spel erg belangrijk, je feedback helpt ons het te verbeteren
+    Rate_Title=
+    Rate_Title=Zelfs na duizenden recensies lezen we er nog steeds vele!
+
+    Rate_Confirm=Beoordelen
+
+    Exit_Button=Afsluiten
+    Close_Game=Spel sluiten?
+    Follow_Development=Volg de ontwikkeling
+
+[Worlds Menu]
+    Create_New_World_Button=Wereld creëren
+    World_Delete=Wereld verwijderen?
+
+# Create menu
+    Create_World_Title=Naam wereld
+    Default_World_Name=Mijn wereld
+    Select_Solar_System=Selecteer het zonnestelsel van de wereld
+
+    Select_Solar_System__NotFound=Zonnestelsel kon niet worden gevonden:
+    Select_Solar_System__NotFound=%system%
+    Select_Solar_System__NotFound=
+    Select_Solar_System__NotFound=Selecteer een nieuw zonnestelsel
+
+    Default_Solar_System=Zonnestelsel (standaard)
+    Custom_Solar_System=%name% (aangepast)
+
+# World info
+    World_Mode_Name=Modus: %value%
+    Mode_Sandbox=Zandbak
+    Mode_Challenge=Uitdaging
+    Mode_Career=Carrière
+
+    Allow_Cheats_Name=Cheats toestaan: %value%
+    Allow_Cheats_Label=Cheats toestaan
+
+    Allow_Quicksaves_Name=Quicksaves toestaan: %value%
+    Allow_Quicksaves_Label=Quicksaves toestaan
+
+    World_Difficulty_Name=Moeilijkheidsgraad: %value%
+    Difficulty_Easy=Makkelijk
+    Difficulty_Normal=Normaal
+    Difficulty_Hard=Moeilijk
+    Difficulty_Medium=Gemiddeld
+    Difficulty_Extreme=Extreem
+    Difficulty_Realistic=Realistisch
+
+    World_SolarSystem_Name=Zonnestelsel: %value%
+
+    Last_Played=Laatst gespeeld: %value% geleden
+    Just_Played=Laatst gespeeld: Een moment geleden
+    Time_Played=Speeltijd: %value%
+
+[World Create Menu]
+    World_Create_Title=Wereld maken
+    World_Name_Label=Wereldnaam:
+    Solar_System_Label=Zonnestelsel:
+    Mode_Label=Modus:
+    Difficulty_Label=Moeilijkheidsgraad:
+
+[Teleport Menu]
+    Teleport_Cheat=Teleporteren
+    Teleport_Action=Teleporteren
+    Planet_Select=Hemellichaam:
+    Surface_Teleport_Type=Oppervlak
+    Orbit_Teleport_Type=Baan
+    Teleport_Longitude=Lengtegraad:
+    Teleport_Height=Hoogte (%unit%):
+    Teleport_Orbit_Prograde=Prograde
+    Teleport_Orbit_Retrograde=Retrograde
+
+[Saving]
+# Blueprint stuff
+    Blueprints_Menu_Title=Blauwdrukken
+    Unnamed_Blueprint=Blauwdruk zonder naam
+    Save_Blueprint=Blauwdruk opslaan
+    Load_Blueprint=Blauwdruk laden
+    Cannot_Save_Empty_Build=Lege blauwdruk kan niet worden opgeslagen
+
+# Quicksave stuff
+    Quicksaves_Menu_Title=Quicksaves
+    Unnamed_Quicksave=Quicksave zonder naam
+    Create_Quicksave=Quicksave maken
+    Load_Quicksave=Quicksave laden
+
+# Save and load menus
+    Save=Opslaan
+    Load=Laden
+    Import=Importeren
+    Delete=Verwijderen
+    Rename=Hernoemen
+    Create=Maak
+    Delete_File_With_Type=Verwijder %filename% %filetype%
+
+# In progress
+    Saving_In_Progress=Opslaan...
+    Loading_In_Progress=Laden...
+    Importing_In_Progress=Importeren...
+
+# filetype (injected)
+    Blueprint{0}=Blauwdruk
+    Blueprint{1}=blauwdruk
+    Blueprint{2}=blauwdrukken
+    Quicksave{0}=Quicksave
+    Quicksave{1}=quicksave
+    Quicksave{2}=quicksaves
+
+# Ask overwrite menu
+    File_Already_Exists=Er bestaat al een %filetype{1}% met deze naam
+    Overwrite_File=%filetype{1}% overschrijven
+    New_File=Nieuwe %filetype{1}%
+
+# Load failure
+    Load_Failed=Kon %filetype{1}% niet laden uit %filepath%
+
+[Purchasing]
+    Open_Shop_Menu=Uitbreidingen
+    Open_Shop_Menu_2=Open winkel
+    Expansions_List_Title=Uitbreidingen & Pakketten
+    Bundles_List_Title=Bundels
+    Parts_Expansion=Onderdelenuitbreiding
+    Expand_View_Button=Weergave uitvouwen
+    Redstone_Atlas_Pack=Redstone Atlas-pakket
+    Skins_Expansion=Skinsuitbreiding
+    Gas_Giants_Expansion=Gasreuzen Uitbreiding
+    Ice_Giants_Expansion=IJsreuzen Uitbreiding
+    Cheats_Expansion=Cheats
+    Infinite_Area_Expansion=Onbeperkt bouwgebied
+    Builder_Bundle=Bouwersbundel
+    Sandbox_Bundle=Zandbakbundel
+    Full_Bundle=Volledige bundel
+    Upgrade_To_Full_Bundle=Upgrade naar Compleet
+    Most_Popular_Purchase=Meest populair!
+    No_Connection=[Geen verbinding]
+
+    Mac_Full_Version=Volledige Versie
+    View_Part_Expansion=Bekijk Uitbreiding
+
+    Not_All_Parts_Are_Owned_Full_Version=Not all parts are owned
+    Not_All_Parts_Are_Owned_Full_Version=Disabled not owned parts
+    Not_All_Parts_Are_Owned_Full_Version=
+    Not_All_Parts_Are_Owned_Full_Version=View parts expansion?
+
+    More_Parts=Meer onderdelen...
+    More_Skins=Meer skins...
+    Cannot_Use_Cheats_In_Career=Cheats kunnen alleen worden gebruikt in een zandbakmodus-wereld
+    Get_Infinite_Build_Area_Button=Oneindig Bouwgebied
+    Get_Cheats_Expansion_Button=Cheats Uitbreiding
+
+    Buy_Product=%product% %price% kopen
+
+    Timed_Sale_Text=%product_name% -%sale_percent%
+    Timed_Sale_Text=%time_left%
+
+    Time_Upgrade_Text=Upgrade naar %product_name% -%sale_percent%
+    Time_Upgrade_Text=%time_left%
+
+    Purchase_Thanks_Msg=Gekocht: %product%
+    Purchase_Thanks_Msg=
+    Purchase_Thanks_Msg=Bedankt voor je aankoop
+    Purchase_Thanks_Msg=Ga nu de sterren verkennen!
+
+    Owned=%product% (in bezit)
+    Restore_Open=Herstellen
+
+# Parts Expansion
+    PartsExpansion_Tanks=Grote verscheidenheid aan brandstoftanks!
+    PartsExpansion_Engines=Zware liftmotoren!
+    PartsExpansion_Parts=Onderdelen in alle vormen en maten!
+
+    PartsExpansion_Build=Grote bouwruimte om
+    PartsExpansion_Build=je creaties tot leven te brengen!
+
+# Skins Expansion
+    SkinsExpansion_Tanks=Beschilder je onderdelen met een grote variatie in skins!
+    SkinsExpansion_Interstages=Kleur alles van tussentrappen
+    SkinsExpansion_Nosecones=tot neuskegels
+    SkinsExpansion_Fairings=En zelfs stroomlijndelen
+
+# Planets Expansion
+    PlanetsExpansion_Jupiter=Verken Jupiter en zijn vier manen!
+    PlanetsExpansion_Saturn=Bezoek Saturnus, zijn spectaculaire ringen en zijn diverse manen!
+    PlanetsExpansion_SaturnMoons=Land in de methaanzeeën van Titan en wees getuige van de geisers van Enceladus!
+
+    PlanetsExpansion_Uranus=Ontdek de ijsreus Uranus en zijn ruige manen.
+    PlanetsExpansion_Uranus=Verken de torenhoge kliffen van Miranda en de ijzige vlaktes van Ariel!
+
+    PlanetsExpansion_Neptune=Waag je naar Neptunus, de verre ijsreus, en bezoek de ingevangen maan Triton!
+
+    PlanetsExpansion_Pluto=Bezoek Pluto en zijn binaire maan Charon.
+    PlanetsExpansion_Pluto=Land op de ijzige landschappen en bergen van deze verre koude werelden!
+
+# Full bundle
+    FullBundle_Description=Krijg alle uitbreidingen met korting!
+
+    GoogleSignIn=Aanmelden
+    GoogleSignOut=Afmelden
+    SignInForPurchaseRecovery=Meld je aan om aankopen op te halen
+    CurrentGoogleAcc=Account: %email%
+    RecoveredPurchases=Teruggevonden aankopen:
+    PurchaseAddId=ID toevoegen
+    PurchaseAlreadyRegistered=Deze aankoop-ID is al geregistreerd.
+    OrderNotFound=De aankoop is niet gevonden. Controleer of de ID correct is.
+
+    OrderNotProcessed=Deze aankoop is niet correct verwerkt.
+    OrderNotProcessed=Hier is mogelijk een terugbetaling voor gedaan.
+
+    PurchaseNotConsumed=Deze aankoop zou normaal moeten functioneren en kan niet worden geclaimd.
+    PurchaseNotConsumed=Probeer de reguliere hersteloptie te gebruiken.
+
+    RestoredSuccessfully=Deze aankoop zou normaal moeten functioneren en kan niet worden geclaimd.
+    RestoredSuccessfully=Probeer de reguliere hersteloptie te gebruiken.
+
+[Sharing]
+    Share_Button=Deel Blauwdruk
+    Upload_Blueprint_PC=Upload Blauwdruk
+    Download_Blueprint_PC=Download Blauwdruk
+    Share_Button_PC=Delen
+    Download_Confirm=Downloaden
+    URL_Field_TextBox=Blauwdruk-URL
+    Empty_Upload=Kan geen lege blauwdruk uploaden
+    Uploading_Message=Uploaden...
+    Upload_Fail=Blauwdruk uploaden mislukt
+    Copied_URL_To_Clipboard=Blauwdruk-URL naar klembord gekopieerd
+    Sharing_Enter_Prompt=Selecteer in welke wereld u de blauwdruk wilt laden
+    Must_Create_World_Download_BP=Je moet een wereld creëren om blauwdrukken te downloaden
+    Confirm_Download_Button=Download Blauwdruk
+    Downloading_Message=Downloaden...
+    Download_Fail=Blauwdruk downloaden mislukt
+    URL_Invalid=Ongeldige Blauwdruk-URL
+    Sharing_Connect_Fail=Kon geen verbinding maken met de deelservers
+
+[Settings Mobile]
+    Music_Name=Muziek
+    Sound_Name=Geluid
+    Screen_Rotation_Name=Schermrotatie
+    FPS_Name=Fps
+    Language_Name=Taal
+    Menu_Scale=Interfaceschaal
+    Menu_Opacity=Interface-opaciteit
+    Shakes_Name=Cameratrilling
+    Orbit_Line_Count=Aantal baanlijnen
+    Anti_Aliasing=Anti-Aliasing
+    Set_Save_Location=Opslaglocatie instellen
+    Change_Save_Location=Opslaglocatie wijzigen
+    Open_Save_Location=Opslaglocatie openen
+
+    Current_Save_Location=Huidige opslaglocatie:
+    Current_Save_Location=%path%
+
+[Cheats]
+    Infinite_Build_Area_Name=Oneindig bouwgebied
+    Part_Clipping_Name=Onderdelen inkorten
+    Infinite_Fuel_Name=Oneindige brandstof
+    No_Atmospheric_Drag_Name=Geen atmosferische weerstand
+    No_Collision_Damage_Name=Geen botsingsschade
+    No_Gravity_Name=Geen zwaartekracht
+    No_Heat_Damage_Name=Geen hitteschade
+    No_Burn_Marks_Name=Geen brandvlekken
+    Refill_Fuel_Tanks=Brandstoftanks vullen
+    Refilled_Tanks=Alle brandstoftanks bijgevuld
+    Unlock_Cheats_Button=Ontgrendel Cheats
+
+    Unlock_Cheats_Warning=Cheats inschakelen zal je Uitdagingswereld omzetten naar een Zandbak-wereld.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Deze verandering is onomkeerbaar.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Weet je zeker dat je wilt doorgaan?
+
+[Tutorials]
+
+    Tut_Drag_And_Drop=Sleep en plaats onderdelen
+    Tut_Drag_And_Drop=om je raket te bouwen
+
+    Tut_Part_Info=Klik om
+    Tut_Part_Info=onderdeelinformatie te bekijken
+
+    Tut_Use_Part=Klik op de motor om hem aan te zetten!
+    Tut_Use_Part=(Klik op onderdelen om ze te gebruiken)
+
+    Tut_Retry=Pas de raket aan
+    Tut_Retry=en probeer de lancering opnieuw?
+
+    Tut_Ignition=Ontsteking!
+
+    Tut_Throttle=Stel de gashendel in
+    Tut_Throttle=op 100%
+
+    Tut_Double_Click=Dubbelklik om alle verbonden onderdelen te selecteren
+    Tut_Symmetry_Mode=Symmetriemodus
+    Tut_Area_Select=Houd vast en sleep om te selecteren
+    Tut_Stages=Trappen laten je meerdere onderdelen tegelijk activeren
+
+    Tut_Parachute=Gebruik parachutes om je bemanning veilig te laten landen
+    Tut_Parachute=aan het einde van je vlucht
+
+    Tut_Capsule=Kleine capsule met
+    Tut_Capsule=een astronaut erin
+
+    Tut_Separator=Gebruik trapscheiders om trappen los te koppelen
+    Tut_Separator=wanneer ze zonder brandstof raken
+
+    Tut_Fuel_Tanks=Brandstoftanks
+    Tut_Rocket_Engines=Raketmotoren
+    Tut_Example_Rockets=Voorbeeldraketten
+    Tut_Infinite_Area=Oneindig gebied kan in Cheats worden ingeschakeld
+
+    Tut_No_Fuel_Source=Motor heeft geen
+    Tut_No_Fuel_Source=brandstofbron
+
+[Hub]
+    Funds_Text=Geld: %funds%
+    Go_To_Space_Center=Ruimtevaartcentrum
+    Exit_To_Space_Center=Naar Ruimtecentrum
+    Research_And_Development=Onderzoek & Ontwikkeling %complete%/%total%
+    Challenges_Info=Uitdagingen: %complete%/%total%
+    Challenges_Button=Uitdagingen: %complete%/%total%
+    Challenges_Title=Uitdagingen:
+
+    Challenges_Completed=<size=55>Uitdaging voltooid:</size>
+    Challenges_Completed=%challenge%
+
+    This_Is_Challenging_Game=Dit is een uitdagend spel dat
+    This_Is_Challenging_Game=geduld en doorzettingsvermogen vereist
+
+    Rocket_Science_Is_Hard=Raketwetenschap is moeilijk
+    Dont_Give_Up=Geef niet op, blijf proberen en je zult slagen!
+    New_Part_Unlock_Available=Nieuw onderdeel beschikbaar
+    Insufficient_Funds=Onvoldoende geld
+
+[Build]
+    Build_New_Rocket=Nieuwe raket bouwen
+    New=Nieuw
+    Expand_Last_Rocket=Bouwen voortzetten
+
+    Not_All_Parts_Owned=Not all parts are owned
+    Not_All_Parts_Owned=Disabled not owned parts
+    Not_All_Parts_Owned=
+    Not_All_Parts_Owned=View full version?
+
+    Symmetry_On=Symmetrie: Aan
+    Symmetry_Off=Symmetrie: Uit
+
+    Interior_View_On=Interieurweergave: Aan
+    Interior_View_Off=Interieurweergave: Uit
+
+    Launch_Button=Lanceren
+    Move_Rocket_Button=Raket verplaatsen
+
+# Clear build area
+    Clear_Warning=Wissen?
+    Clear_Confirm=Wissen
+    Auto_Detach_Capsule=Auto losmaken capsule
+
+# Launch warnings
+    Warnings_Title=WAARSCHUWING:
+    Missing_Capsule=Je raket heeft geen capsule
+    Missing_Parachute=Je raket heeft geen parachute
+    Missing_Heat_Shield=Je Raket heeft geen hitteschild
+    Missing_Fuel_Popup=Geen brandstofbron
+
+    Too_Heavy=Je raket is te zwaar om op te stijgen
+    Too_Heavy=
+    Too_Heavy=
+    Too_Heavy=Verlaag het gewicht of gebruik een krachtigere motor
+
+    Launch_Anyway_Button=Toch lanceren
+
+    Launch_Horizontally_Ask=Horizontaal lanceren?
+    Launch_Horizontally_Confirm=Horizontaal lanceren
+    Launch_Vertically_Confirm=Verticaal lanceren
+
+# Example rockets
+    Example_Rockets_OpenMenu=Voorbeeldraketten
+    Basic_Rocket=Basisraket
+    Stages=Trappen
+    Ideal_Stages=Ideale trappen
+    Lander=Lander
+
+[Map]
+    Toggle_Map_Button=Kaart
+    Escape=Ontsnapping
+    Encounter=Nadering
+    Rendezvous=Nadering
+    Transfer=Overstap
+
+[Game]
+    Throttle_On=Aan
+    Throttle_Off=Uit
+    Ignition=ONTSTEKING
+    RCS=RCS
+    Rocket_Has_No_RCS=Je raket heeft geen RCS-stuwers
+
+# Game supports screen rotation, we split into 2 lines in vertical mode
+    Height_Terrain_Vertical=Hoogte (terrein):
+    Height_Terrain_Vertical=
+    Height_Terrain_Vertical=%height%
+
+    Height_Vertical=Hoogte:
+    Height_Vertical=
+    Height_Vertical=%height%
+
+    Velocity_Vertical=Snelheid:
+    Velocity_Vertical=
+    Velocity_Vertical=%speed%
+
+    Velocity_Relative_Vertical=Snelheid (Relatief):
+    Velocity_Relative_Vertical=
+    Velocity_Relative_Vertical=%speed%
+
+    Distance_Relative_Vertical=Afstand (Relatief):
+    Distance_Relative_Vertical=
+    Distance_Relative_Vertical=%distance%
+
+    Angle_Vertical=Hoek:
+    Angle_Vertical=
+    Angle_Vertical=%angle% / %targetAngle%
+
+    Height_Terrain_Horizontal=Hoogte (terrein): %height%
+    Height_Horizontal=Hoogte: %height%
+    Velocity_Horizontal=Snelheid: %speed%
+    Velocity_Relative_Horizontal=Snelheid (Relatief): %speed%
+    Distance_Relative_Horizontal=Afstand (Relatief): %distance%
+    Angle_Horizontal=Hoek: %angle% / %targetAngle%
+
+    Relative_Velocity_Arrow=Relatieve Snelheid
+    Relative_Velocity_Arrow=%velocity%
+
+    Side_Velocity_Arrow=Zijsnelheid
+    Side_Velocity_Arrow=%velocity%
+
+    Forward_Velocity_Arrow=Afstand
+    Forward_Velocity_Arrow=%distance%
+    Forward_Velocity_Arrow=
+    Forward_Velocity_Arrow=Snelheid
+    Forward_Velocity_Arrow=%velocity%
+
+[Failure menu]
+    Failure_Cause=OORZAAK FOUT:
+    Failure_Crash_Into_Rocket=Gebotst met een andere raket
+    Failure_Crash_Into_The_Ocean=Neergestort in de oceaan
+    Failure_Burn_Up=Verbrand tijdens terugkeer
+
+[Dynamic_Planet_Specific]
+    Failure_Crash_Into_Terrain=Neergestort op het oppervlak van %planet{1}%
+    LandAndReturn_Title=Landing op %planet{0}%
+    LandAndReturn=Land op het oppervlak van %planet{0}%, en keer dan veilig terug
+    Survived_Reentry=Opnieuw binnengekomen in de atmosfeer van %planet{3}%, maximale temperatuur %temperature%
+
+    Reached_Low_Orbit=Lage baan om %planet{0}% bereikt
+    Reached_High_Orbit=Hoge baan om %planet{0}% bereikt
+    Descend_Low_Orbit=Afgedaald naar lage baan om %planet{0}%
+    Capture_Low_Orbit=Vastgelegd in lage baan om %planet{0}%
+    Capture_High_Orbit=Vastgelegd in hoge baan om %planet{0}%
+
+    Entered_Lower_Atmosphere=Binnengekomen in de lagere atmosfeer van %planet{3}%
+    Entered_Upper_Atmosphere=Binnengetreden in de bovenste atmosfeer van %planet{1}%
+    Left_Lower_Atmosphere=De bovenste atmosfeer van %planet{1}% bereikt
+    Left_Upper_Atmosphere=De atmosfeer van %planet{1}% verlaten
+
+    Landed=Geland op het oppervlak van %planet{1}%
+
+    Landed_At_Landmark=Geland op het oppervlak van %planet{1}%
+    Landed_At_Landmark=<size=55>Locatie: %landmark%</size>
+
+    Landed_At_Landmark__Short=Geland op het oppervlak van %planet{1}%
+    Landed_At_Landmark__Short=- %landmark% -
+
+    Crashed_Into_Terrain=Neergestort op het oppervlak van %planet{1}%
+
+    Entered_SOI=De invloedssfeer van %planet{1}% binnengegaan
+    Escaped_SOI=De invloedssfeer van %planet{1}% verlaten
+
+    Docked_Suborbital=Gedockt in een suborbitale baan van %planet{1}%
+    Docked_Orbit_Low=Gedockt in lage %planet{0}% baan
+    Docked_Orbit_Transfer=Gedockt in een overgangsbaan van %planet{1}%
+    Docked_Orbit_High=Gedockt in hoge %planet{0}% baan
+    Docked_Escape=Gedockt op een ontsnappingstraject van %planet{1}%
+    Docked_Surface=Gedockt op het oppervlak van %planet{1}%
+
+    Recover_Home=Veilig teruggekeerd naar %planet{1}%
+
+[End mission menu]
+    Recover_Rocket=Bergen
+    Destroy_Rocket=Vernietigen
+    Debris_Recover=Puin bergen
+    Debris_Destroy=Puin vernietigen
+    Debris_Recover_Title=Puin bergen?
+    Debris_Destroy_Title=Puin vernietigen?
+    View_Mission_Log=Vluchtlogboek bekijken
+
+# Restart menu
+    Restart_Mission_To_Launch_Warning=WAARSCHUWING:
+    Restart_Mission_To_Launch_Warning=Dit maakt alle voortgang sinds de laatste lancering ongedaan.
+
+    Restart_Mission_To_Build_Warning=WAARSCHUWING:
+    Restart_Mission_To_Build_Warning=Dit maakt alle voortgang sinds de laatste lancering ongedaan.
+
+    Restart_Mission_To_Launch=Terug naar lancering
+    Restart_Mission_To_Build=Terug naar bouw
+    Revert_30_Secs=Herstel 30 sec
+    Revert_3_Min=Herstel 3 min
+
+# End mission menu
+    End_Challenges_Title=Uitdagingen:
+    End_Logs_Title=Missielogboek:
+    Continue_To_Log=Doorgaan
+    Back_To_Challenges=Terug
+
+# Clear space junk/debris
+    Clear_Debris_Warning=Puin opruimen?
+    Clear_Debris_Warning=
+    Clear_Debris_Warning=Dit verwijdert alle onbestuurbare raketten.
+
+    Clear_Debris_Confirm=Puin opruimen
+
+# Select menu
+    Navigate_To=Navigeren Naar
+    End_Navigation=Navigatie Beëindigen
+    Focus=Focussen
+    Unfocus=Defocussen
+    Track=Volgen
+    Stop_Tracking=Stoppen met Volgen
+    Switch_To=Overschakelen Naar
+
+[Rocket]
+    Default_Rocket_Name=Raket
+    No_Control_Msg=Geen controle
+
+[Timewarp]
+    Msg_Timewarp_Speed=Tijdversnelling %speed%x
+
+    Cannot_Timewarp_Below_Basic=Kan geen Tijdversnelling toepassen onder %height%
+    Cannot_Timewarp_Below=Kan niet tijdversnellen onder %height%
+    Cannot_Timewarp_While_Moving_On_Surface=Kan niet tijdversnellen bij voortbewegen op oppervlak
+    Cannot_Timewarp_While_Moving_Water=Kan geen Tijdversnelling sneller dan %speed%x toepassen bij beweging in water
+    Cannot_Timewarp_While_Accelerating=Kan niet tijdversnellen tijdens accelereren
+    Cannot_Use_Part_While_Timewarping=Kan %part{1}% niet gebruiken tijdens tijdversnellen
+    Cannot_Turn_While_Timewarping=Kan niet draaien tijdens tijdversnellen
+
+    Timewarp_To_Button=Tijdversnelling hier
+
+[Units]
+    Thrust_To_Weight_Ratio=Stuwkracht / gewicht: %value%
+    Mass=Massa: %value%t
+    Density=Dichtheid: %value%
+    Thrust=Stuwkracht: %value%t
+    Burn_Time=Brandtijd: %value%s
+    Efficiency=Efficiëntie: %value%isp
+    Mass_Unit=t
+    Meter_Unit=m
+    Km_Unit=km
+    Meter_Per_Second_Unit=m/s
+
+[Timestamps]
+    Second_Short=%value%s
+    Minute_Short=%value%m
+    Hour_Short=%value%u
+    Day_Short=%value%d
+
+[Resource Types]
+
+    Solid_Fuel{0}=Vaste
+    Solid_Fuel{0}=brandstof
+
+    Solid_Fuel{1}=vaste
+    Solid_Fuel{1}=brandstof
+
+    Liquid_Fuel{0}=Vloeibare
+    Liquid_Fuel{0}=brandstof
+
+    Liquid_Fuel{1}=vloeibare
+    Liquid_Fuel{1}=brandstof
+
+[Resource Uses]
+    Resource_Bars_Title=%resource_name{0}%:
+    Info_Resource_Amount=%resource{0}%: %amount%
+    Msg_No_Resource_Source=Geen bron voor %resource{1}%
+    Msg_No_Resource_Left=Geen %resource{1}% meer
+
+[Part Categories]
+    Basic_Parts=Basis
+    Six_Wide_Parts=6 breed
+    Eight_Wide_Parts=8 breed
+    Ten_Wide_Parts=10 breed
+    Twelve_Wide_Parts=12 breed
+    Engine_Parts=Motoren
+    Aerodynamics_Parts=Aerodynamica
+    Fairings_Parts=Stroomlijndelen
+    Structural_Parts=Constructie
+    Other_Parts=Overig
+    Redstone_Atlas=Redstone Atlas
+    Boosters=Boosters
+
+[Part Names]
+    Capsule_Name{0}=Capsule
+    Capsule_Name{1}=capsule
+    Probe_Name{0}=Sonde
+    Probe_Name{1}=sonde
+    Parachute_Name{0}=Parachute
+    Parachute_Name{1}=parachute
+
+    Kolibri_Engine_Name{0}=Kolibrimotor
+    Kolibri_Engine_Name{1}=kolibrimotor
+    Hawk_Engine_Name{0}=Hawkmotor
+    Hawk_Engine_Name{1}=hawkmotor
+    Valiant_Engine_Name{0}=Valiantmotor
+    Valiant_Engine_Name{1}=valiantmotor
+    Titan_Engine_Name{0}=Titanmotor
+    Titan_Engine_Name{1}=titanmotor
+    Frontier_Engine_Name{0}=Frontiermotor
+    Frontier_Engine_Name{1}=frontiermotor
+    Peregrine_Engine_Name=Peregrine Motor
+    Ion_Engine_Name{0}=Ionenmotor
+    Ion_Engine_Name{1}=ionenmotor
+    RCS_Thruster_Name{0}=RCS-stuwmotor
+    RCS_Thruster_Name{1}=rcs-stuwmotor
+
+    Solid_Rocket_Booster=Vastebrandstof Booster
+
+    Fuel_Tank_Name{0}=Brandstoftank
+    Fuel_Tank_Name{1}=brandstoftank
+    Separator_Name{0}=Scheider
+    Separator_Name{1}=scheider
+    Side_Separator_Name{0}=Zijscheider
+    Side_Separator_Name{1}=zijscheider
+    Structural_Part_Name{0}=Structureel onderdeel
+    Structural_Part_Name{1}=structureel onderdeel
+    Landing_Leg_Name{0}=Landingspoot
+    Landing_Leg_Name{1}=landingspoot
+    Aerodynamic_Nose_Cone_Name{0}=Aerodynamische neuskegel
+    Aerodynamic_Nose_Cone_Name{1}=aerodynamische neuskegel
+    Aerodynamic_Fuselage_Name{0}=Aerodynamische romp
+    Aerodynamic_Fuselage_Name{1}=aerodynamische romp
+    Fairing_Name{0}=Stroomlijndeel
+    Fairing_Name{1}=stroomlijndeel
+    Rover_Wheel_Name{0}=Roverwiel
+    Rover_Wheel_Name{1}=roverwiel
+    Docking_Port_Name{0}=Dockingstation
+    Docking_Port_Name{1}=dockingstation
+    Solar_Panel_Name{0}=Zonnepaneel
+    Solar_Panel_Name{1}=zonnepaneel
+    Battery_Name{0}=Batterij
+    Battery_Name{1}=batterij
+    RTG_Name{0}=RTG
+    RTG_Name{1}=rtg
+    Heat_Shield_Name=Hitteschild
+    Fuel_Pipe_Name=Brandstofleiding
+    A_7_Engine_Name=A-7 Motor
+    Side_Cover_Name=Zijkap
+    Cover_name=Kap
+    Fuselage_Name=Romp
+    LR_89_5_Engine_Name=LR-89-5 Motor
+    LR_105_5_Engine_Name=LR-105-5 Motor
+    Adapter_Name=Adapter
+    Engine_Base_Name=Motorbasis
+    Retro_Pack_Name=Retropakket
+    LES_Name=Lancering ontsnappingssysteem
+
+[Part Descriptions]
+    Capsule_Description=Een kleine capsule voor één astronaut
+    Probe_Description=Een onbemande sonde, gebruikt voor enkele reis-missies
+    Parachute_Description=Een parachute voor het landen
+    Fuel_Tank_Description=Een brandstoftank met vloeibare{nl}brandstof en vloeibare{nl}zuurstof
+    Separator_Description=Verticale scheider, wordt gebruikt om lege trappen af te koppelen
+    Side_Separator_Description=Horizontale scheider, wordt gebruikt om zijboosters af te koppelen
+    Landing_Leg_Description=Een uit- en inschuifbare poot die wordt gebruikt voor het landen op het oppervlak van manen en planeten
+    Structural_Part_Description=Een licht en sterk structureel onderdeel
+    Hawk_Engine_Description=Een motor met hoge stuwkracht en lage efficiëntie, normaliter gebruikt in de eerste trap van een raket
+    Titan_Engine_Description=Een motor met hoge stuwkracht en lage efficiëntie, normaliter gebruikt in de eerste trap van een raket
+    Valiant_Engine_Description=Hoge efficiëntie, lage stuwkracht. Wordt gebruikt in de ruimte wanneer hoge stuwkracht geen prioriteit heeft
+    Frontier_Engine_Description=Hoge efficiëntie, lage stuwkracht. Wordt gebruikt in de ruimte wanneer hoge stuwkracht geen prioriteit heeft
+    Kolibri_Engine_Description=Een kleine motor voor landers
+    Ion_Engine_Description=Een motor met lage stuwkracht en een ongelooflijk hoge efficiëntie
+    RCS_Thruster_Description=Een set kleine directionele stuwmotoren, gebruikt om te docken
+
+    Booster_Description=Heeft hoge Stuwkracht, lage efficiëntie
+    Booster_Description=Kan niet worden uitgeschakeld of gedrosseld na ontsteking
+
+    Aerodynamic_Nose_Cone_Description=Een aerodynamische neuskegel om de aerodynamica van zijboosters te verbeteren
+    Aerodynamic_Fuselage_Description=Een aerodynamische romp om motoren te bedekken
+    Fairing_Description=Een aerodynamisch stroomlijndeel om ladingen in te kapselen
+    Battery_Description=Een batterij om stroom in op te slaan
+    Solar_Panel_Description=Een zonnepaneel dat stroom opwekt wanneer het is uitgeschoven
+    RTG_Description=Thermo-elektrische radio-isotopengenerator of RTG
+    Rover_Wheel_Description=Roverwiel om te rijden op het oppervlak van planeten
+    Docking_Port_Description=Een dockingstation dat kan worden gebruikt om twee voertuigen aan elkaar te koppelen
+    Heat_Shield_Description=Een hittewerend schild dat wordt gebruikt om atmosferische terugkeer te overleven
+    Fuel_Pipe_Description=Een leiding die wordt gebruikt om brandstof over te dragen
+
+[Modules]
+    Torque_Module_Torque=Koppel: %value%kN
+    Separation_Force=Scheidingskracht: %value%kN
+    Magnet_Force=Magneetkracht: %value%kN
+
+    Max_Heat_Tolerance=Hittetolerantie: %temperature%
+
+    State_On{0}=Aan
+    State_Off{0}=Uit
+
+    Engine_Module_State=Motor %state{0}%
+    Engine_On_Label=Motor aan
+    Gimbal_On_Label=Gimbal aan
+
+    Booster_On=Booster: Aan
+    Booster_Off=Booster: Uit
+    Cannot_Ignite_Covered_Booster=Kan een afgedekte booster niet ontsteken
+    Booster_Cannot_Be_Off=Boosters met vaste brandstof kunnen niet worden uitgeschakeld zodra ze zijn ontstoken
+
+    Msg_RCS_Module_State=RCS %state{0}%
+
+    Wheel_Module_State=Roverwiel %state{0}%
+    Wheel_On_Label=Wiel aan
+
+    Panel_Expanded=Uitgeschoven
+    Landing_Leg_Expanded=Geactiveerd
+
+    Detach_Edges_Label=Randen losmaken
+    Adapt_To_Tanks_Label=Aanpassen aan brandstoftanks
+
+    Info_Parachute_Max_Height=Max. activeringshoogte: %height%
+    Msg_Cannot_Deploy_Parachute_In_Vacuum=Kan parachute niet activeren in een vacuüm
+    Msg_Cannot_Deploy_Parachute_Above=Kan parachute niet activeren boven %height%
+    Msg_Cannot_Fully_Deploy_Above=Kan parachute niet volledig activeren boven %height%
+    Msg_Cannot_Deploy_Parachute_While_Faster=Kan parachute niet activeren bij snelheid hoger dan %velocity%
+    Msg_Cannot_Deploy_Parachute_While_Not_Moving=Kan parachute niet activeren bij geen beweging
+    Msg_Cannot_Deploy_Parachute_Under_Water=Kan Parachute niet onder water inzetten
+    Msg_Parachute_Half_Deployed=Parachute half geactiveerd
+    Msg_Parachute_Fully_Deployed=Parachute volledig geactiveerd
+    Msg_Parachute_Cut=Parachute afgekoppeld
+
+[Part Pick Categories]
+# Part Categories in Pick Part Menu
+    Part_Pick_Category_Aero=Aerodynamica
+    Part_Pick_Category_Parachutes=Parachutes
+    Part_Pick_Category_Engines=Motoren
+    Part_Pick_Category_Structural=Constructie
+    Part_Pick_Category_Utility=Hulpmiddelen
+    Part_Pick_Category_Control=Besturing
+    Part_Pick_Category_Landing=Landing
+    Part_Pick_Category_Electricity=Elektriciteit
+
+    Part_Pick_Category_Fuel=Brandstof
+    Part_Pick_Category_Fuel=Tanks
+
+    Part_Pick_Category_Fairings=Stroomlijnkappen
+    Part_Pick_Category_Wheels=Wielen
+    Part_Pick_Category_Docking=Koppeling
+
+    Part_Pick_Category_Heat_Protection=Hitte
+    Part_Pick_Category_Heat_Protection=Schilden
+
+    Part_Pick_Category_Staging=Trappen
+    Part_Pick_Category_Mounts=Bevestigingen
+
+[Planets]
+    Sun{0}=Zon
+    Sun{1}=de zon
+    Sun{2}=De zon
+    Mercury{0}=Mercurius
+    Mercury{1}=Mercurius
+    Mercury{2}=De Mercurius
+    Venus{0}=Venus
+    Venus{1}=Venus
+    Venus{2}=De Venus
+    Earth{0}=Aarde
+    Earth{1}=de aarde
+    Earth{2}=De aarde
+    Earth{3}=Aarde
+    Moon{0}=Maan
+    Moon{1}=de maan
+    Moon{2}=De maan
+    Near_Earth_Asteroid{0}=Gevangen Asteroïde
+    Near_Earth_Asteroid{1}=de Gevangen Asteroïde
+    Near_Earth_Asteroid{2}=De Gevangen Asteroïde
+    Mars{0}=Mars
+    Mars{1}=Mars
+    Mars{2}=De Mars
+    Phobos{0}=Phobos
+    Phobos{1}=Phobos
+    Phobos{2}=De Phobos
+    Deimos{0}=Deimos
+    Deimos{1}=Deimos
+    Deimos{2}=De Deimos
+    Ceres{0}=Ceres
+    Jupiter{0}=Jupiter
+    Jupiter{1}=Jupiter
+    Jupiter{2}=Jupiter
+    Jupiter{3}=Jupiters
+    Europa{0}=Europa
+    Europa{1}=Europa
+    Europa{2}=De Europa
+    Ganymede{0}=Ganymedes
+    Ganymede{1}=Ganymedes
+    Ganymede{2}=De Ganymedes
+    Io{0}=Io
+    Io{1}=Io
+    Io{2}=De Io
+    Callisto{0}=Callisto
+    Callisto{1}=Callisto
+    Callisto{2}=De Callisto
+    Thebe{0}=Thebe
+    Saturn{0}=Saturnus
+    Pan{0}=Pan
+    Enceladus{0}=Enceladus
+    Iapetus{0}=Iapetus
+    Titan{0}=Titan
+    Rhea{0}=Rhea
+    Tethys{0}=Tethys
+    Dione{0}=Dione
+    Mimas{0}=Mimas
+    Uranus{0}=Uranus
+    Miranda{0}=Miranda
+    Ariel{0}=Ariel
+    Titania{0}=Titania
+    Umbriel{0}=Umbriel
+    Oberon{0}=Oberon
+    Puck{0}=Puck
+    Neptune{0}=Neptunus
+    Proteus{0}=Proteus
+    Triton{0}=Triton
+    Naiad{0}=Naiad
+    Pluto{0}=Pluto
+    Charon{0}=Charon
+    Nix{0}=Nix
+
+[Landmarks]
+    Sea_of_Tranquility=Sea of Tranquility
+    Sea_of_Serenity=Sea of Serenity
+    Ocean_of_Storms=Ocean of Storms
+    Copernicus_Crater=Copernicus Crater
+    Tycho_Crater=Tycho Crater
+
+    Olympus_Mons=Olympus Mons
+    Valles_Marineris=Valles Marineris
+    Gale_Crater=Gale Crater
+    Hellas_Planitia=Hellas Planitia
+    Arcadia_Planitia=Arcadia Planitia
+    Utopia_Planitia=Utopia Planitia
+    Jezero_Crater=Jezero Krater
+
+    Stickney_Crater=Stickney Krater
+
+    Voltaire_Crater=Voltaire Krater
+    Swift_Crater=Swift Krater
+
+    Atalanta_Planitia=Atalanta Planitia
+    Lavinia_Planitia=Lavinia Planitia
+
+    Caloris_Planitia=Caloris Planitia
+    Borealis_Planitia=Borealis Planitia
+    Maxwell_Montes=Maxwell Montes
+
+    Laica_Crater=Laica Krater
+    Kachina_Chasmata=Kachina Chasmata
+
+    Urvara_Crater=Urvara Krater
+    Kerwan_Crater=Kerwan Krater
+
+    Bosphorus_Regio=Bosphorus Regio
+    Colchis_Regio=Colchis Regio
+    Chalybes_Regio=Chalybes Regio
+
+    Conamara_Chaos=Conamara Chaos
+
+    Galileo_Regio=Galileo Regio
+
+    Equatorial_Ridge=Equatoriale Richel
+
+    Verona_Rupes=Verona Rupes
+    Arden_Corona=Arden Corona
+    Elsinore_Corona=Elsinore Corona
+
+    Mommur_Chasma=Mommur Chasma
+
+    Wunda_Crater=Wunda Crater
+    Vuver_Crater=Vuver Crater
+    Skynd_Crater=Skynd Crater
+
+    Telemachus=Telemachus
+    Ithaca_Chasma=Ithaca Chasma
+
+    Bogle_Crater=Bogle Crater
+    Lob_Crater=Lob Crater
+    Butz_Crater=Butz Crater
+
+    Palatine_Chasmata=Palatine Chasmata
+    Evander_Crater=Evander Crater
+
+    Tirawa_Crater=Tirawa Crater
+
+    Tiger_Stripes=Tijgerstrepen
+
+    Senkyo_Ocean=Senkyo Oceaan
+    Fensal_Ocean=Fensal Oceaan
+    Shangri_La_Ocean=Shangri La Oceaan
+
+    Bona_Chasma=Bona Chasma
+
+    Pharos_Crater=Pharos Krater
+
+    Guttae=Guttae
+
+    Herschel_Crater=Herschel Crater
+
+    Sputnik_Planitia=Sputnik Planitia
+
+    Serenity_Chasma=Serenity Chasma
+    Mordor_Macula=Mordor Macula
+
+    Metztli_Crater=Metztli Krater
+
+    Zethus_Crater=Zethus Krater
+
+[Challenges]
+    Liftoff_Title=Opstijgen
+    Liftoff=Opstijgen en veilig landen
+
+    Reach10km_Title=Bereik 10 km
+    Reach10km=Bereik 10 km en land veilig
+
+    ReachSpace_Title=Bereik de Ruimte
+    ReachSpace=Bereik %height%, overleef daarna de terugkeer in de atmosfeer en land veilig
+
+    Land100kmDownrange_Title=Land 100 km verderop
+    Land100kmDownrange=Land minstens 100 km van het lanceerplatform
+
+    ReachLowEarthOrbit_Title=Bereik Lage Aardbaan
+    ReachLowEarthOrbit=Bereik een lage aardbaan en land daarna veilig
+
+    ReachHighEarthOrbit_Title=Bereik Hoge Aardbaan
+    ReachHighEarthOrbit=Bereik een hoge aardbaan en land daarna veilig
+
+    MoonOrbit_Title=Maanbaan
+    MoonOrbit=Bereik een lage maanbaan en keer daarna veilig terug
+
+    MoonTour_Title=Maanrondreis
+    MoonTour=Land op 3 afzonderlijke oriëntatiepunten en keer daarna veilig terug
+
+    AsteroidImpact_Title=Asteroïde-inslag
+    AsteroidImpact=Bots tegen het oppervlak van de Gevangen Asteroïde met 200+ m/s
+
+    MarsGrandTour_Title=Grote Marsreis
+    MarsGrandTour=Land op Mars, Phobos en Deimos in één vlucht, en keer dan veilig terug
+
+    VenusLanding_Title=Venuslanding
+    VenusLanding=Daal af door de dikke atmosfeer en land op het oppervlak van Venus
+
+    VenusReturn_Title=Venus-terugkeer
+    VenusReturn=Land op het oppervlak van Venus, stijg dan op door de dikke atmosfeer en keer veilig terug
+
+    MercuryLanding_Title=Mercurius-landing
+    MercuryLanding=Land op het oppervlak van Mercurius
+
+    MercuryReturn_Title=Mercurius-terugkeer
+    MercuryReturn=Land op het oppervlak van Mercurius, en keer dan veilig terug
+
+[Achievements]
+    Reached_Karman_Line=De Kármánlijn gepasseerd, de atmosfeer verlaten en de ruimte bereikt
+    Reached_Height=%height% hoogte bereikt
+
+[Mod Loader]
+    Mods_Button=Mods
+    Mods_Still_Loading=Mods laden is nog niet klaar. Even geduld alstublieft.
+    ModType_Label=Modtype: %type%
+    Version_Label=Versie: %version%
+    CodeMod_Name=Code-mod
+    PartAssetPack_Name=Onderdelenpakket
+    TexturePack_Name=Textuurpakket
+    SolarSystemPack_Name=Zonnestelselpakket
+    CodeModNotAllowedOnMobile=NIET ONDERSTEUND: Vanwege beperkingen op het uitvoeren van aangepaste code op mobiele apparaten, worden mods met aangepaste code niet ondersteund
+    Author_Label=Auteur: %name%
+    Changes_Warning=Wilt u het spel nu opnieuw starten, zodat de mod-wijzigingen van kracht worden?
+    Relaunch=Opnieuw starten
+
+    Set_ModsFolder_Question=Als je een mods-map selecteert, worden de spelopslagbestanden ook naar die map verplaatst.
+    Set_ModsFolder_Question=Je gegevens worden automatisch naar de map gekopieerd.
+
+    Lost_Access_Mods=De toegang tot de opslagmap is verloren gegaan.
+    Lost_Access_Mods=Gebruik dezelfde map opnieuw zodat opgeslagen bestanden toegankelijk zijn.
+    Lost_Access_Mods=De oude map bevond zich op: %path%
+
+    Set_ModsFolder_Continue=Doorgaan
+
+    Set_ModsFolder_Confirm_Copy=Wil je al je opgeslagen gegevens kopiëren van:
+    Set_ModsFolder_Confirm_Copy=%oldPath%
+    Set_ModsFolder_Confirm_Copy=Naar:
+    Set_ModsFolder_Confirm_Copy=%newPath%
+    Set_ModsFolder_Confirm_Copy=Dit zal bestaande opslagdata op de nieuwe locatie overschrijven en kan destructief zijn!
+
+[Notifications]
+    Notify_For_New_Releases=Wil je een melding als er een nieuwe update uitkomt?
+    Notify_Me=Meld mij!

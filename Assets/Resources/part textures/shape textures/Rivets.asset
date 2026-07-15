@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 860b7de57997b99969ef9f70b6398088, type: 3}
+  m_Name: Rivets
+  m_EditorClassIdentifier:
+  multiple: 0
+  segments: []
+  shapeTex:
+    textures:
+    - texture: {fileID: 2800000, guid: 5846a83bc572d0b4cb9761fa46e17548, type: 3}
+      ideal: 1
+    - texture: {fileID: 2800000, guid: 0a5296a9288074e419bd698a7a43c6f4, type: 3}
+      ideal: 2
+    - texture: {fileID: 2800000, guid: 96b02d5a53acfe140b163115cee87d67, type: 3}
+      ideal: 3
+    - texture: {fileID: 2800000, guid: 8cd9f53a43074b644a0a70dec2c5ff8f, type: 3}
+      ideal: 4
+    - texture: {fileID: 2800000, guid: 13a96645b980afa4f80144ac6e9128cb, type: 3}
+      ideal: 5
+    - texture: {fileID: 2800000, guid: df99f3e142b7a5b4e9e510199870443e, type: 3}
+      ideal: 6
+    border_Bottom:
+      uvSize: 0.5
+      sizeMode: 1
+      size: 0
+    border_Top:
+      uvSize: 0.5
+      sizeMode: 1
+      size: 0
+    center:
+      mode: 0
+      sizeMode: 0
+      size: 0.5
+      logoHeightPercent: 0.5
+      scaleLogoToFit: 0
+    fixedWidth: 0
+    fixedWidthValue: 1
+    flipToLight_X: 1
+    flipToLight_Y: 1
+    metalTexture: 0
+    icon: {fileID: 21300000, guid: 805351b1fd1acb34fa2d9f260de9d41c, type: 2}
+  shadowTex: {fileID: 11400000, guid: 8b73dc21f3789a04298583cc7eafa60a, type: 2}
+  tags:
+  - cone
+  - tank
+  - fairing
+  pack_Redstone_Atlas: 0

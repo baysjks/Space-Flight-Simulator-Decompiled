@@ -1,0 +1,1076 @@
+[None]
+    None=None
+    Font=normal
+
+[General]
+    Cancel=Batal
+    Close=Tutup
+
+    On=Aktif
+    Off=Tidak Aktif
+
+    Open_Settings_Button=Tetapan
+    Open_Cheats_Button=Kod Curang
+    Help=Bantuan
+
+    Build_Rocket=Bina Roket
+    Resume_Game=Sambung semula Permainan
+    Return_To_Main_Menu=Menu Utama
+    Exit_To_Main_Menu=Keluar Ke Menu Utama
+
+[Main Menu]
+    Play=Main
+
+    Video_Tutorials_OpenButton=Tutorial Video
+    Video_Orbit=Tutorial Orbit
+    Video_Moon=Tutorial Bulan
+    Video_Dock=Tutorial Mengedok
+
+    Development_Preview=Pratonton Pembangunan
+    Development_Preview_Explanation=Pratonton pembangunan memaparkan kemas kini akan datang yang sedang kami usahakan
+
+    Mod_Loader_OpenButton=Pemuat Mod
+    Download_Mods=Muat Turun Mod
+    Open_Mods_Folder=Buka Folder Mod
+
+    Community_OpenButton=Komuniti
+    Community_Youtube=Youtube
+    Community_Discord=Discord
+    Community_Reddit=Reddit
+    Community_Forums=Forum Komuniti
+
+    Credits_OpenButton=Kredit
+
+    Credits_Text=<Size=70> Štefo Mai Morojna </size>
+    Credits_Text=Pereka - Pengaturcara - Artis
+    Credits_Text=
+    Credits_Text=<Size=70> Jordi van der Molen </size>
+    Credits_Text=Pengaturcara
+    Credits_Text=
+    Credits_Text=<Size=70> Chris Christo </size>
+    Credits_Text=Pengaturcara
+    Credits_Text=
+    Credits_Text=<Size=70> Josh </size>
+    Credits_Text=Pengaturcara
+    Credits_Text=
+    Credits_Text=<Size=70> Aidan Ginise </size>
+    Credits_Text=Pengaturcara
+    Credits_Text=
+    Credits_Text=<Size=70> Andrey Onischenko </size>
+    Credits_Text=Pengaturcara
+    Credits_Text=
+    Credits_Text=<Size=70> Aris Semertzidis </size>
+    Credits_Text=Pengaturcara
+    Credits_Text=
+    Credits_Text=<Size=70> Davi Vasc </size>
+    Credits_Text=Komposer
+    Credits_Text=
+    Credits_Text=<Size=70> Ashton Mills </size>
+    Credits_Text=Komposer
+
+    First_Time_Playing_Question=Pertama kali bermain
+    First_Time_Playing_Question=Spaceflight Simulator?
+
+    First_Time_Playing_Yes=Pertama Kali Bermain
+    First_Time_Playing_No=Pernah Bermain
+
+    Update_Available=Kemas kini baharu tersedia!
+    Update_Available=
+    Update_Available=Versi semasa: %old%
+    Update_Available=Versi terkini: %new%
+
+    Update_Confirm=Kemas kini
+
+    Rate_Title=Adakah anda ingin menilai atau mengulas permainan ini?
+    Rate_Title=
+    Rate_Title=Kami sangat mengambil berat tentang kualiti permainan kami, maklum balas anda membantu kami untuk menambah baik permainan ini
+    Rate_Title=
+    Rate_Title=Walaupun setelah beribu-ribu ulasan, kami masih membaca sebilangan besar daripada ulasan anda!
+
+    Rate_Confirm=Nilaikan
+
+    Exit_Button=Keluar
+    Close_Game=Tutup permainan?
+    Follow_Development=Ikuti pembangunan
+
+[Worlds Menu]
+    Create_New_World_Button=Cipta Dunia
+    World_Delete=Padam dunia?
+
+# Create menu
+    Create_World_Title=Nama Dunia
+    Default_World_Name=Dunia Saya
+    Select_Solar_System=Pilih sistem suria dunia
+
+    Select_Solar_System__NotFound=Sistem suria tidak dapat dijumpai:
+    Select_Solar_System__NotFound=%system%
+    Select_Solar_System__NotFound=
+    Select_Solar_System__NotFound=Pilih sistem suria baharu
+
+    Default_Solar_System=Sistem Suria (Asal)
+    Custom_Solar_System=%name% (Tersuai)
+
+# World info
+    World_Mode_Name=Mod: %value%
+    Mode_Sandbox=Kotak Pasir
+    Mode_Challenge=Cabaran
+    Mode_Career=Kerjaya
+
+    Allow_Cheats_Name=Benarkan Kod Curang: %value%
+    Allow_Cheats_Label=Benarkan Kod Curang
+
+    Allow_Quicksaves_Name=Benarkan Simpan Cepat: %value%
+    Allow_Quicksaves_Label=Benarkan Simpan Cepat
+
+    World_Difficulty_Name=Kesukaran: %value%
+    Difficulty_Easy=Mudah
+    Difficulty_Normal=Biasa
+    Difficulty_Hard=Sukar
+    Difficulty_Medium=Sederhana
+    Difficulty_Extreme=Ekstrem
+    Difficulty_Realistic=Realistik
+
+    World_SolarSystem_Name=Sistem Suria: %value%
+
+    Last_Played=Kali terakhir bermain: %value% yang lalu
+    Just_Played=Kali terakhir bermain: Sebentar tadi
+    Time_Played=Masa bermain: %value%
+
+[World Create Menu]
+    World_Create_Title=Cipta Dunia
+    World_Name_Label=Nama Dunia:
+    Solar_System_Label=Sistem Suria:
+    Mode_Label=Mod:
+    Difficulty_Label=Kesukaran:
+
+[Teleport Menu]
+    Teleport_Cheat=Teleport
+    Teleport_Action=Teleport
+    Planet_Select=Badan Cakerawala:
+    Surface_Teleport_Type=Permukaan
+    Orbit_Teleport_Type=Orbit
+    Teleport_Longitude=Longitud:
+    Teleport_Height=Ketinggian (%unit%):
+    Teleport_Orbit_Prograde=Prograde
+    Teleport_Orbit_Retrograde=Retrograde
+
+[Saving]
+# Blueprint stuff
+    Blueprints_Menu_Title=Cetakan biru
+    Unnamed_Blueprint=Cetakan biru tanpa nama
+    Save_Blueprint=Simpan Cetakan biru
+    Load_Blueprint=Muat Cetakan biru
+    Cannot_Save_Empty_Build=Tidak boleh menyimpan cetak biru yang kosong
+
+# Quicksave stuff
+    Quicksaves_Menu_Title=Simpan cepat
+    Unnamed_Quicksave=Simpan cepat Tanpa nama
+    Create_Quicksave=Cipta Simpan cepat
+    Load_Quicksave=Muat Simpan cepat
+
+# Save and load menus
+    Save=Simpan
+    Load=Muat
+    Import=Import
+    Delete=Padam
+    Rename=Namakan semula
+    Create=Cipta
+    Delete_File_With_Type=Padam %filename% %filetype%
+
+# In progress
+    Saving_In_Progress=Menyimpan...
+    Loading_In_Progress=Memuatkan...
+    Importing_In_Progress=Mengimport...
+
+# filetype (injected)
+    Blueprint{0}=Cetakan biru
+    Blueprint{1}=cetakan biru
+    Blueprint{2}=cetakan biru
+    Quicksave{0}=Simpan cepat
+    Quicksave{1}=simpan cepat
+    Quicksave{2}=simpan cepat
+
+# Ask overwrite menu
+    File_Already_Exists=%filetype{1}% dengan nama ini telah ada
+    Overwrite_File=Tulis ganti %filetype{1}%
+    New_File=%filetype{1}% Baharu
+
+# Load failure
+    Load_Failed=Tidak dapat memuat %filetype{1}% daripada %filepath%
+
+[Purchasing]
+    Open_Shop_Menu=Ekspansi
+    Open_Shop_Menu_2=Buka Kedai
+    Expansions_List_Title=Pengembangan & Pakej
+    Bundles_List_Title=Pakej
+    Parts_Expansion=Pengembangan Alat Ganti
+    Expand_View_Button=Kembangkan Paparan
+    Redstone_Atlas_Pack=Pek Atlas Redstone
+    Skins_Expansion=Pengembangan Kekulit
+    Gas_Giants_Expansion=Pengembangan Gergasi Gas
+    Ice_Giants_Expansion=Pengembangan Gergasi Ais
+    Cheats_Expansion=Kod Curang
+    Infinite_Area_Expansion=Kawasan Binaan Tanpa Had
+    Builder_Bundle=Pek Pembina
+    Sandbox_Bundle=Pek Kotak Pasir
+    Full_Bundle=Pek Penuh
+    Upgrade_To_Full_Bundle=Tingkatkan ke Pek Penuh
+    Most_Popular_Purchase=Paling Popular!
+    No_Connection=[Tiada Sambungan]
+
+    Mac_Full_Version=Versi Penuh
+    View_Part_Expansion=Lihat Ekspansi
+
+    Not_All_Parts_Are_Owned_Full_Version=Tidak semua bahagian dimiliki
+    Not_All_Parts_Are_Owned_Full_Version=Bahagian yang tidak dimiliki dinyahdayakan
+    Not_All_Parts_Are_Owned_Full_Version=
+    Not_All_Parts_Are_Owned_Full_Version=Lihat pek bahagian?
+
+    More_Parts=Lebih banyak Alat Ganti...
+    More_Skins=Lebih banyak Kekulit...
+    Cannot_Use_Cheats_In_Career=Kod Curang hanya boleh digunakan dalam dunia mod Kotak Pasir
+    Get_Infinite_Build_Area_Button=Binaan Tanpa Had
+    Get_Cheats_Expansion_Button=Ekspansi Kod Curang
+
+    Buy_Product=Beli %product% pada kadar %price%
+
+    Timed_Sale_Text=%product_name% -%sale_percent%
+    Timed_Sale_Text=%time_left%
+
+    Time_Upgrade_Text=Tingkatkan ke %product_name% -%sale_percent%
+    Time_Upgrade_Text=%time_left%
+
+    Purchase_Thanks_Msg=Dibeli: %product%
+    Purchase_Thanks_Msg=
+    Purchase_Thanks_Msg=Terima kasih atas pembelian anda
+    Purchase_Thanks_Msg=Jom pergi dan terokai bintang sekarang!
+
+    Owned=%product% (Dimiliki)
+    Restore_Open=Pulihkan
+
+# Parts Expansion
+    PartsExpansion_Tanks=Pelbagai jenis tangki bahan api!
+    PartsExpansion_Engines=Enjin angkat berat!
+    PartsExpansion_Parts=Alat ganti dalam semua bentuk dan saiz!
+
+    PartsExpansion_Build=Ruang binaan yang besar untuk diangkut
+    PartsExpansion_Build=ciptaan anda untuk kehidupan!
+
+# Skins Expansion
+    SkinsExpansion_Tanks=Warnakan alat ganti anda dengan pelbagai jenis kekulit!
+    SkinsExpansion_Interstages=Warnakan semua daripada bahagian antara peringkat
+    SkinsExpansion_Nosecones=Kepada kun muncung
+    SkinsExpansion_Fairings=Dan juga reraut
+
+# Planets Expansion
+    PlanetsExpansion_Jupiter=Terokai Musytari dan empat bulannya!
+    PlanetsExpansion_Saturn=Lawati Saturn, cincin spektakulernya, dan bulan-bulannya yang pelbagai!
+    PlanetsExpansion_SaturnMoons=Mendarat di lautan metana Titan dan saksikan geyser Enceladus!
+
+    PlanetsExpansion_Uranus=Temui gergasi ais Uranus dan bulan-bulannya yang kasar.
+    PlanetsExpansion_Uranus=Terokai tebing tinggi Miranda dan dataran ais Ariel!
+
+    PlanetsExpansion_Neptune=Pergi ke Neptune, gergasi ais yang jauh dan lawati bulan tertawan Triton!
+
+    PlanetsExpansion_Pluto=Lawati Pluto dan bulan binarinya, Charon.
+    PlanetsExpansion_Pluto=Mendarat di lanskap ais dan gunung di dunia-dunia sejuk yang jauh ini!
+
+# Full bundle
+    FullBundle_Description=Dapatkan semua pengembangan dengan harga diskaun!
+
+    GoogleSignIn=Log Masuk
+    GoogleSignOut=Log Keluar
+    SignInForPurchaseRecovery=Log masuk untuk mendapatkan pembelian
+    CurrentGoogleAcc=Akaun: %email%
+    RecoveredPurchases=Pembelian dipulihkan:
+    PurchaseAddId=Tambah ID
+    PurchaseAlreadyRegistered=ID pembelian ini telah didaftarkan.
+    OrderNotFound=Pembelian tidak ditemui, pastikan ID adalah betul.
+
+    OrderNotProcessed=Pembelian ini tidak diproses dengan betul.
+    OrderNotProcessed=Ia mungkin telah dipulangkan.
+
+    PurchaseNotConsumed=Pembelian ini sepatutnya berfungsi seperti biasa dan tidak boleh dituntut.
+    PurchaseNotConsumed=Cuba gunakan pilihan pemulihan biasa.
+
+    RestoredSuccessfully=Pembelian ini sepatutnya berfungsi seperti biasa dan tidak boleh dituntut.
+    RestoredSuccessfully=Cuba gunakan pilihan pemulihan biasa.
+
+[Sharing]
+    Share_Button=Kongsi Cetak Biru
+    Upload_Blueprint_PC=Muat Naik Cetak Biru
+    Download_Blueprint_PC=Muat Turun Cetak Biru
+    Share_Button_PC=Kongsi
+    Download_Confirm=Muat Turun
+    URL_Field_TextBox=URL Cetak Biru
+    Empty_Upload=Tidak boleh memuat naik cetak biru kosong
+    Uploading_Message=Sedang memuat naik...
+    Upload_Fail=Gagal memuat naik cetak biru
+    Copied_URL_To_Clipboard=URL cetak biru disalin ke papan klip
+    Sharing_Enter_Prompt=Pilih dunia di mana cetak biru akan dimuatkan
+    Must_Create_World_Download_BP=Anda mesti mencipta dunia untuk memuat turun cetak biru
+    Confirm_Download_Button=Muat Turun Cetak Biru
+    Downloading_Message=Sedang memuat turun...
+    Download_Fail=Gagal memuat turun cetak biru
+    URL_Invalid=URL Cetak Biru tidak sah
+    Sharing_Connect_Fail=Tidak dapat menyambung ke pelayan perkongsian
+
+[Settings Mobile]
+    Music_Name=Muzik
+    Sound_Name=Bunyi
+    Screen_Rotation_Name=Putaran Skrin
+    FPS_Name=FPS
+    Language_Name=Bahasa
+    Menu_Scale=Skala Antaramuka
+    Menu_Opacity=Ketelusan Antaramuka
+    Shakes_Name=Goyangan Kamera
+    Orbit_Line_Count=Bilangan Garis Orbit
+    Anti_Aliasing=Anti-Aliasing
+    Set_Save_Location=Tetapkan lokasi simpanan
+    Change_Save_Location=Tukar lokasi simpanan
+    Open_Save_Location=Buka lokasi simpanan
+
+    Current_Save_Location=Lokasi simpanan semasa:
+    Current_Save_Location=%path%
+
+[Cheats]
+    Infinite_Build_Area_Name=Ruang Bina Tanpa Had
+    Part_Clipping_Name=Pemotongan Bahagian
+    Infinite_Fuel_Name=Bahan Api Tanpa Had
+    No_Atmospheric_Drag_Name=Tiada Seretan Atmosfera
+    No_Collision_Damage_Name=Tiada Kerosakan Perlanggaran
+    No_Gravity_Name=Tiada Graviti
+    No_Heat_Damage_Name=Tiada Kerosakan Haba
+    No_Burn_Marks_Name=Tiada Kesan Bakar
+    Refill_Fuel_Tanks=Isi Tangki
+    Refilled_Tanks=Mengisi semula semua tangki bahan api
+    Unlock_Cheats_Button=Buka Kod Curang
+
+    Unlock_Cheats_Warning=Mengaktifkan kod curang akan menukar dunia Cabaran anda kepada dunia Kotak Pasir.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Perubahan ini tidak boleh dipulihkan.
+    Unlock_Cheats_Warning=
+    Unlock_Cheats_Warning=Adakah anda pasti mahu meneruskan?
+
+[Tutorials]
+
+    Tut_Drag_And_Drop=Seret dan lepaskan bahagian
+    Tut_Drag_And_Drop=tuk membina Roket anda
+
+    Tut_Part_Info=Klik untuk melihat
+    Tut_Part_Info=maklumat Bahagian
+
+    Tut_Use_Part=Klik pada enjin untuk menghidupkannya!
+    Tut_Use_Part=(Klik pada bahagian untuk menggunakannya)
+
+    Tut_Retry=Ubah suai roket
+    Tut_Retry=dan cuba semula pelancaran?
+
+    Tut_Ignition=Nyalaan!
+
+    Tut_Throttle=Laraskan pendikit
+    Tut_Throttle=kepada 100%
+
+    Tut_Double_Click=Klik dua kali untuk memilih
+    Tut_Double_Click=semua bahagian bersambung
+
+    Tut_Symmetry_Mode=Mod Simetri
+    Tut_Area_Select=Tahan, kemudian seret untuk memilih kawasan
+
+    Tut_Stages=Peringkat membolehkan anda mengaktifkan
+    Tut_Stages=berbilang bahagian sekaligus
+
+    Tut_Parachute=Gunakan payung terjun untuk mendaratkan
+    Tut_Parachute=kru anda dengan selamat pada
+    Tut_Parachute=akhir penerbangan anda
+
+    Tut_Capsule=Kapsul kecil dengan
+    Tut_Capsule=seorang angkasawan di dalamnya
+
+    Tut_Separator=Gunakan pemisah untuk
+    Tut_Separator=melepaskan peringkat apabila
+    Tut_Separator=mereka kehabisan bahan api
+
+    Tut_Fuel_Tanks=Tangki bahan api
+    Tut_Rocket_Engines=Enjin roket
+    Tut_Example_Rockets=Contoh roket
+    Tut_Infinite_Area=Kawasan tanpa had boleh diaktifkan dalam Kod Curang
+
+    Tut_No_Fuel_Source=Enjin tiada
+    Tut_No_Fuel_Source=sumber bahan api
+
+[Hub]
+    Funds_Text=Dana: %funds%
+    Go_To_Space_Center=Pusat Angkasa
+    Exit_To_Space_Center=Keluar ke Pusat Angkasa
+    Research_And_Development=Penyelidikan & Pembangunan %complete%/%total%
+    Challenges_Info=Cabaran: %complete%/%total%
+    Challenges_Button=Cabaran: %complete%/%total%
+    Challenges_Title=Cabaran:
+
+    Challenges_Completed=<size=55>Cabaran diselesaikan:</size>
+    Challenges_Completed=%challenge%
+
+    This_Is_Challenging_Game=Ini permainan yang mencabar yang
+    This_Is_Challenging_Game=memerlukan kesabaran dan ketabahan
+
+    Rocket_Science_Is_Hard=Sains roket sukar
+    Dont_Give_Up=Jangan berputus asa, terus cuba dan anda akan berjaya!
+    New_Part_Unlock_Available=Terdapat bahagian baru yang boleh dibuka
+    Insufficient_Funds=Dana tidak mencukupi
+
+[Build]
+    Build_New_Rocket=Bina Roket Baharu
+    New=Baru
+    Expand_Last_Rocket=Sambung Binaan
+
+    Not_All_Parts_Owned=Tidak semua bahagian dimiliki
+    Not_All_Parts_Owned=Bahagian yang tidak dimiliki dinyahdayakan
+    Not_All_Parts_Owned=
+    Not_All_Parts_Owned=Lihat versi penuh?
+
+    Symmetry_On=Simetri: Hidupkan
+    Symmetry_Off=Simetri: Matikan
+
+    Interior_View_On=Paparan Dalaman: Hidup
+    Interior_View_Off=Paparan Dalaman: Mati
+
+    Launch_Button=Lancarkan
+    Move_Rocket_Button=Gerakkan Roket
+
+# Clear build area
+    Clear_Warning=Kosongkan?
+    Clear_Confirm=Kosongkan
+    Auto_Detach_Capsule=Lepaskan Kapsul Automatik
+
+# Launch warnings
+    Warnings_Title=AMARAN:
+    Missing_Capsule=Roket anda tidak mempunyai kapsul
+    Missing_Parachute=Roket anda tidak mempunyai payung terjun
+    Missing_Heat_Shield=Roket anda tidak mempunyai Perisai Haba
+    Missing_Fuel_Popup=Tiada sumber bahan api
+
+    Too_Heavy=Roket anda terlalu berat untuk dilepaskan
+    Too_Heavy=
+    Too_Heavy=
+    Too_Heavy=Kurangkan berat roket atau gunakan yang lebih berkuasa
+
+    Launch_Anyway_Button=Lancarkan Sahaja
+
+    Launch_Horizontally_Ask=Lancarkan secara mendatar?
+    Launch_Horizontally_Confirm=Lancarkan Secara Mendatar
+    Launch_Vertically_Confirm=Lancarkan Secara Menegak
+
+# Example rockets
+    Example_Rockets_OpenMenu=Contoh Roket
+    Basic_Rocket=Roket Asas
+    Stages=Peringkat
+    Ideal_Stages=Peringkat Ideal
+    Lander=Pendarat
+
+[Map]
+    Toggle_Map_Button=Peta
+    Escape=Lepas
+    Encounter=Pertemuan
+    Rendezvous=Pertemuan angkasa
+    Transfer=Tetingkap Pindah
+
+[Game]
+    Throttle_On=Hidupkan
+    Throttle_Off=Matikan
+    Ignition=PENGAPIAN
+    RCS=RCS
+    Rocket_Has_No_RCS=Roket anda tiada pemecut RCS
+
+# Game supports screen rotation, we split into 2 lines in vertical mode
+    Height_Terrain_Vertical=Ketinggian (Medan):
+    Height_Terrain_Vertical=
+    Height_Terrain_Vertical=%height%
+
+    Height_Vertical=Ketinggian:
+    Height_Vertical=
+    Height_Vertical=%height%
+
+    Velocity_Vertical=Kelajuan:
+    Velocity_Vertical=
+    Velocity_Vertical=%speed%
+
+    Velocity_Relative_Vertical=Halaju (Relatif):
+    Velocity_Relative_Vertical=
+    Velocity_Relative_Vertical=%speed%
+
+    Distance_Relative_Vertical=Jarak (Relatif):
+    Distance_Relative_Vertical=
+    Distance_Relative_Vertical=%distance%
+
+    Angle_Vertical=Sudut:
+    Angle_Vertical=
+    Angle_Vertical=%angle% / %targetAngle%
+
+    Height_Terrain_Horizontal=Ketinggian (Medan): %height%
+    Height_Horizontal=Ketinggian: %height%
+    Velocity_Horizontal=Kelajuan: %speed%
+    Velocity_Relative_Horizontal=Halaju (Relatif): %speed%
+    Distance_Relative_Horizontal=Jarak (Relatif): %distance%
+    Angle_Horizontal=Sudut: %angle% / %targetAngle%
+
+    Relative_Velocity_Arrow=Halaju Relatif
+    Relative_Velocity_Arrow=%velocity%
+
+    Side_Velocity_Arrow=Halaju Sisi
+    Side_Velocity_Arrow=%velocity%
+
+    Forward_Velocity_Arrow=Jarak
+    Forward_Velocity_Arrow=%distance%
+    Forward_Velocity_Arrow=
+    Forward_Velocity_Arrow=Halaju
+    Forward_Velocity_Arrow=%velocity%
+
+[Failure menu]
+    Failure_Cause=SEBAB KEGAGALAN:
+    Failure_Crash_Into_Rocket=Terhempas ke roket lain
+    Failure_Crash_Into_The_Ocean=Terhempas ke lautan
+    Failure_Burn_Up=Terbakar semasa kemasukan semula
+
+[Dynamic_Planet_Specific]
+    Failure_Crash_Into_Terrain=Terhempas ke permukaan %planet{1}%
+    LandAndReturn_Title=%planet{0}% Pendaratan
+    LandAndReturn=Mendarat di permukaan %planet{0}%, kemudian kembali dengan selamat
+    Survived_Reentry=Masuk semula ke atmosfera %planet{3}%, suhu maksimum %temperature%
+
+    Reached_Low_Orbit=Mencapai orbit rendah %planet{0}%
+    Reached_High_Orbit=Mencapai orbit tinggi %planet{0}%
+    Descend_Low_Orbit=Turun ke orbit rendah %planet{0}%
+    Capture_Low_Orbit=Masuk ke orbit rendah %planet{0}%
+    Capture_High_Orbit=Masuk ke orbit tinggi %planet{0}%
+
+    Entered_Lower_Atmosphere=Memasuki atmosfera bawah %planet{3}%
+    Entered_Upper_Atmosphere=Memasuki atmosfera atas %planet{3}%
+    Left_Lower_Atmosphere=Mencapai atmosfera atas %planet{3}%
+    Left_Upper_Atmosphere=Meloloskan diri daripada atmosfera %planet{3}%
+
+    Landed=Mendarat di permukaan %planet{1}%
+
+    Landed_At_Landmark=Mendarat di permukaan %planet{1}%
+    Landed_At_Landmark=<size=55>Lokasi: %landmark%</size>
+
+    Landed_At_Landmark__Short=Mendarat di permukaan %planet{1}%
+    Landed_At_Landmark__Short=- %landmark% -
+
+    Crashed_Into_Terrain=Terhempas ke permukaan %planet{1}%
+
+    Entered_SOI=Memasuki sfera pengaruh %planet{1}%
+    Escaped_SOI=Keluar dari sfera pengaruh %planet{1}%
+
+    Docked_Suborbital=Berlabuh dalam trajektori suborbital %planet{1}%
+    Docked_Orbit_Low=Berlabuh di orbit rendah %planet{0}%
+    Docked_Orbit_Transfer=Berlabuh di orbit pemindahan %planet{1}%
+    Docked_Orbit_High=Berlabuh di orbit tinggi %planet{0}%
+    Docked_Escape=Berlabuh pada trajektori pelepasan %planet{1}%
+    Docked_Surface=Berlabuh di permukaan %planet{1}%
+
+    Recover_Home=Selamat kembali ke %planet{1}%
+
+[End mission menu]
+    Recover_Rocket=Pulihkan
+    Destroy_Rocket=Musnahkan
+    Debris_Recover=Pulihkan Puing
+    Debris_Destroy=Musnahkan Puing
+    Debris_Recover_Title=Pulihkan puing?
+    Debris_Destroy_Title=Musnahkan puing?
+    View_Mission_Log=Lihat Log Penerbangan
+
+# Restart menu
+    Restart_Mission_To_Launch_Warning=AMARAN:
+    Restart_Mission_To_Launch_Warning=Ini akan membatalkan semua kemajuan sejak pelancaran terakhir
+
+    Restart_Mission_To_Build_Warning=AMARAN:
+    Restart_Mission_To_Build_Warning=Ini akan membatalkan semua kemajuan sejak pelancaran terakhir
+
+    Restart_Mission_To_Launch=Kembali ke Pelancaran
+    Restart_Mission_To_Build=Kembali ke Pembinaan
+    Revert_30_Secs=Kembali 30 saat
+    Revert_3_Min=Kembali 3 minit
+
+# End mission menu
+    End_Challenges_Title=Cabaran:
+    End_Logs_Title=Log Misi:
+    Continue_To_Log=Teruskan
+    Back_To_Challenges=Kembali
+
+# Clear space junk/debris
+    Clear_Debris_Warning=Padam puing?
+    Clear_Debris_Warning=
+    Clear_Debris_Warning=Ini akan membuang semua roket yang tidak dapat dikawal
+
+    Clear_Debris_Confirm=Padam Puing
+
+# Select menu
+    Navigate_To=Navigasi ke
+    End_Navigation=Akhiri Navigasi
+    Focus=Fokus
+    Unfocus=Lepas fokus
+    Track=Jejak
+    Stop_Tracking=Hentikan Jejak
+    Switch_To=Beralih ke
+
+[Rocket]
+    Default_Rocket_Name=Roket
+    No_Control_Msg=Tiada kawalan
+
+[Timewarp]
+    Msg_Timewarp_Speed=Pecutan masa %speed%x
+
+    Cannot_Timewarp_Below_Basic=Tidak boleh melakukan Percepatan Masa di bawah %height%
+    Cannot_Timewarp_Below=Tidak boleh membuat pelompatan masa di bawah %height%
+    Cannot_Timewarp_While_Moving_On_Surface=Tidak boleh membuat pelompatan masa ketika bergerak atas permukaan
+    Cannot_Timewarp_While_Moving_Water=Tidak boleh melakukan Percepatan Masa lebih laju daripada %speed%x semasa bergerak di dalam air
+    Cannot_Timewarp_While_Accelerating=Tidak boleh membuat pelompatan masa ketika di bawah pecutan
+    Cannot_Use_Part_While_Timewarping=Tidak boleh menggunakan %part{1}% ketika membuat pelompatan masa
+    Cannot_Turn_While_Timewarping=Tidak dapat berpusing ketika membuat pelompatan masa
+
+    Timewarp_To_Button=Percepat Masa Di Sini
+
+[Units]
+    Thrust_To_Weight_Ratio=Tujahan / Berat: %value%
+    Mass=Jisim: %value%t
+    Density=Ketumpatan: %value%
+    Thrust=Tujahan: %value%t
+    Burn_Time=Masa Bakar: %value%s
+    Efficiency=Kecekapan: %value% Isp
+    Mass_Unit=t
+    Meter_Unit=m
+    Km_Unit=km
+    Meter_Per_Second_Unit=m/s
+
+[Timestamps]
+    Second_Short=%value%s
+    Minute_Short=%value%m
+    Hour_Short=%value%h
+    Day_Short=%value%d
+
+[Resource Types]
+    Solid_Fuel{0}=Bahan api pepejal
+    Solid_Fuel{1}=bahan api pepejal
+    Liquid_Fuel{0}=Bahan api cecair
+    Liquid_Fuel{1}=bahan api cecair
+
+[Resource Uses]
+    Resource_Bars_Title=%resource_name{0}%:
+    Info_Resource_Amount=%resource{0}%: %amount%
+    Msg_No_Resource_Source=Tiada sumber %resource{1}%
+    Msg_No_Resource_Left=Kehabisan %resource{1}%
+
+[Part Categories]
+    Basic_Parts=Asas
+    Six_Wide_Parts=6 Lebar
+    Eight_Wide_Parts=8 Lebar
+    Ten_Wide_Parts=10 Lebar
+    Twelve_Wide_Parts=12 Lebar
+    Engine_Parts=Enjin
+    Aerodynamics_Parts=Aerodinamik
+    Fairings_Parts=Reraut
+    Structural_Parts=Berstruktur
+    Other_Parts=Lain-lain
+    Redstone_Atlas=Atlas Redstone
+    Boosters=Pendorong
+
+[Part Names]
+    Capsule_Name{0}=Kapsul
+    Capsule_Name{1}=kapsul
+    Probe_Name{0}=Prob
+    Probe_Name{1}=prob
+    Parachute_Name{0}=Payung terjun
+    Parachute_Name{1}=payung terjun
+
+    Kolibri_Engine_Name{0}=Enjin Kolibri
+    Kolibri_Engine_Name{1}=enjin kolibri
+    Hawk_Engine_Name{0}=Enjin Hawk
+    Hawk_Engine_Name{1}=enjin hawk
+    Valiant_Engine_Name{0}=Enjin Valiant
+    Valiant_Engine_Name{1}=enjin valiant
+    Titan_Engine_Name{0}=Enjin Titan
+    Titan_Engine_Name{1}=enjin titan
+    Frontier_Engine_Name{0}=Enjin Frontier
+    Frontier_Engine_Name{1}=enjin frontier
+    Peregrine_Engine_Name=Enjin Peregrine
+    Ion_Engine_Name{0}=Enjin Ion
+    Ion_Engine_Name{1}=enjin ion
+    RCS_Thruster_Name{0}=Penujah RCS
+    RCS_Thruster_Name{1}=penujah rcs
+
+    Solid_Rocket_Booster=Pendorong Roket Pepejal
+
+    Fuel_Tank_Name{0}=Tangki Bahan Api
+    Fuel_Tank_Name{1}=tangki bahan api
+    Separator_Name{0}=Pemisah
+    Separator_Name{1}=pemisah
+    Side_Separator_Name{0}=Pemisah Sisi
+    Side_Separator_Name{1}=pemisah sisi
+    Structural_Part_Name{0}=Alat Ganti Berstruktur
+    Structural_Part_Name{1}=alat ganti berstruktur
+    Landing_Leg_Name{0}=Kaki Pendaratan
+    Landing_Leg_Name{1}=kaki pendaratan
+    Aerodynamic_Nose_Cone_Name{0}=Kun Muncung Aerodinamik
+    Aerodynamic_Nose_Cone_Name{1}=kun muncung aerodinamik
+    Aerodynamic_Fuselage_Name{0}=Fiuslaj Aerodinamik
+    Aerodynamic_Fuselage_Name{1}=fiuslaj aerodinamik
+    Fairing_Name{0}=Reraut
+    Fairing_Name{1}=reraut
+    Rover_Wheel_Name{0}=Roda Perayau
+    Rover_Wheel_Name{1}=roda perayau
+    Docking_Port_Name{0}=Pangkalan Cantum
+    Docking_Port_Name{1}=pangkalan cantum
+    Solar_Panel_Name{0}=Panel Suria
+    Solar_Panel_Name{1}=panel suria
+    Battery_Name{0}=Bateri
+    Battery_Name{1}=bateri
+    RTG_Name{0}=RTG
+    RTG_Name{1}=rtg
+    Heat_Shield_Name=Perisai Haba
+    Fuel_Pipe_Name=Paip Bahan Api
+    A_7_Engine_Name=Enjin A-7
+    Side_Cover_Name=Penutup Sisi
+    Cover_name=Penutup
+    Fuselage_Name=Fuselaj
+    LR_89_5_Engine_Name=Enjin LR-89-5
+    LR_105_5_Engine_Name=Enjin LR-105-5
+    Adapter_Name=Penyesuai
+    Engine_Base_Name=Pangkalan Enjin
+    Retro_Pack_Name=Pek Retro
+    LES_Name=Sistem Pelarian Pelancaran
+
+[Part Descriptions]
+    Capsule_Description=Kapsul kecil, membawa seorang angkasawan
+    Probe_Description=Prob tanpa pemandu, digunakan untuk misi sehala
+    Parachute_Description=Payung terjun yang digunakan untuk mendarat
+    Fuel_Tank_Description=Tangki bahan api yang membawa bahan api cecair dan oksigen cecair
+    Separator_Description=Pemisah menegak, digunakan untuk melepaskan peringkat yang kosong
+    Side_Separator_Description=Pemisah mendatar, digunakan untuk melepaskan penggalak sisi
+    Landing_Leg_Description=Kaki boleh dipanjangkan dan ditarik yang digunakan untuk mendarat di permukaan bulan dan planet
+    Structural_Part_Description=Alat ganti berstruktur yang ringan dan kuat
+    Hawk_Engine_Description=Tujahan yang tinggi - enjin berkecekapan rendah, biasanya digunakan pada peringkat pertama roket
+    Titan_Engine_Description=Tujahan yang tinggi - enjin berkecekapan rendah, biasanya digunakan pada peringkat pertama roket
+    Valiant_Engine_Description=Kecekapan tinggi, tujahan rendah. Digunakan di ruang angksa ketika tujahan tinggi bukan satu keutamaan
+    Frontier_Engine_Description=Kecekapan tinggi, tujahan rendah. Digunakan di ruang angksa ketika tujahan tinggi bukan satu keutamaan
+    Kolibri_Engine_Description=Enjin kecil digunakan untuk pendarat
+    Ion_Engine_Description=Enjin tujahan rendah dengan kecekapan yang sangat tinggi
+    RCS_Thruster_Description=Satu set penujah arah yang kecil, digunakan untuk mengedok
+
+    Booster_Description=Mempunyai tujahan tinggi, kecekapan rendah
+    Booster_Description=Tidak boleh dimatikan atau diubah pendikitnya selepas dinyalakan
+
+    Aerodynamic_Nose_Cone_Description=Kun muncung aerodinamik, digunakan untuk meningkatkan aerodinamik penggalak sisi
+    Aerodynamic_Fuselage_Description=Fiuslaj aerodinamik, digunakan untuk menutup enjin
+    Fairing_Description=Reraut aerodinamik, digunakan untuk mengurung muatan
+    Battery_Description=Bateri yang digunakan untuk menyimpan tenaga elektrik
+    Solar_Panel_Description=Panel suria yang menghasilkan tenaga apabila dipanjangkan
+    RTG_Description=Penjana termoelektrik radioisotop atau RTG
+    Rover_Wheel_Description=Roda perayau digunakan untuk memandu di permukaan planet
+    Docking_Port_Description=Pangkalan cantum yang boleh digunakan untuk menyambungkan dua kenderaan bersama
+    Heat_Shield_Description=Perisai tahan haba yang digunakan untuk bertahan semasa kemasukan semula ke atmosfera
+    Fuel_Pipe_Description=Paip yang digunakan untuk memindahkan bahan api
+
+[Modules]
+    Torque_Module_Torque=Tork: %value%kN
+    Separation_Force=Daya pemisahan: %value%kN
+    Magnet_Force=Daya magnet: %value%kN
+
+    Max_Heat_Tolerance=Ketahanan haba: %temperature%
+
+    State_On{0}=Hidupkan
+    State_Off{0}=Matikan
+
+    Engine_Module_State=Enjin %state{0}%
+    Engine_On_Label=Enjin dihidupkan
+    Gimbal_On_Label=Gimbal aktif
+
+    Booster_On=Pendorong: Aktif
+    Booster_Off=Pendorong: Mati
+    Cannot_Ignite_Covered_Booster=Tidak boleh menghidupkan pendorong yang ditutup
+    Booster_Cannot_Be_Off=Pendorong bahan api pepejal tidak boleh dimatikan setelah dinyalakan
+
+    Msg_RCS_Module_State=RCS %state{0}%
+
+    Wheel_Module_State=Roda perayau %state{0}%
+    Wheel_On_Label=Roda dihidupkan
+
+    Panel_Expanded=Dipanjangkan
+    Landing_Leg_Expanded=Dipasang atur
+
+    Detach_Edges_Label=Pisahkan tepi
+    Adapt_To_Tanks_Label=Sesuai pada tangki
+
+    Info_Parachute_Max_Height=Ketinggian pasang atur maks: %height%
+    Msg_Cannot_Deploy_Parachute_In_Vacuum=Tidak dapat menggunakan payung terjun di dalam vakum
+    Msg_Cannot_Deploy_Parachute_Above=Tidak dapat menggunakan payung terjun di atas ketinggian %height%
+    Msg_Cannot_Fully_Deploy_Above=Tidak dapat menggunakan payung terjun sepenuhnya di atas ketinggian %height%
+    Msg_Cannot_Deploy_Parachute_While_Faster=Tidak dapat menggunakan payung terjun apabila kelajuan melebihi %velocity%
+    Msg_Cannot_Deploy_Parachute_While_Not_Moving=Tidak dapat menggunakan payung terjun ketika tidak bergerak
+    Msg_Cannot_Deploy_Parachute_Under_Water=Tidak boleh membuka payung terjun di dalam air
+    Msg_Parachute_Half_Deployed=Payung terjun digunakan separuh
+    Msg_Parachute_Fully_Deployed=Payung terjun digunakan sepenuhnya
+    Msg_Parachute_Cut=Potongan payung terjun
+
+[Part Pick Categories]
+# Part Categories in Pick Part Menu
+    Part_Pick_Category_Aero=Aerodinamik
+    Part_Pick_Category_Parachutes=Payung Terjun
+    Part_Pick_Category_Engines=Enjin
+    Part_Pick_Category_Structural=Struktur
+    Part_Pick_Category_Utility=Utiliti
+    Part_Pick_Category_Control=Kawalan
+    Part_Pick_Category_Landing=Pendaratan
+    Part_Pick_Category_Electricity=Elektrik
+
+    Part_Pick_Category_Fuel=Tangki
+    Part_Pick_Category_Fuel=Bahan Api
+
+    Part_Pick_Category_Fairings=Fairing
+    Part_Pick_Category_Wheels=Roda
+    Part_Pick_Category_Docking=Berlabuh
+
+    Part_Pick_Category_Heat_Protection=Perisai
+    Part_Pick_Category_Heat_Protection=Haba
+
+    Part_Pick_Category_Staging=Peringkat
+    Part_Pick_Category_Mounts=Pendakap
+
+[Planets]
+    Sun{0}=Matahari
+    Sun{1}=Matahari
+    Sun{2}=Matahari
+    Mercury{0}=Utarid
+    Mercury{1}=Utarid
+    Mercury{2}=Utarid
+    Venus{0}=Zuhrah
+    Venus{1}=Zuhrah
+    Venus{2}=Zuhrah
+    Earth{0}=Bumi
+    Earth{1}=Bumi
+    Earth{2}=Bumi
+    Earth{3}=Bumi
+    Moon{0}=Bulan
+    Moon{1}=Bulan
+    Moon{2}=Bulan
+    Near_Earth_Asteroid{0}=Asteroid Ditangkap
+    Near_Earth_Asteroid{1}=Asteroid Ditangkap
+    Near_Earth_Asteroid{2}=Asteroid Ditangkap
+    Mars{0}=Marikh
+    Mars{1}=Marikh
+    Mars{2}=Marikh
+    Phobos{0}=Phobos
+    Phobos{1}=Phobos
+    Phobos{2}=Phobos
+    Deimos{0}=Deimos
+    Deimos{1}=Deimos
+    Deimos{2}=Deimos
+    Ceres{0}=Ceres
+    Jupiter{0}=Musytari
+    Jupiter{1}=Musytari
+    Jupiter{2}=Musytari
+    Jupiter{3}=Musytari
+    Europa{0}=Europa
+    Europa{1}=Europa
+    Europa{2}=Europa
+    Ganymede{0}=Ganymede
+    Ganymede{1}=Ganymede
+    Ganymede{2}=Ganymede
+    Io{0}=Io
+    Io{1}=Io
+    Io{2}=Io
+    Callisto{0}=Callisto
+    Callisto{1}=Callisto
+    Callisto{2}=Callisto
+    Thebe{0}=Thebe
+    Saturn{0}=Zuhal
+    Pan{0}=Pan
+    Enceladus{0}=Enceladus
+    Iapetus{0}=Iapetus
+    Titan{0}=Titan
+    Rhea{0}=Rhea
+    Tethys{0}=Tethys
+    Dione{0}=Dione
+    Mimas{0}=Mimas
+    Uranus{0}=Uranus
+    Miranda{0}=Miranda
+    Ariel{0}=Ariel
+    Titania{0}=Titania
+    Umbriel{0}=Umbriel
+    Oberon{0}=Oberon
+    Puck{0}=Puck
+    Neptune{0}=Neptun
+    Proteus{0}=Proteus
+    Triton{0}=Triton
+    Naiad{0}=Naiad
+    Pluto{0}=Pluto
+    Charon{0}=Charon
+    Nix{0}=Nix
+
+[Landmarks]
+    Sea_of_Tranquility=Laut Ketenangan
+    Sea_of_Serenity=Laut Kedamaian
+    Ocean_of_Storms=Lautan Ribut
+    Copernicus_Crater=Kawah Copernicus
+    Tycho_Crater=Kawah Tycho
+
+    Olympus_Mons=Olympus Mons
+    Valles_Marineris=Valles Marineris
+    Gale_Crater=Kawah Gale
+    Hellas_Planitia=Dataran Hellas
+    Arcadia_Planitia=Dataran Arcadia
+    Utopia_Planitia=Dataran Utopia
+    Jezero_Crater=Kawah Jezero
+
+    Stickney_Crater=Kawah Stickney
+
+    Voltaire_Crater=Kawah Voltaire
+    Swift_Crater=Kawah Swift
+
+    Atalanta_Planitia=Dataran Atalanta
+    Lavinia_Planitia=Dataran Lavinia
+
+    Caloris_Planitia=Dataran Caloris
+    Borealis_Planitia=Dataran Borealis
+    Maxwell_Montes=Banjaran Maxwell
+
+    Laica_Crater=Laica Crater
+    Kachina_Chasmata=Kachina Chasmata
+
+    Urvara_Crater=Urvara Crater
+    Kerwan_Crater=Kerwan Crater
+
+    Bosphorus_Regio=Bosphorus Regio
+    Colchis_Regio=Colchis Regio
+    Chalybes_Regio=Chalybes Regio
+
+    Conamara_Chaos=Conamara Chaos
+
+    Galileo_Regio=Galileo Regio
+
+    Equatorial_Ridge=Equatorial Ridge
+
+    Verona_Rupes=Verona Rupes
+    Arden_Corona=Arden Corona
+    Elsinore_Corona=Elsinore Corona
+
+    Mommur_Chasma=Mommur Chasma
+
+    Wunda_Crater=Kawah Wunda
+    Vuver_Crater=Kawah Vuver
+    Skynd_Crater=Kawah Skynd
+
+    Telemachus=Telemachus
+    Ithaca_Chasma=Ithaca Chasma
+
+    Bogle_Crater=Kawah Bogle
+    Lob_Crater=Kawah Lob
+    Butz_Crater=Kawah Butz
+
+    Palatine_Chasmata=Palatine Chasmata
+    Evander_Crater=Evander Crater
+
+    Tirawa_Crater=Tirawa Crater
+
+    Tiger_Stripes=Tiger Stripes
+
+    Senkyo_Ocean=Senkyo Ocean
+    Fensal_Ocean=Fensal Ocean
+    Shangri_La_Ocean=Shangri La Ocean
+
+    Bona_Chasma=Bona Chasma
+
+    Pharos_Crater=Pharos Crater
+
+    Guttae=Guttae
+
+    Herschel_Crater=Kawah Herschel
+
+    Sputnik_Planitia=Sputnik Planitia
+
+    Serenity_Chasma=Serenity Chasma
+    Mordor_Macula=Mordor Macula
+
+    Metztli_Crater=Kawah Metztli
+
+    Zethus_Crater=Kawah Zethus
+
+[Challenges]
+    Liftoff_Title=Angkat Lepas
+    Liftoff=Angkat lepas dan mendarat dengan selamat
+
+    Reach10km_Title=Capai 10km
+    Reach10km=Capai 10km dan mendarat dengan selamat
+
+    ReachSpace_Title=Capai Angkasa
+    ReachSpace=Capai %height%, kemudian lalui kemasukan semula dan mendarat dengan selamat
+
+    Land100kmDownrange_Title=Mendarat 100km
+    Land100kmDownrange=Mendarat sekurang-kurangnya 100km dari tapak pelancaran
+
+    ReachLowEarthOrbit_Title=Capai Orbit Bumi Rendah
+    ReachLowEarthOrbit=Capai orbit Bumi rendah, kemudian mendarat dengan selamat
+
+    ReachHighEarthOrbit_Title=Capai Orbit Bumi Tinggi
+    ReachHighEarthOrbit=Capai orbit Bumi tinggi, kemudian mendarat dengan selamat
+
+    MoonOrbit_Title=Orbit Bulan
+    MoonOrbit=Masuk ke orbit Bulan rendah, kemudian kembali dengan selamat
+
+    MoonTour_Title=Lawatan Bulan
+    MoonTour=Mendarat di 3 mercu tanda berasingan, kemudian kembali dengan selamat
+
+    AsteroidImpact_Title=Impak Asteroid
+    AsteroidImpact=Terhempas ke permukaan Asteroid yang ditangkap pada kelajuan 200+ m/s
+
+    MarsGrandTour_Title=Lawatan Besar Mars
+    MarsGrandTour=Mendarat di Marikh, Phobos dan Deimos dalam satu penerbangan, kemudian kembali dengan selamat
+
+    VenusLanding_Title=Pendaratan Venus
+    VenusLanding=Turun melalui atmosfera tebal dan mendarat di permukaan Venus
+
+    VenusReturn_Title=Kembali dari Venus
+    VenusReturn=Mendarat di permukaan Venus, kemudian naik melalui atmosfera tebal dan kembali dengan selamat
+
+    MercuryLanding_Title=Pendaratan Merkuri
+    MercuryLanding=Mendarat di permukaan Merkuri
+
+    MercuryReturn_Title=Kembali dari Merkuri
+    MercuryReturn=Mendarat di permukaan Merkuri, kemudian kembali dengan selamat
+
+[Achievements]
+    Reached_Karman_Line=Melintasi garis Karman, meninggalkan atmosfera dan mencapai angkasa
+    Reached_Height=Mencapai ketinggian %height%
+
+[Mod Loader]
+    Mods_Button=Mod
+    Mods_Still_Loading=Pemuatan mod belum selesai lagi. Sila tunggu.
+    ModType_Label=Jenis Mod: %type%
+    Version_Label=Versi: %version%
+    CodeMod_Name=Mod Kod
+    PartAssetPack_Name=Pek Aset Bahagian
+    TexturePack_Name=Pek Aset Tekstur
+    SolarSystemPack_Name=Pek Sistem Suria
+    CodeModNotAllowedOnMobile=TIDAK DISOKONG: Disebabkan sekatan pelaksanaan kod tersuai pada peranti mudah alih, mod dengan kod tersuai tidak disokong
+    Author_Label=Pengarang: %name%
+    Changes_Warning=Adakah anda ingin melancarkan semula permainan sekarang, supaya perubahan mod berkuat kuasa?
+    Relaunch=Lancarkan Semula
+
+    Set_ModsFolder_Question=Memilih folder Mod juga akan memindahkan data simpanan permainan ke folder itu.
+    Set_ModsFolder_Question=Data anda akan disalin ke folder tersebut secara automatik.
+
+    Lost_Access_Mods=Akses ke folder penyimpanan telah hilang.
+    Lost_Access_Mods=Gunakan semula folder yang sama supaya data simpanan dapat diakses.
+    Lost_Access_Mods=Folder lama berada di: %path%
+
+    Set_ModsFolder_Continue=Teruskan
+
+    Set_ModsFolder_Confirm_Copy=Adakah anda mahu menyalin semua data simpanan anda dari:
+    Set_ModsFolder_Confirm_Copy=%oldPath%
+    Set_ModsFolder_Confirm_Copy=Ke:
+    Set_ModsFolder_Confirm_Copy=%newPath%
+    Set_ModsFolder_Confirm_Copy=Ini akan menimpa data simpanan di lokasi baru dan boleh menyebabkan kerosakan pada data!
+
+[Notifications]
+    Notify_For_New_Releases=Mahukah anda diberitahu apabila kemas kini baru dikeluarkan?
+    Notify_Me=Beritahu saya!
