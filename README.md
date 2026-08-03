@@ -16,3 +16,13 @@ A [Decompile](https://www.collinsdictionary.com/us/dictionary/english/decompile)
 **How to do it**
 <br>
 In the top left go to files then build profiles, select the platform of your choosing and build. it may not work for all platforms.
+
+**Acknowledgement of Issues**
+<br>
+The main issue ive seen is that the game only works on aspect ratios very close to 16:9.<br>hiding the buttons and making it difficult or impossible to click the world creation options
+<br>
+Another issue ive seen come up is texture bugs.
+
+**And a absolutely massive thank you to team curiosity, the creators of SFS,<br>if ya'll ever encounter and take issue with this project i will take it down upon request**
+
+**To anyone looking to use this on a UBG (unblocked games) site please credit both me and the creators, thank you**
