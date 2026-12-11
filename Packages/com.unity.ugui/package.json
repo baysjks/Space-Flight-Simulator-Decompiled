@@ -1,0 +1,11 @@
+{
+  "name": "com.unity.ugui",
+  "displayName": "Unity UI (stub - project ships UnityEngine.UI and TextMeshPro as DLLs in Assets/Plugins)",
+  "version": "2.0.0",
+  "unity": "2019.4",
+  "description": "Empty embedded package that overrides the built-in com.unity.ugui so the precompiled Unity.TextMeshPro.dll and UnityEngine.UI.dll in Assets/Plugins do not clash with the package copy.",
+  "dependencies": {
+    "com.unity.modules.ui": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0"
+  }
+}
