@@ -1,0 +1,21 @@
+SFS Android architecture review (2026-12-11)
+
+Findings from the supplied decompiled Unity project:
+- Build Settings contains only Home_PC, Hub_PC, Build_PC, World_PC and Base_PC.
+- There are no *_Mobile scene assets in Assets/Scenes.
+- GameMenuLayout_Mobile.cs exists, but its script GUID is not referenced by any scene or prefab in this project archive.
+- PlatformManager.cs was hard-coded to PC, and SceneLoader.cs constructed every scene name with the _PC suffix.
+- The existing Android input bridge (MobileVirtualKeyboard + KeybindingsPC) feeds the original PC keybinding interface; InputManager already handles native touch gestures separately.
+
+Architecture changes in this package:
+- PlatformManager.current now detects the actual runtime platform (mobile vs PC).
+- PlatformManager applies platform-specific objects safely when a PlatformManager component is present.
+- SceneLoader now prefers a matching platform scene if that scene is in Build Settings, and falls back to the original PC scene when a mobile variant is absent.
+- Scene load/unload callbacks identify the base scene name independent of the platform suffix.
+
+Important limitation:
+This is a compatibility foundation, not a finished native mobile UI. Since this archive contains no mobile scenes and no scene/prefab references to GameMenuLayout_Mobile, Android currently loads the original PC scenes. The virtual keyboard bridge remains the available touch-to-PC-keyboard compatibility layer. Proper native mobile HUD integration requires creating/wiring mobile scene variants or adding mobile controls to the existing scenes, then validating all references in Unity.
+
+Validation:
+- Source changes and ZIP structure were checked in the archive.
+- Unity compilation, scene loading, device behavior, and APK generation have NOT been tested because Unity Editor and Android Build Support are not available in this environment.

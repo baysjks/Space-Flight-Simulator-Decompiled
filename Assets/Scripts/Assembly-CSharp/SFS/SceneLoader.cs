@@ -25,7 +25,10 @@ namespace SFS
 
 		private static bool isSplashScreenShown = false;
 
-		private static string BaseSceneNameWithPlatform = BaseSceneName + "_" + PlatformType.PC;
+		// Mobile scene variants are preferred when present in Build Settings. This
+        // decompiled project currently ships only *_PC scenes, so Android safely
+        // falls back to the original PC scenes instead of loading missing scenes.
+        private static string BaseSceneNameWithPlatform => ResolveSceneVariant(BaseSceneName);
 
 		[Header("SplashScreen")]
 		public GameObject splashScreenGameObject;
@@ -147,7 +150,7 @@ namespace SFS
 				onSceneUnload_Once?.Invoke();
 				onSceneUnload_Once = null;
 				this.sceneSettings = sceneSettings;
-				StartCoroutine(LoadSceneAsync(sceneName + "_" + PlatformType.PC));
+				StartCoroutine(LoadSceneAsync(ResolveSceneVariant(sceneName)));
 			}
 		}
 
@@ -159,18 +162,18 @@ namespace SFS
 			loadingCamera.enabled = true;
 			isUnloading = true;
 			SceneHelper.OnSceneUnloaded?.Invoke(SceneManager.GetActiveScene());
-			switch (SceneManager.GetActiveScene().name)
+			switch (GetSceneBaseName(SceneManager.GetActiveScene().name))
 			{
-			case "Home_PC":
+			case "Home":
 				SceneHelper.OnHomeSceneUnloaded?.Invoke(SceneManager.GetActiveScene());
 				break;
-			case "Build_PC":
+			case "Build":
 				SceneHelper.OnBuildSceneUnloaded?.Invoke(SceneManager.GetActiveScene());
 				break;
-			case "Hub_PC":
+			case "Hub":
 				SceneHelper.OnHubSceneUnloaded?.Invoke(SceneManager.GetActiveScene());
 				break;
-			case "World_PC":
+			case "World":
 				SceneHelper.OnWorldSceneUnloaded?.Invoke(SceneManager.GetActiveScene());
 				break;
 			}
@@ -189,22 +192,45 @@ namespace SFS
 			Menu.loading.Close();
 			loading = false;
 			SceneHelper.OnSceneLoaded?.Invoke(SceneManager.GetActiveScene());
-			switch (sceneName)
+			switch (GetSceneBaseName(sceneName))
 			{
-			case "Home_PC":
+			case "Home":
 				SceneHelper.OnHomeSceneLoaded?.Invoke(SceneManager.GetActiveScene());
 				break;
-			case "Build_PC":
+			case "Build":
 				SceneHelper.OnBuildSceneLoaded?.Invoke(SceneManager.GetActiveScene());
 				break;
-			case "Hub_PC":
+			case "Hub":
 				SceneHelper.OnHubSceneLoaded?.Invoke(SceneManager.GetActiveScene());
 				break;
-			case "World_PC":
+			case "World":
 				SceneHelper.OnWorldSceneLoaded?.Invoke(SceneManager.GetActiveScene());
 				break;
 			}
 		}
+
+        private static string ResolveSceneVariant(string sceneName)
+        {
+            string preferred = sceneName + "_" + PlatformManager.current;
+            if (Application.CanStreamedLevelBeLoaded(preferred))
+                return preferred;
+
+            string pcFallback = sceneName + "_" + PlatformType.PC;
+            if (Application.CanStreamedLevelBeLoaded(pcFallback))
+                return pcFallback;
+
+            // Preserve the preferred name in the eventual Unity error message.
+            return preferred;
+        }
+
+        private static string GetSceneBaseName(string sceneName)
+        {
+            if (sceneName.EndsWith("_PC", StringComparison.Ordinal))
+                return sceneName.Substring(0, sceneName.Length - 3);
+            if (sceneName.EndsWith("_Mobile", StringComparison.Ordinal))
+                return sceneName.Substring(0, sceneName.Length - 7);
+            return sceneName;
+        }
 
 		public static void ExitToMainMenu()
 		{

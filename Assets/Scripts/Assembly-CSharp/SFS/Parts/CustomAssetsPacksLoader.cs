@@ -27,7 +27,9 @@ namespace SFS.Parts
 
 			public byte[] CodeAssembly;
 
-			public byte[] Data => WindowsBuild;
+			public byte[] Data => Application.platform == RuntimePlatform.Android
+                ? (AndroidBuild ?? WindowsBuild)
+                : WindowsBuild;
 		}
 
 		public static async UniTask LoadAssetPacks()

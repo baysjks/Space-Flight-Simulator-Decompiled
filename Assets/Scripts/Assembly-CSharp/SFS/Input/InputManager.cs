@@ -65,11 +65,14 @@ namespace SFS.Input
 			for (int i = 0; i < touches.Length; i++)
 			{
 				Touch touch = touches[i];
-				TouchPosition touchPosition = new TouchPosition(touch.position);
-				bool touchEnded = touch.phase == TouchPhase.Ended || touch.phase == TouchPhase.Canceled;
-				if (VirtualKeyboardOverlay.CaptureTouch(touch.fingerId, touch.position, touchEnded))
+				// Fingers operating the virtual PC keyboard are consumed by the overlay
+				// and must not also click or drag the game's underlying UI.
+				if (MobileVirtualKeyboard.IsTouchConsumed(touch.fingerId))
+				{
 					continue;
-				if (touchEnded)
+				}
+				TouchPosition touchPosition = new TouchPosition(touch.position);
+				if (touch.phase == TouchPhase.Ended || touch.phase == TouchPhase.Canceled)
 				{
 					TouchEnd(touch.fingerId, InputType.Touch, touchPosition);
 					continue;

@@ -15,12 +15,17 @@ public static class ApplicationUtility
 
 	public static void Relaunch()
 	{
+#if UNITY_ANDROID || UNITY_IOS
+		// Desktop executable relaunch is not supported on mobile platforms.
+		Application.Quit();
+#else
 		string executablePath = new DefaultFolder(Application.dataPath).Parent.GetFile(Application.productName + ".exe").Path;
 		Application.quitting += delegate
 		{
 			Process.Start(executablePath);
 		};
 		Application.Quit();
+#endif
 	}
 
 	public static void CheckInternetAccess(Action<bool> onResult, bool useCached = true)

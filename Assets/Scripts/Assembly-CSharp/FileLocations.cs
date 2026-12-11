@@ -161,7 +161,8 @@ public static class FileLocations
 	static FileLocations()
 	{
 		androidLegacyStorage = new DefaultFolder(Application.persistentDataPath);
-		androidNewStorage = new DefaultFolder("/storage/emulated/0/Android/media/" + Application.identifier + "/");
+		canUseNewStorage = true;
+		androidNewStorage = new DefaultFolder("/storage/emulated/0/Android/media/" + Application.identifier + "/SFSPC/");
 		androidMigrationMarkerFile = androidNewStorage.GetFileUnsafe("migration_marker.txt");
 	}
 }
