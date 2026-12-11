@@ -1,0 +1,28 @@
+name: Build SFS ARMv7 APK
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: buildalon/unity-setup@v2
+        with:
+          build-targets: Android
+      - uses: buildalon/activate-unity-license@v2
+        with:
+          license: 'Personal'
+          username: ${{ secrets.UNITY_EMAIL }}
+          password: ${{ secrets.UNITY_PASSWORD }}
+      - uses: buildalon/unity-action@v3
+        with:
+          build-target: Android
+          args: -quit -batchmode -executeMethod SFSAndroidBuild.BuildArmv7ApkCI
+          log-name: Android-Build
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: SFS-Android-ARMv7
+          path: |
+            Build/SFS-Android-ARMv7.apk
+            Logs/

@@ -106,7 +106,7 @@ namespace SFS.Input
 
 			public KeyCode key;
 
-			private bool HoldingControl => ctrl == UnityEngine.Input.GetKey(KeyCode.LeftControl);
+			private bool HoldingControl => ctrl == (UnityEngine.Input.GetKey(KeyCode.LeftControl) || VirtualKeyboardOverlay.GetKey(KeyCode.LeftControl));
 
 			public static Key Ctrl_(KeyCode key)
 			{
@@ -128,7 +128,7 @@ namespace SFS.Input
 
 			bool I_Key.IsKeyDown()
 			{
-				if (UnityEngine.Input.GetKeyDown(key))
+				if (UnityEngine.Input.GetKeyDown(key) || VirtualKeyboardOverlay.GetKeyDown(key))
 				{
 					return HoldingControl;
 				}
@@ -137,12 +137,12 @@ namespace SFS.Input
 
 			bool I_Key.IsKeyStay()
 			{
-				return UnityEngine.Input.GetKey(key);
+				return UnityEngine.Input.GetKey(key) || VirtualKeyboardOverlay.GetKey(key);
 			}
 
 			bool I_Key.IsKeyUp()
 			{
-				return UnityEngine.Input.GetKeyUp(key);
+				return UnityEngine.Input.GetKeyUp(key) || VirtualKeyboardOverlay.GetKeyUp(key);
 			}
 		}
 

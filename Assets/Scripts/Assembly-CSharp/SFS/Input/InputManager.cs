@@ -66,7 +66,10 @@ namespace SFS.Input
 			{
 				Touch touch = touches[i];
 				TouchPosition touchPosition = new TouchPosition(touch.position);
-				if (touch.phase == TouchPhase.Ended || touch.phase == TouchPhase.Canceled)
+				bool touchEnded = touch.phase == TouchPhase.Ended || touch.phase == TouchPhase.Canceled;
+				if (VirtualKeyboardOverlay.CaptureTouch(touch.fingerId, touch.position, touchEnded))
+					continue;
+				if (touchEnded)
 				{
 					TouchEnd(touch.fingerId, InputType.Touch, touchPosition);
 					continue;
